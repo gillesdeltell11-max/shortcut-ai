@@ -128,7 +128,7 @@ def rediger(articles):
         max_tokens=CFG["ia"]["max_tokens"],
         system=REGLES.format(nom=CFG["compte"]["nom"]),
         tools=[OUTIL],
-        tool_choice={"type": "tool", "name": "carrousel"},
+        tool_choice={"type": "auto"},
         messages=[{"role": "user", "content": demande}],
     )
     bloc = next(b for b in rep.content if b.type == "tool_use")
