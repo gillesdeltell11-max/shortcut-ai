@@ -1,0 +1,32 @@
+name: 2 - Régénérer après correction
+
+on:
+  push:
+    branches: ["post/**"]
+    paths: ["posts/**/post.json"]
+
+permissions:
+  contents: write
+
+jobs:
+  regenerer:
+    # ne tourne pas sur le premier commit du robot
+    if: github.actor != 'github-actions[bot]' && !startsWith(github.event.head_commit.message, 'Post du')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+          sudo apt-get install -y fonts-inter fonts-noto-color-emoji || true
+      - run: python scripts/regenerer.py
+      - run: |
+          git config user.name "shortcut-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add posts
+          git commit -m "Images régénérées" || exit 0
+          git push
