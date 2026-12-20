@@ -1,0 +1,25 @@
+name: 4 - Renouveler le jeton Instagram
+
+# Le jeton Instagram expire au bout de 60 jours : on le renouvelle le 1er et le 15 du mois.
+on:
+  schedule:
+    - cron: "0 4 1,15 * *"
+  workflow_dispatch:
+
+jobs:
+  renouveler:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Renouveler et enregistrer le nouveau jeton
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+          REPO: ${{ github.repository }}
+        run: |
+          NOUVEAU=$(curl -s "https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token=$IG_TOKEN" | jq -r .access_token)
+          if [ -z "$NOUVEAU" ] || [ "$NOUVEAU" = "null" ]; then
+            echo "Échec du renouvellement : générez un nouveau jeton dans le tableau de bord Meta."; exit 1
+          fi
+          echo "::add-mask::$NOUVEAU"
+          gh secret set IG_TOKEN --repo "$REPO" --body "$NOUVEAU"
+          echo "Jeton renouvelé."
