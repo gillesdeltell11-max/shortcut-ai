@@ -3,7 +3,12 @@ name: 1 - Préparer le post du jour
 on:
   schedule:
     - cron: "0 5 * * *"   # 6 h (heure d'hiver) / 7 h (heure d'été) à Paris
-  workflow_dispatch:       # bouton « Run workflow » pour tester
+  workflow_dispatch:       # bouton « Run workflow »
+    inputs:
+      sujet:
+        description: "Sujet imposé (laisser vide = veille automatique)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -29,6 +34,7 @@ jobs:
       - name: Veille + rédaction + images
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SUJET: ${{ github.event.inputs.sujet }}
         run: python scripts/generate.py
 
       - name: Ouvrir la demande de validation
@@ -37,7 +43,7 @@ jobs:
         run: |
           [ -f .post_du_jour ] || { echo "Pas de nouveau post"; exit 0; }
           DOSSIER=$(cat .post_du_jour)
-          BRANCHE="post/$(basename "$DOSSIER")"
+          BRANCHE="post/$(basename "$DOSSIER")-$(date +%H%M%S)"
           git config user.name "shortcut-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -b "$BRANCHE"
