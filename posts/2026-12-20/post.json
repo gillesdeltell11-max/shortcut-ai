@@ -1,0 +1,82 @@
+{
+  "titre_court": "Notes en vrac vers plan clair",
+  "slides": [
+    {
+      "type": "titre",
+      "kicker": "Astuce IA",
+      "titre": "Transformez vos notes en *plan clair*",
+      "sous_titre": "Un prompt à copier pour ranger vos idées en une minute."
+    },
+    {
+      "type": "chat",
+      "kicker": "Prompt à copier",
+      "prompt": "Voici mes notes en vrac : [collez vos notes]. Organise-les en plan clair : 3 grandes parties, des titres courts, des puces. Signale les doublons et ce qui manque. Termine par les 3 prochaines actions.",
+      "resultat_intro": "Vous obtenez à peu près ceci :",
+      "resultat": [
+        "1. Titres courts et regroupés par thème",
+        "2. Doublons repérés, idées manquantes listées",
+        "3. Trois actions concrètes à lancer"
+      ]
+    },
+    {
+      "type": "liste",
+      "kicker": "Pourquoi ça marche",
+      "titre": "Les 3 ingrédients du prompt",
+      "points": [
+        {
+          "titre": "Le contenu brut",
+          "detail": "Collez tout, sans trier ni corriger."
+        },
+        {
+          "titre": "Le format voulu",
+          "detail": "Parties, titres, puces : dites ce que vous attendez."
+        },
+        {
+          "titre": "Les actions finales",
+          "detail": "Demandez les prochaines étapes pour passer à l'action."
+        }
+      ]
+    },
+    {
+      "type": "liste",
+      "kicker": "À retenir",
+      "titre": "À faire dès maintenant",
+      "points": [
+        {
+          "titre": "Videz vos notes sans trier",
+          "detail": "Copiez-collez tout, même désordonné."
+        },
+        {
+          "titre": "Retirez les données sensibles",
+          "detail": "Pas de noms, chiffres ou secrets confidentiels."
+        },
+        {
+          "titre": "Relisez et ajustez le plan",
+          "detail": "L'IA propose, vous gardez la main."
+        }
+      ]
+    }
+  ],
+  "legende": "Vos notes sont en vrac ? Un bon prompt suffit pour en faire un plan lisible.\n\nCollez vos notes, demandez 3 parties, des titres courts et les prochaines actions.\n\nAvant de coller : retirez noms, chiffres et informations confidentielles. Ne confiez jamais de données sensibles à une IA.\n\nPuis relisez : le plan est une base, c'est vous qui décidez.\n\nSauvegardez ce post pour le retrouver au prochain brouillon !\n\nQuel type de notes aimeriez-vous mettre au clair en priorité : réunions, cours ou idées perso ?",
+  "hashtags": [
+    "#IA",
+    "#productivité",
+    "#astuceIA",
+    "#organisation",
+    "#prompt",
+    "#intelligenceartificielle",
+    "#notes",
+    "#travail"
+  ],
+  "source_lien": "",
+  "source_nom": "",
+  "date": "2026-12-20",
+  "legende_finale": "Vos notes sont en vrac ? Un bon prompt suffit pour en faire un plan lisible.\n\nCollez vos notes, demandez 3 parties, des titres courts et les prochaines actions.\n\nAvant de coller : retirez noms, chiffres et informations confidentielles. Ne confiez jamais de données sensibles à une IA.\n\nPuis relisez : le plan est une base, c'est vous qui décidez.\n\nSauvegardez ce post pour le retrouver au prochain brouillon !\n\nQuel type de notes aimeriez-vous mettre au clair en priorité : réunions, cours ou idées perso ?\n\nContenu préparé avec l'aide de l'IA et relu avant publication.\n\n#IA #productivité #astuceIA #organisation #prompt #intelligenceartificielle #notes #travail",
+  "publie": null,
+  "images": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg"
+  ]
+}
