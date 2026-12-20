@@ -15,10 +15,25 @@ import yaml
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CFG = yaml.safe_load((ROOT / "config.yaml").read_text(encoding="utf-8"))
-API = f"https://graph.instagram.com/{CFG['instagram']['version_api']}"
+VERSION = CFG['instagram']['version_api']
 TOKEN = os.environ["IG_TOKEN"]
 UID = os.environ["IG_USER_ID"]
 BASE = os.environ["IMAGE_BASE_URL"].rstrip("/")
+
+
+def detecter_hote():
+    """Connexion unifiée -> graph.facebook.com ; ancienne connexion Instagram -> graph.instagram.com."""
+    for hote in ("graph.facebook.com", "graph.instagram.com"):
+        r = requests.get(f"https://{hote}/{VERSION}/{UID}",
+                         params={"fields": "id,username", "access_token": TOKEN}, timeout=30)
+        if r.status_code == 200:
+            print(f"Compte {r.json().get('username', UID)} joint via {hote}")
+            return f"https://{hote}/{VERSION}"
+        print(f"{hote} : refusé ({r.status_code}) {r.text[:200]}")
+    raise RuntimeError("Jeton ou identifiant Instagram invalide : vérifiez les secrets IG_TOKEN et IG_USER_ID")
+
+
+API = None
 
 
 def appel(methode, chemin, **params):
@@ -67,6 +82,7 @@ def publier(dossier: pathlib.Path):
 
 
 def main():
+    global API
     a_publier = []
     for f in sorted((ROOT / "posts").glob("*/post.json")):
         post = json.loads(f.read_text(encoding="utf-8"))
@@ -75,6 +91,7 @@ def main():
     if not a_publier:
         print("Rien à publier.")
         return
+    API = detecter_hote()
     # sécurité : un seul post par validation, le plus récent
     publier(a_publier[-1])
 
