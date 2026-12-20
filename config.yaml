@@ -3,7 +3,7 @@
 # ─────────────────────────────────────────────
 
 compte:
-  nom: "shortcut.ai"          # affiché en haut de chaque visuel
+  nom: "shortcut.ia"          # affiché en haut de chaque visuel
 
 ia:
   modele: "claude-sonnet-5-5"  # modèle utilisé pour rédiger
