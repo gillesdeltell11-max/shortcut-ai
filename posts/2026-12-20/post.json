@@ -72,7 +72,10 @@
   "source_nom": "",
   "date": "2026-12-20",
   "legende_finale": "Vos notes sont en vrac ? Un bon prompt suffit pour en faire un plan lisible.\n\nCollez vos notes, demandez 3 parties, des titres courts et les prochaines actions.\n\nAvant de coller : retirez noms, chiffres et informations confidentielles. Ne confiez jamais de données sensibles à une IA.\n\nPuis relisez : le plan est une base, c'est vous qui décidez.\n\nSauvegardez ce post pour le retrouver au prochain brouillon !\n\nQuel type de notes aimeriez-vous mettre au clair en priorité : réunions, cours ou idées perso ?\n\nContenu préparé avec l'aide de l'IA et relu avant publication.\n\n#IA #productivité #astuceIA #organisation #prompt #intelligenceartificielle #notes #travail",
-  "publie": null,
+  "publie": {
+    "id": "18107950955042514",
+    "le": "2026-12-20T10:05:27.404956+00:00"
+  },
   "images": [
     "slide-1.jpg",
     "slide-2.jpg",
