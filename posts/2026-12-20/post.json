@@ -1,0 +1,82 @@
+{
+  "titre_court": "Résumer un PDF en 5 points",
+  "slides": [
+    {
+      "type": "titre",
+      "kicker": "Astuce IA",
+      "titre": "Résumez un long PDF en *5 points*",
+      "sous_titre": "Un prompt simple pour gagner du temps sur vos documents."
+    },
+    {
+      "type": "chat",
+      "kicker": "Prompt à copier",
+      "prompt": "Voici un document : [collez le texte ici]. Résume-le en 5 points clés, une phrase courte par point. Ajoute les 3 chiffres ou dates à retenir, puis une question à me poser avant de décider. Utilise des mots simples.",
+      "resultat_intro": "Vous obtenez :",
+      "resultat": [
+        "5 points clés, en phrases courtes",
+        "3 chiffres ou dates à retenir",
+        "1 question à vous poser"
+      ]
+    },
+    {
+      "type": "liste",
+      "kicker": "Mode d'emploi",
+      "titre": "Les étapes à suivre",
+      "points": [
+        {
+          "titre": "Copiez le texte utile",
+          "detail": "Prenez le passage à résumer, pas forcément tout."
+        },
+        {
+          "titre": "Retirez les infos sensibles",
+          "detail": "Noms, adresses, données confidentielles : supprimez-les d'abord."
+        },
+        {
+          "titre": "Collez le prompt, puis envoyez",
+          "detail": "Remplacez les crochets par votre texte."
+        }
+      ]
+    },
+    {
+      "type": "liste",
+      "kicker": "Bons réflexes",
+      "titre": "Après le résumé",
+      "points": [
+        {
+          "titre": "Vérifiez les chiffres",
+          "detail": "Comparez avec le document d'origine."
+        },
+        {
+          "titre": "Demandez plus court ou plus détaillé",
+          "detail": "Ajustez : « en 3 points » ou « développe le point 2 »."
+        },
+        {
+          "titre": "Gardez votre prompt",
+          "detail": "Enregistrez-le dans vos notes pour le réutiliser."
+        }
+      ]
+    }
+  ],
+  "legende": "Un document de 40 pages, et 10 minutes devant vous ? 📄\n\nVoici une astuce simple : collez le texte dans votre assistant IA avec le prompt de la diapo 2. Vous obtenez 5 points clés, les chiffres importants et une question à vous poser.\n\nDeux précautions : retirez les données personnelles ou confidentielles avant de coller le texte, et vérifiez toujours les chiffres dans l'original.\n\nEnregistrez ce post pour le retrouver le jour où vous en aurez besoin.\n\nQuel type de document aimeriez-vous résumer en priorité ?",
+  "hashtags": [
+    "#IA",
+    "#intelligenceartificielle",
+    "#productivité",
+    "#astuce",
+    "#prompt",
+    "#PDF",
+    "#travail",
+    "#shortcutai"
+  ],
+  "source_nom": "Thème de secours",
+  "source_lien": "",
+  "date": "2026-12-20",
+  "legende_finale": "Un document de 40 pages, et 10 minutes devant vous ? 📄\n\nVoici une astuce simple : collez le texte dans votre assistant IA avec le prompt de la diapo 2. Vous obtenez 5 points clés, les chiffres importants et une question à vous poser.\n\nDeux précautions : retirez les données personnelles ou confidentielles avant de coller le texte, et vérifiez toujours les chiffres dans l'original.\n\nEnregistrez ce post pour le retrouver le jour où vous en aurez besoin.\n\nQuel type de document aimeriez-vous résumer en priorité ?\n\nContenu préparé avec l'aide de l'IA et relu avant publication.\n\n#IA #intelligenceartificielle #productivité #astuce #prompt #PDF #travail #shortcutai",
+  "publie": null,
+  "images": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg"
+  ]
+}
