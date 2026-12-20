@@ -1,0 +1,37 @@
+# ─────────────────────────────────────────────
+#  Réglages du compte shortcut.ai
+# ─────────────────────────────────────────────
+
+compte:
+  nom: "shortcut.ai"          # affiché en haut de chaque visuel
+
+ia:
+  modele: "claude-sonnet-5-5"  # modèle utilisé pour rédiger
+  max_tokens: 3000
+
+veille:
+  heures: 48                   # ne garder que les articles des 48 dernières heures
+  # Flux RSS officiels. On s'en sert pour TROUVER des sujets :
+  # l'IA résume avec ses propres mots et cite la source, elle ne recopie jamais.
+  # Un flux qui ne répond pas est simplement ignoré.
+  flux:
+    - "https://news.ycombinator.com/rss"
+    - "https://huggingface.co/blog/feed.xml"
+    - "https://github.blog/feed/"
+    - "https://blog.google/technology/ai/rss/"
+
+# Thèmes « intemporels » utilisés quand la veille ne trouve rien d'intéressant
+themes_secours:
+  - "trier et répondre à ses emails plus vite avec l'IA"
+  - "résumer un long document PDF en 5 points"
+  - "préparer une réunion en 10 minutes avec un assistant IA"
+  - "écrire un bon prompt : rôle, contexte, format attendu"
+  - "transformer des notes en vrac en plan clair"
+  - "créer une checklist à partir d'une procédure"
+  - "corriger et reformuler un texte sans changer le sens"
+  - "organiser sa semaine avec l'IA"
+  - "vérifier une information donnée par une IA"
+  - "protéger ses données personnelles quand on utilise une IA"
+
+instagram:
+  version_api: "v23.0"         # version de l'API Instagram (à mettre à jour si Meta la retire)
