@@ -6,6 +6,7 @@ et son chemin dans le fichier .post_du_jour (lu par l'automatisation GitHub).
 import calendar
 import datetime
 import json
+import os
 import pathlib
 import random
 import re
@@ -112,6 +113,14 @@ def veille(deja_vus):
 
 
 def rediger(articles):
+    sujet_impose = os.environ.get("SUJET", "").strip()
+    if sujet_impose:
+        demande = (
+            f"Rédige le carrousel du jour sur ce sujet précis, choisi par l'administrateur du compte : "
+            f"« {sujet_impose} ».\nN'utilise pas d'article d'actualité (laisse source_lien vide). "
+            "Rédige le carrousel avec l'outil « carrousel »."
+        )
+        return appeler_ia(demande)
     theme = random.choice(CFG["themes_secours"])
     liste = "\n".join(
         f"- [{a['source']}] {a['titre']} — {a['resume']} ({a['lien']})" for a in articles
@@ -122,6 +131,10 @@ def rediger(articles):
         "utilisable, une méthode). S'il n'y en a aucun de pertinent, utilise ce thème de secours : "
         f"« {theme} ».\nRédige le carrousel avec l'outil « carrousel »."
     )
+    return appeler_ia(demande)
+
+
+def appeler_ia(demande):
     client = anthropic.Anthropic()
     rep = client.messages.create(
         model=CFG["ia"]["modele"],
@@ -150,8 +163,12 @@ def main():
     jour = datetime.date.today().isoformat()
     dossier = ROOT / "posts" / jour
     if dossier.exists():
-        print(f"Le post du {jour} existe déjà, rien à faire.")
-        sys.exit(0)
+        if not os.environ.get("SUJET", "").strip():
+            print(f"Le post du {jour} est déjà publié, rien à faire.")
+            sys.exit(0)
+        # un sujet imposé permet un 2e post le même jour
+        jour = datetime.datetime.now().strftime("%Y-%m-%d-%Hh%M")
+        dossier = ROOT / "posts" / jour
     hist = charger_historique()
     post = rediger(veille(set(hist)))
     post["date"] = jour
