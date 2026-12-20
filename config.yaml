@@ -34,4 +34,4 @@ themes_secours:
   - "protéger ses données personnelles quand on utilise une IA"
 
 instagram:
-  version_api: "v23.0"         # version de l'API Instagram (à mettre à jour si Meta la retire)
+  version_api: "v27.0"         # version de l'API Instagram (à mettre à jour si Meta la retire)
