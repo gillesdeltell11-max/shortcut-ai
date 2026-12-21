@@ -54,7 +54,10 @@
   ],
   "date": "2026-12-21",
   "legende_finale": "Selon une étude EY, 58 % des salariés interrogés disent que vérifier le travail des agents IA demande plus d'effort.\n\nL'IA fait gagner du temps, mais seulement si vous organisez la relecture.\n\nAstuce du jour : demandez à l'IA de lister elle-même les points à contrôler (chiffres, dates, noms) avant de relire.\n\nEt un rappel : ne lui confiez jamais de données personnelles ou confidentielles.\n\nEt vous, combien de temps passez-vous à relire ce que produit l'IA ?\n\nSource : EY (via Hacker News) https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned\nContenu préparé avec l'aide de l'IA et relu avant publication.\n\n#IA #intelligenceartificielle #productivité #astuce #travail #prompt #shortcutia #outilsIA",
-  "publie": null,
+  "publie": {
+    "id": "18120238175332984",
+    "le": "2026-12-21T06:01:51.437759+00:00"
+  },
   "images": [
     "slide-1.jpg",
     "slide-2.jpg",
