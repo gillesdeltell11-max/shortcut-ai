@@ -1,0 +1,63 @@
+{
+  "titre_court": "Relire l'IA : l'étude EY",
+  "source_nom": "EY (via Hacker News)",
+  "source_lien": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+  "slides": [
+    {
+      "type": "titre",
+      "kicker": "Étude",
+      "titre": "Relire l'IA demande de l'effort : *58 %* l'avouent",
+      "sous_titre": "Selon une étude EY, vérifier le travail des agents IA coûte du temps. Voici comment s'y prendre."
+    },
+    {
+      "type": "chat",
+      "kicker": "Astuce",
+      "titre": "Faites vérifier l'IA par elle-même",
+      "prompt": "Relis le texte ci-dessous. Liste les chiffres, dates et noms à vérifier, signale ce dont tu n'es pas certain, puis propose une version plus courte. N'invente aucune source. Texte : [collez ici un texte non confidentiel]",
+      "resultat_intro": "Résultat attendu :",
+      "resultat": [
+        "Une liste des points à contrôler",
+        "Les passages incertains signalés",
+        "Une version courte, prête à relire"
+      ]
+    },
+    {
+      "type": "liste",
+      "kicker": "À retenir",
+      "titre": "3 réflexes pour relire sans perdre de temps",
+      "points": [
+        {
+          "titre": "Ne collez rien de confidentiel",
+          "detail": "Pas de données personnelles ou internes dans une IA."
+        },
+        {
+          "titre": "Vérifiez chiffres, dates et noms",
+          "detail": "Contrôlez-les toujours avant d'envoyer ou de publier."
+        },
+        {
+          "titre": "Repensez qui fait quoi",
+          "detail": "L'IA propose un brouillon, vous gardez la décision."
+        }
+      ]
+    }
+  ],
+  "legende": "Selon une étude EY, 58 % des salariés interrogés disent que vérifier le travail des agents IA demande plus d'effort.\n\nL'IA fait gagner du temps, mais seulement si vous organisez la relecture.\n\nAstuce du jour : demandez à l'IA de lister elle-même les points à contrôler (chiffres, dates, noms) avant de relire.\n\nEt un rappel : ne lui confiez jamais de données personnelles ou confidentielles.\n\nEt vous, combien de temps passez-vous à relire ce que produit l'IA ?",
+  "hashtags": [
+    "#IA",
+    "#intelligenceartificielle",
+    "#productivité",
+    "#astuce",
+    "#travail",
+    "#prompt",
+    "#shortcutia",
+    "#outilsIA"
+  ],
+  "date": "2026-12-21",
+  "legende_finale": "Selon une étude EY, 58 % des salariés interrogés disent que vérifier le travail des agents IA demande plus d'effort.\n\nL'IA fait gagner du temps, mais seulement si vous organisez la relecture.\n\nAstuce du jour : demandez à l'IA de lister elle-même les points à contrôler (chiffres, dates, noms) avant de relire.\n\nEt un rappel : ne lui confiez jamais de données personnelles ou confidentielles.\n\nEt vous, combien de temps passez-vous à relire ce que produit l'IA ?\n\nSource : EY (via Hacker News) https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned\nContenu préparé avec l'aide de l'IA et relu avant publication.\n\n#IA #intelligenceartificielle #productivité #astuce #travail #prompt #shortcutia #outilsIA",
+  "publie": null,
+  "images": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg"
+  ]
+}
