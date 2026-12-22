@@ -86,7 +86,10 @@
   "source_nom": "",
   "date": "2026-12-22",
   "legende_finale": "Si vous vous êtes reconnu(e), c'est normal : on a tous commencé comme ça. 🙂\n\nCes 4 erreurs ruinent la plupart des échanges avec une IA :\n1. Une demande trop vague\n2. Croire sans vérifier\n3. Partager des données sensibles\n4. S'arrêter à la première réponse\n\nLa bonne nouvelle : chacune se corrige en quelques secondes, avec un peu de contexte, une deuxième passe et un coup d'œil critique.\n\n📌 Enregistrez ce post pour garder le prompt de correction sous la main.\n\nEt vous, laquelle de ces erreurs avez-vous déjà faite ? 👇\n\nContenu préparé avec l'aide de l'IA et relu avant publication.\n\n#intelligenceartificielle #IA #prompt #astuceIA #productivité #chatbot #apprendrelIA #shortcutia",
-  "publie": null,
+  "publie": {
+    "id": "18140001550670879",
+    "le": "2026-12-22T07:47:20.866309+00:00"
+  },
   "images": [
     "slide-1.jpg",
     "slide-2.jpg",
