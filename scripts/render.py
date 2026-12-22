@@ -3,6 +3,8 @@ import datetime
 import json
 import pathlib
 import re
+import shutil
+import subprocess
 import sys
 
 import yaml
@@ -39,6 +41,51 @@ def accent(texte):
     return Markup(re.sub(r"\*(.+?)\*", r"<em>\1</em>", t))
 
 
+def creer_reel(dossier: pathlib.Path, images, cfg):
+    """Vidéo verticale 1080x1920 : chaque diapo centrée sur un fond flou, transitions glissées."""
+    reglages = cfg.get("reel", {})
+    if not reglages.get("actif", True) or len(images) < 2:
+        return None
+    if not shutil.which("ffmpeg"):
+        print("ffmpeg absent : pas de Reel cette fois.")
+        return None
+    duree = float(reglages.get("secondes_par_diapo", 3.5))
+    fondu = 0.5
+    cmd = ["ffmpeg", "-y", "-loglevel", "error"]
+    for img in images:
+        cmd += ["-loop", "1", "-t", str(duree), "-framerate", "30", "-i", str(dossier / img)]
+    musique = reglages.get("musique")
+    if musique and (ROOT / musique).exists():
+        cmd += ["-stream_loop", "-1", "-i", str(ROOT / musique)]
+    else:
+        cmd += ["-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100"]
+    n = len(images)
+    filtres = []
+    for i in range(n):
+        filtres.append(
+            f"[{i}:v]split[f{i}][b{i}];"
+            f"[b{i}]scale=-2:1920,crop=1080:1920,boxblur=30:3,eq=brightness=-0.18[fb{i}];"
+            f"[fb{i}][f{i}]overlay=(W-w)/2:(H-h)/2,format=yuv420p,setsar=1[v{i}]"
+        )
+    precedent, decalage = "v0", duree - fondu
+    for i in range(1, n):
+        sortie = f"x{i}"
+        filtres.append(f"[{precedent}][v{i}]xfade=transition=slideleft:duration={fondu}:offset={decalage:.2f}[{sortie}]")
+        precedent, decalage = sortie, decalage + duree - fondu
+    total = duree * n - fondu * (n - 1)
+    cmd += ["-filter_complex", ";".join(filtres), "-map", f"[{precedent}]", "-map", f"{n}:a",
+            "-t", f"{total:.2f}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "22",
+            "-pix_fmt", "yuv420p", "-r", "30", "-c:a", "aac", "-b:a", "128k", "-ar", "44100",
+            "-movflags", "+faststart", str(dossier / "reel.mp4")]
+    try:
+        subprocess.run(cmd, check=True)
+    except subprocess.CalledProcessError as e:
+        print(f"Création du Reel impossible ({e}) : le carrousel reste prêt.")
+        return None
+    print(f"Reel créé ({total:.0f} s)")
+    return "reel.mp4"
+
+
 def render(dossier: pathlib.Path):
     cfg = yaml.safe_load((ROOT / "config.yaml").read_text(encoding="utf-8"))
     post = json.loads((dossier / "post.json").read_text(encoding="utf-8"))
@@ -64,6 +111,7 @@ def render(dossier: pathlib.Path):
         nav.close()
     page_html.unlink()
     post["images"] = images
+    post["reel"] = creer_reel(dossier, images, cfg)
     (dossier / "post.json").write_text(json.dumps(post, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"{len(images)} images créées dans {dossier}")
 
