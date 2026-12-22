@@ -46,8 +46,8 @@ def appel(methode, chemin, **params):
     return r.json()
 
 
-def attendre(conteneur):
-    for _ in range(30):
+def attendre(conteneur, essais=30):
+    for _ in range(essais):
         etat = appel("GET", conteneur, fields="status_code").get("status_code")
         if etat == "FINISHED":
             return
@@ -77,8 +77,20 @@ def publier(dossier: pathlib.Path):
     media = appel("POST", f"{UID}/media_publish", creation_id=conteneur)["id"]
 
     post["publie"] = {"id": media, "le": datetime.datetime.now(datetime.timezone.utc).isoformat()}
+    print(f"Carrousel publié : {post['titre_court']} (id {media})")
+
+    # Reel : en plus du carrousel. Un échec du Reel n'annule jamais le carrousel.
+    if post.get("reel") and CFG.get("reel", {}).get("publier", False):
+        try:
+            conteneur_v = appel("POST", f"{UID}/media", media_type="REELS",
+                                video_url=f"{BASE}/{rel}/{post['reel']}", caption=legende,
+                                share_to_feed="true" if CFG["reel"].get("dans_le_fil") else "false")["id"]
+            attendre(conteneur_v, essais=60)
+            post["publie"]["reel_id"] = appel("POST", f"{UID}/media_publish", creation_id=conteneur_v)["id"]
+            print("Reel publié")
+        except Exception as e:
+            print(f"Reel non publié (le carrousel, lui, est en ligne) : {e}")
     (dossier / "post.json").write_text(json.dumps(post, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"Publié : {post['titre_court']} (id {media})")
 
 
 def main():
