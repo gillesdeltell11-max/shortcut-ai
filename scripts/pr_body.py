@@ -13,6 +13,8 @@ base = f"https://raw.githubusercontent.com/{depot}/{branche}/{dossier.as_posix()
 print("## Aperçu du carrousel\n")
 for img in post["images"]:
     print(f"![{img}]({base}/{img})\n")
+if post.get("reel"):
+    print(f"🎬 **Reel (vidéo)** : [regarder la vidéo]({base}/{post['reel']})\n")
 print("## Légende\n")
 print("```\n" + post["legende_finale"] + "\n```\n")
 if post.get("source_lien"):
