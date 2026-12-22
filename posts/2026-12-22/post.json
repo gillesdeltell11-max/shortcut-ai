@@ -1,0 +1,97 @@
+{
+  "angles_envisages": [
+    "Ces *4 erreurs* que vous faites sûrement avec l'IA (identification bienveillante)",
+    "Votre IA vous a déjà *menti* sans que vous le sachiez (curiosité sur les erreurs de l'IA)",
+    "Pourquoi l'IA vous répond *toujours* à côté (frustration commune)",
+    "Ne confiez *jamais* ça à une IA (peur et protection des données)",
+    "Le seul réflexe qui rend n'importe quelle IA *2 fois* meilleure (promesse de gain, risque d'exagération)"
+  ],
+  "angle_retenu": "Le n°1 : le lecteur se reconnaît d'emblée (« vous faites sûrement »), le chiffre promet une liste courte, et chaque erreur vient avec sa correction immédiate.",
+  "titre_court": "4 erreurs courantes avec l'IA",
+  "slides": [
+    {
+      "type": "titre",
+      "kicker": "Erreurs courantes",
+      "titre": "Ces *4 erreurs* que vous faites sûrement avec l'IA",
+      "sous_titre": "Pas de panique : presque tout le monde les fait, et chacune se corrige en 30 secondes."
+    },
+    {
+      "type": "comparaison",
+      "kicker": "Erreur n°1",
+      "titre": "Une demande *trop vague*",
+      "avant": "Écris un email pour mon chef.",
+      "avant_effet": "Texte générique, à réécrire presque entièrement.",
+      "apres": "Rédige un email court et poli à mon responsable pour décaler notre réunion de jeudi à vendredi. Ton cordial, 5 lignes maximum.",
+      "apres_effet": "Un email prêt à envoyer, au bon ton."
+    },
+    {
+      "type": "liste",
+      "kicker": "Erreurs n°2 et 3",
+      "titre": "Une confiance *aveugle*",
+      "points": [
+        {
+          "titre": "2. Tout croire sans vérifier",
+          "detail": "L'IA peut se tromper avec aplomb. Revérifiez chiffres, dates, noms et sources."
+        },
+        {
+          "titre": "3. Confier des données sensibles",
+          "detail": "Jamais de mot de passe, d'IBAN ni de document confidentiel."
+        }
+      ]
+    },
+    {
+      "type": "chat",
+      "kicker": "Erreur n°4",
+      "titre": "S'arrêter à la *1re réponse*",
+      "prompt": "Relis ta réponse comme un critique exigeant. Qu'est-ce qui est flou, trop long ou douteux ? Liste les faiblesses, puis propose une version améliorée et plus courte.",
+      "resultat_intro": "Vous obtenez en retour :",
+      "resultat": [
+        "Les points faibles de la première version",
+        "Les passages à vérifier de votre côté",
+        "Une nouvelle version plus claire et plus courte"
+      ]
+    },
+    {
+      "type": "liste",
+      "kicker": "À retenir",
+      "titre": "Vos *3 réflexes* dès demain",
+      "points": [
+        {
+          "titre": "Donnez le contexte et le but",
+          "detail": "Qui, pour quoi, quel ton, quelle longueur."
+        },
+        {
+          "titre": "Demandez-lui de se critiquer",
+          "detail": "Une deuxième passe améliore presque toujours le résultat."
+        },
+        {
+          "titre": "Vérifiez avant de partager",
+          "detail": "Relisez et contrôlez ce qui compte vraiment."
+        }
+      ]
+    }
+  ],
+  "legende": "Si vous vous êtes reconnu(e), c'est normal : on a tous commencé comme ça. 🙂\n\nCes 4 erreurs ruinent la plupart des échanges avec une IA :\n1. Une demande trop vague\n2. Croire sans vérifier\n3. Partager des données sensibles\n4. S'arrêter à la première réponse\n\nLa bonne nouvelle : chacune se corrige en quelques secondes, avec un peu de contexte, une deuxième passe et un coup d'œil critique.\n\n📌 Enregistrez ce post pour garder le prompt de correction sous la main.\n\nEt vous, laquelle de ces erreurs avez-vous déjà faite ? 👇",
+  "hashtags": [
+    "#intelligenceartificielle",
+    "#IA",
+    "#prompt",
+    "#astuceIA",
+    "#productivité",
+    "#chatbot",
+    "#apprendrelIA",
+    "#shortcutia"
+  ],
+  "source_lien": "",
+  "source_nom": "",
+  "date": "2026-12-22",
+  "legende_finale": "Si vous vous êtes reconnu(e), c'est normal : on a tous commencé comme ça. 🙂\n\nCes 4 erreurs ruinent la plupart des échanges avec une IA :\n1. Une demande trop vague\n2. Croire sans vérifier\n3. Partager des données sensibles\n4. S'arrêter à la première réponse\n\nLa bonne nouvelle : chacune se corrige en quelques secondes, avec un peu de contexte, une deuxième passe et un coup d'œil critique.\n\n📌 Enregistrez ce post pour garder le prompt de correction sous la main.\n\nEt vous, laquelle de ces erreurs avez-vous déjà faite ? 👇\n\nContenu préparé avec l'aide de l'IA et relu avant publication.\n\n#intelligenceartificielle #IA #prompt #astuceIA #productivité #chatbot #apprendrelIA #shortcutia",
+  "publie": null,
+  "images": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg",
+    "slide-5.jpg"
+  ]
+}
