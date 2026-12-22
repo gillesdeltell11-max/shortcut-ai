@@ -1,0 +1,83 @@
+{
+  "titre_court": "70 astuces IA de Google en 2026",
+  "source_nom": "Google – The Keyword (blog)",
+  "source_lien": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+  "slides": [
+    {
+      "type": "titre",
+      "kicker": "Astuce IA",
+      "titre": "*70 astuces* IA à piocher sans attendre",
+      "sous_titre": "Google réunit ses meilleurs conseils et prompts de l'année, voici comment en profiter."
+    },
+    {
+      "type": "liste",
+      "kicker": "Ce qu'il y a dedans",
+      "titre": "Le récap de Google",
+      "points": [
+        {
+          "titre": "70 conseils et prompts",
+          "detail": "Une sélection des plus utiles de 2026."
+        },
+        {
+          "titre": "Neuf thèmes différents",
+          "detail": "Chacun peut y trouver un sujet proche de son quotidien."
+        },
+        {
+          "titre": "Du concret à copier",
+          "detail": "Des idées à tester, pas de la théorie."
+        }
+      ]
+    },
+    {
+      "type": "chat",
+      "kicker": "À copier",
+      "titre": "Un prompt pour trouver votre astuce",
+      "prompt": "Je suis [votre métier]. Chaque semaine, je dois [décrire une tâche, sans données confidentielles]. Propose-moi 3 façons de gagner du temps avec une IA, puis écris le prompt à copier pour la première idée.",
+      "resultat_intro": "Ce que vous obtenez :",
+      "resultat": [
+        "3 pistes adaptées à votre tâche",
+        "Un prompt prêt à coller",
+        "À ajuster selon votre cas"
+      ]
+    },
+    {
+      "type": "liste",
+      "kicker": "À faire maintenant",
+      "titre": "Votre plan en 3 étapes",
+      "points": [
+        {
+          "titre": "Ouvrez le récap de Google",
+          "detail": "Repérez le thème qui vous parle le plus."
+        },
+        {
+          "titre": "Testez une seule astuce",
+          "detail": "Essayez-la aujourd'hui sur une vraie tâche."
+        },
+        {
+          "titre": "Adaptez le prompt",
+          "detail": "Remplacez les crochets par votre situation."
+        }
+      ]
+    }
+  ],
+  "legende": "Google vient de publier un récapitulatif de 70 conseils et prompts pour 2026, répartis sur neuf thèmes.\n\nInutile de tout lire : choisissez une seule astuce, testez-la aujourd'hui sur une vraie tâche.\n\nPas d'idée ? Le prompt de la diapo 3 vous aide à trouver par où commencer.\n\nUn réflexe à garder : ne confiez jamais de données personnelles ou confidentielles à une IA.\n\nQuelle tâche de votre semaine aimeriez-vous automatiser en premier ? 👇",
+  "hashtags": [
+    "#intelligenceartificielle",
+    "#IA",
+    "#productivite",
+    "#astuces",
+    "#prompt",
+    "#outilsIA",
+    "#travailsmart",
+    "#shortcutia"
+  ],
+  "date": "2026-12-22",
+  "legende_finale": "Google vient de publier un récapitulatif de 70 conseils et prompts pour 2026, répartis sur neuf thèmes.\n\nInutile de tout lire : choisissez une seule astuce, testez-la aujourd'hui sur une vraie tâche.\n\nPas d'idée ? Le prompt de la diapo 3 vous aide à trouver par où commencer.\n\nUn réflexe à garder : ne confiez jamais de données personnelles ou confidentielles à une IA.\n\nQuelle tâche de votre semaine aimeriez-vous automatiser en premier ? 👇\n\nSource : Google – The Keyword (blog) https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/\nContenu préparé avec l'aide de l'IA et relu avant publication.\n\n#intelligenceartificielle #IA #productivite #astuces #prompt #outilsIA #travailsmart #shortcutia",
+  "publie": null,
+  "images": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg"
+  ]
+}
