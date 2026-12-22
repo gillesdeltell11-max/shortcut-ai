@@ -2,56 +2,110 @@
 <html lang="fr"><head><meta charset="utf-8">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
+:root{--a:{{ p.a }};--b:{{ p.b }};--acc:{{ p.acc }};--mk:{{ p.mk }};--ink:#14121a;--mk2:{{ p.mk2 }}}
 body{font-family:Inter,"DejaVu Sans",sans-serif;background:#222}
-.slide{width:1080px;height:1350px;position:relative;overflow:hidden;background:#0f1220;color:#f4f1ea;padding:90px 84px;display:flex;flex-direction:column}
-.slide::before{content:"";position:absolute;width:900px;height:900px;border-radius:50%;background:radial-gradient(circle,#ff7a45 0%,rgba(255,122,69,0) 65%);top:-380px;right:-380px;opacity:.35}
-.brand{font-weight:700;font-size:30px;letter-spacing:.5px;display:flex;align-items:center;gap:14px;position:relative}
-.dot{width:22px;height:22px;border-radius:6px;background:#ff7a45}
-.num{position:absolute;top:96px;right:84px;font-size:28px;color:#9aa0b4}
-.corps{flex:1;min-height:0;display:flex;flex-direction:column;position:relative}
-.kicker{margin-top:150px;font-size:34px;color:#ff7a45;font-weight:600;text-transform:uppercase;letter-spacing:3px}
-h1{font-size:108px;line-height:1.03;font-weight:800;margin-top:30px;letter-spacing:-2px}
-h1 em{font-style:normal;color:#ff7a45}
-.sub{font-size:40px;line-height:1.35;color:#c9ccd8;margin-top:46px;max-width:860px}
-.foot{margin-top:30px;display:flex;justify-content:space-between;align-items:center;gap:20px;font-size:28px;color:#9aa0b4;position:relative}
-.swipe{background:#f4f1ea;color:#0f1220;padding:18px 34px;border-radius:40px;font-weight:700;font-size:30px;white-space:nowrap}
-.ia{font-size:23px;color:#7d839a}
-.win{margin-top:60px;background:#181c2e;border:2px solid #2a3050;border-radius:34px;overflow:hidden}
-.bar{height:70px;background:#20253b;display:flex;align-items:center;gap:14px;padding:0 30px}
-.bar span{width:18px;height:18px;border-radius:50%;background:#3a4166}
-.bar b{margin-left:20px;font-size:24px;color:#9aa0b4;font-weight:500}
-.chat{padding:40px 36px;display:flex;flex-direction:column;gap:30px}
-.me{align-self:flex-end;background:#ff7a45;color:#1a1208;border-radius:30px 30px 8px 30px;padding:28px 34px;font-size:31px;line-height:1.38;max-width:820px;font-weight:500}
-.bot{align-self:flex-start;background:#262c45;border-radius:30px 30px 30px 8px;padding:28px 34px;font-size:30px;line-height:1.45;max-width:850px}
-.bot li{margin-left:34px;margin-top:8px}
-.tag{font-size:22px;text-transform:uppercase;letter-spacing:2px;color:#9aa0b4;margin-bottom:10px;font-weight:600}
-.steps{margin-top:70px;display:flex;flex-direction:column;gap:40px}
-.step{display:flex;gap:34px;align-items:flex-start}
-.step i{font-style:normal;flex:0 0 86px;height:86px;border-radius:24px;background:#ff7a45;color:#0f1220;font-weight:800;font-size:44px;display:flex;align-items:center;justify-content:center}
-.step p{font-size:40px;line-height:1.3;padding-top:8px;font-weight:600}
-.step small{display:block;color:#9aa0b4;font-size:30px;margin-top:6px;font-weight:400}
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;padding:80px 84px 70px;display:flex;flex-direction:column}
+.fonce{background:linear-gradient(150deg,var(--a) 0%,var(--b) 100%);color:#fff}
+.fonce::after{content:"";position:absolute;width:760px;height:760px;border-radius:50%;border:90px solid rgba(255,255,255,.08);right:-300px;bottom:-280px}
+.clair{background:#fbf7f0;color:var(--ink)}
+.clair::before{content:"";position:absolute;left:0;top:0;width:100%;height:18px;background:linear-gradient(90deg,var(--a),var(--b))}
+.haut{display:flex;justify-content:space-between;align-items:center;position:relative;z-index:2}
+.handle{font-weight:800;font-size:30px;padding:12px 26px;border-radius:40px}
+.fonce .handle{background:rgba(255,255,255,.18)}
+.clair .handle{background:#fff;box-shadow:0 4px 18px rgba(0,0,0,.08)}
+.points{display:flex;gap:10px}
+.points i{width:16px;height:16px;border-radius:50%;background:currentColor;opacity:.25}
+.points i.on{opacity:1;width:44px;border-radius:10px}
+.corps{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;position:relative;z-index:2}
+.kicker{display:inline-block;align-self:flex-start;font-weight:800;font-size:28px;letter-spacing:3px;text-transform:uppercase;padding:12px 24px;border-radius:12px;margin-bottom:34px}
+.fonce .kicker{background:#fff;color:var(--a)}
+.clair .kicker{background:var(--acc);color:#fff}
+h1{font-size:122px;line-height:1.0;font-weight:900;letter-spacing:-4px}
+h1 em,h2 em{font-style:normal;background:var(--mk);color:var(--ink);padding:0 14px;border-radius:14px;box-decoration-break:clone;-webkit-box-decoration-break:clone;display:inline;line-height:1.18}
+.sub{font-size:44px;line-height:1.3;margin-top:44px;font-weight:600;opacity:.92;max-width:880px}
+h2{font-size:72px;line-height:1.1;font-weight:900;letter-spacing:-1.5px;margin-bottom:40px}
+.clair h2 em{background:var(--mk2)}
+/* chat */
+.win{background:#fff;border-radius:34px;box-shadow:0 20px 60px rgba(20,18,26,.14);overflow:hidden}
+.bar{height:66px;background:#f1ece4;display:flex;align-items:center;gap:12px;padding:0 28px}
+.bar span{width:18px;height:18px;border-radius:50%;background:#d9d1c4}
+.bar b{margin-left:16px;font-size:24px;color:#8a8275;font-weight:600}
+.chat{padding:36px;display:flex;flex-direction:column;gap:28px}
+.me{align-self:flex-end;background:linear-gradient(135deg,var(--a),var(--b));color:#fff;border-radius:30px 30px 8px 30px;padding:34px 38px;font-size:40px;line-height:1.4;font-weight:600;max-width:860px}
+.copie{align-self:flex-end;font-size:22px;font-weight:800;color:var(--acc);letter-spacing:2px;text-transform:uppercase;margin-top:-14px}
+.bot{align-self:flex-start;background:#f6f2ea;border-radius:30px 30px 30px 8px;padding:30px 36px;font-size:36px;line-height:1.45;max-width:880px}
+.bot li{margin-left:32px;margin-top:6px}
+/* liste */
+.items{display:flex;flex-direction:column;gap:34px}
+.item{display:flex;gap:36px;align-items:center;background:#fff;border-radius:32px;padding:40px 40px;box-shadow:0 10px 34px rgba(20,18,26,.08)}
+.num{flex:0 0 110px;height:110px;border-radius:30px;background:linear-gradient(135deg,var(--a),var(--b));color:#fff;font-weight:900;font-size:62px;display:flex;align-items:center;justify-content:center}
+.item p{font-size:48px;font-weight:800;line-height:1.2}
+.item small{display:block;font-size:35px;font-weight:500;color:#6d6658;margin-top:8px;line-height:1.3}
+/* avant / après */
+.cmp{display:flex;flex-direction:column;gap:34px}
+.box{border-radius:30px;padding:40px 42px;font-size:38px;line-height:1.4;font-weight:600;position:relative}
+.box .tag{display:inline-block;font-size:24px;font-weight:900;letter-spacing:3px;padding:8px 20px;border-radius:10px;color:#fff;margin-bottom:18px}
+.box .eff{display:block;font-size:32px;font-weight:500;margin-top:16px;opacity:.8}
+.avant{background:#ffe9e7;border:4px solid #ff5a4e}.avant .tag{background:#ff5a4e}
+.apres{background:#e4f8ec;border:4px solid #17b35d}.apres .tag{background:#17b35d}
+/* variantes de couverture */
+.v1 .corps{align-items:center;text-align:center}
+.v1 .kicker{align-self:center}
+.v1 h1{font-size:132px}
+.v1 .sub{margin-left:auto;margin-right:auto}
+.v2.fonce{background:#121016}
+.v2.fonce::after{border-color:var(--b);opacity:.35}
+.v2 h1 em{background:linear-gradient(120deg,var(--a),var(--b));color:#fff}
+.v2 .kicker{background:var(--mk);color:var(--ink)}
+/* bas */
+.bas{display:flex;justify-content:space-between;align-items:center;gap:20px;position:relative;z-index:2;margin-top:26px}
+.ia{font-size:22px;opacity:.6;max-width:520px}
+.next{display:flex;align-items:center;gap:16px;font-weight:800;font-size:30px}
+.next span{width:84px;height:84px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:44px}
+.fonce .next span{background:#fff;color:var(--a)}
+.clair .next span{background:var(--ink);color:#fff}
+.save{display:flex;align-items:center;gap:18px;white-space:nowrap;background:var(--ink);color:#fff;font-weight:800;font-size:34px;padding:22px 34px;border-radius:24px}
+.fonce .save{background:#fff;color:var(--ink)}
+.save svg{width:36px;height:44px}
 </style></head><body>
+{% set n = slides|length %}
 {% for s in slides %}
-<section class="slide" id="s{{ loop.index }}">
-  <div class="brand"><div class="dot"></div>{{ compte }}</div>
-  <div class="num">{{ loop.index }}/{{ slides|length }}</div>
+{% set idx = loop.index0 %}
+{% set dernier = loop.last %}
+{% set fonce = loop.first or (dernier and s.type == "titre") %}
+<section class="slide {{ 'fonce' if fonce else 'clair' }}{{ ' v' ~ v if loop.first else '' }}" id="s{{ loop.index }}">
+  <div class="haut">
+    <div class="handle">@{{ compte }}</div>
+    <div class="points">{% for k in range(n) %}<i class="{{ 'on' if k == idx else '' }}"></i>{% endfor %}</div>
+  </div>
   <div class="corps">
   {% if s.type == "chat" %}
+    {% if s.kicker %}<div class="kicker">{{ s.kicker }}</div>{% endif %}
+    {% if s.titre %}<h2>{{ s.titre | accent }}</h2>{% endif %}
     <div class="win">
       <div class="bar"><span></span><span></span><span></span><b>Assistant IA</b></div>
       <div class="chat">
         <div class="me">{{ s.prompt }}</div>
-        <div class="bot"><div class="tag">Résultat</div>
+        <div class="copie">À copier ↑</div>
+        <div class="bot">
           {% if s.resultat_intro %}<b>{{ s.resultat_intro }}</b>{% endif %}
           <ul>{% for l in s.resultat or [] %}<li>{{ l }}</li>{% endfor %}</ul>
         </div>
       </div>
     </div>
+  {% elif s.type == "comparaison" %}
+    {% if s.kicker %}<div class="kicker">{{ s.kicker }}</div>{% endif %}
+    {% if s.titre %}<h2>{{ s.titre | accent }}</h2>{% endif %}
+    <div class="cmp">
+      <div class="box avant"><span class="tag">AVANT</span><br>« {{ s.avant }} »{% if s.avant_effet %}<span class="eff">→ {{ s.avant_effet }}</span>{% endif %}</div>
+      <div class="box apres"><span class="tag">APRÈS</span><br>« {{ s.apres }} »{% if s.apres_effet %}<span class="eff">→ {{ s.apres_effet }}</span>{% endif %}</div>
+    </div>
   {% elif s.type == "liste" %}
     {% if s.kicker %}<div class="kicker">{{ s.kicker }}</div>{% endif %}
-    <div class="steps">
-      {% for p in s.points or [] %}
-      <div class="step"><i>{{ loop.index }}</i><p>{{ p.titre }}{% if p.detail %}<small>{{ p.detail }}</small>{% endif %}</p></div>
+    {% if s.titre %}<h2>{{ s.titre | accent }}</h2>{% endif %}
+    <div class="items">
+      {% for pt in s.points or [] %}
+      <div class="item"><div class="num">{{ loop.index }}</div><p>{{ pt.titre }}{% if pt.detail %}<small>{{ pt.detail }}</small>{% endif %}</p></div>
       {% endfor %}
     </div>
   {% else %}
@@ -60,18 +114,21 @@ h1 em{font-style:normal;color:#ff7a45}
     {% if s.sous_titre %}<p class="sub">{{ s.sous_titre }}</p>{% endif %}
   {% endif %}
   </div>
-  <div class="foot">
-    <span class="ia">{% if s.type == "chat" %}Capture illustrative, aucune marque réelle{% else %}Préparé avec l'aide de l'IA · relu par un humain{% endif %}</span>
-    <span class="swipe">{% if loop.last %}Enregistrez 🔖{% else %}Glissez →{% endif %}</span>
+  <div class="bas">
+    <span class="ia">{% if s.type == "chat" %}Capture illustrative · aucune marque réelle{% else %}Préparé avec l'aide de l'IA · relu par un humain{% endif %}</span>
+    {% if dernier %}
+      <div class="save"><svg viewBox="0 0 24 30"><path d="M2 2h20v26l-10-7-10 7z" fill="currentColor"/></svg>Enregistrez ce post</div>
+    {% else %}
+      <div class="next">Glissez<span>→</span></div>
+    {% endif %}
   </div>
 </section>
 {% endfor %}
 <script>
-// Réduit automatiquement la taille du texte s'il déborde de la zone
 document.querySelectorAll('.corps').forEach(c => {
-  const els = c.querySelectorAll('h1,.sub,.me,.bot,.step p,.step small');
+  const els = c.querySelectorAll('h1,h2,.sub,.me,.bot,.item p,.item small,.box,.box .eff,.num');
   let k = 1, guard = 0;
-  while (c.scrollHeight > c.clientHeight + 1 && guard++ < 40) {
+  while (c.scrollHeight > c.clientHeight + 1 && guard++ < 50) {
     k *= 0.95;
     els.forEach(e => {
       if (!e.dataset.fs) e.dataset.fs = parseFloat(getComputedStyle(e).fontSize);
