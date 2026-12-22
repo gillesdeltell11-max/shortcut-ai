@@ -1,5 +1,5 @@
 # ─────────────────────────────────────────────
-#  Réglages du compte shortcut.ai
+#  Réglages du compte shortcut.ia
 # ─────────────────────────────────────────────
 
 compte:
@@ -7,31 +7,65 @@ compte:
 
 ia:
   modele: "claude-sonnet-5-5"  # modèle utilisé pour rédiger
-  max_tokens: 3000
+  max_tokens: 4000
 
 veille:
-  heures: 48                   # ne garder que les articles des 48 dernières heures
-  # Flux RSS officiels. On s'en sert pour TROUVER des sujets :
-  # l'IA résume avec ses propres mots et cite la source, elle ne recopie jamais.
+  heures: 72                   # ne garder que les articles des 72 dernières heures
+  # Flux RSS officiels : ils servent à TROUVER des sujets d'actualité (le vendredi surtout).
+  # L'IA résume avec ses propres mots et cite la source, elle ne recopie jamais.
   # Un flux qui ne répond pas est simplement ignoré.
   flux:
-    - "https://news.ycombinator.com/rss"
-    - "https://huggingface.co/blog/feed.xml"
+    - "https://www.blogdumoderateur.com/feed/"
+    - "https://www.frandroid.com/feed"
     - "https://github.blog/feed/"
     - "https://blog.google/technology/ai/rss/"
+    - "https://huggingface.co/blog/feed.xml"
 
-# Thèmes « intemporels » utilisés quand la veille ne trouve rien d'intéressant
+# Un format différent chaque jour (lundi = 1er de la liste … dimanche = 7e).
+# Vous pouvez modifier les textes librement ; "actu: true" = le format peut s'appuyer sur l'actualité.
+formats:
+  - nom: "Le prompt de la semaine"
+    consigne: "Un seul prompt très puissant pour une situation que tout le monde vit, présenté comme un secret à copier. Diapo chat obligatoire avec le prompt complet."
+  - nom: "Les erreurs que tout le monde fait"
+    consigne: "3 à 5 erreurs courantes quand on utilise une IA (et comment les corriger). Ton bienveillant, le lecteur doit se reconnaître."
+  - nom: "Avant / Après"
+    consigne: "Comparer un prompt banal et un prompt bien construit pour la même demande, et montrer la différence de résultat. Utiliser la diapo de type « comparaison »."
+  - nom: "La fonction cachée"
+    consigne: "Une possibilité méconnue d'un assistant IA grand public (analyser une photo, dicter, résumer un PDF, traduire un menu…) qui surprend. Décrire la fonction de façon générique si tu n'es pas certain de son nom exact."
+  - nom: "L'actu IA expliquée simplement"
+    consigne: "Une nouveauté IA grand public expliquée en 30 secondes : ce que c'est, ce que ça change pour le lecteur, comment l'essayer."
+    actu: true
+  - nom: "L'IA dans la vie perso"
+    consigne: "Un usage du quotidien hors travail : cuisine avec ce qu'il reste au frigo, organiser un voyage, aider les enfants à réviser sans faire à leur place, préparer un entretien, gérer un budget…"
+  - nom: "Gagner 1 heure par semaine"
+    consigne: "Une routine ou une mini-méthode en 3 étapes pour gagner du temps chaque semaine (emails, réunions, notes, planning). Concret et réaliste."
+
+# Réservoir d'idées dans lequel l'IA pioche (vous pouvez en ajouter)
 themes_secours:
-  - "trier et répondre à ses emails plus vite avec l'IA"
-  - "résumer un long document PDF en 5 points"
-  - "préparer une réunion en 10 minutes avec un assistant IA"
-  - "écrire un bon prompt : rôle, contexte, format attendu"
-  - "transformer des notes en vrac en plan clair"
-  - "créer une checklist à partir d'une procédure"
-  - "corriger et reformuler un texte sans changer le sens"
-  - "organiser sa semaine avec l'IA"
-  - "vérifier une information donnée par une IA"
+  - "répondre à un email délicat sans s'énerver"
+  - "préparer un entretien d'embauche avec l'IA comme recruteur fictif"
+  - "transformer une photo du frigo en idée de recette"
+  - "faire réviser un enfant avec des questions, sans lui donner les réponses"
+  - "résumer une longue réunion en décisions et actions"
+  - "écrire un CV ou une lettre de motivation sans que ça sonne robot"
+  - "planifier un voyage en 10 minutes avec un budget"
+  - "apprendre une langue en conversant avec l'IA"
+  - "vérifier une information donnée par une IA (elle peut se tromper)"
+  - "demander à l'IA de poser des questions avant de répondre"
+  - "donner un rôle à l'IA pour de meilleures réponses"
+  - "faire critiquer son propre texte par l'IA"
+  - "expliquer un document administratif compliqué simplement"
+  - "organiser sa semaine à partir d'une liste en vrac"
+  - "préparer une présentation en 15 minutes"
+  - "négocier ou argumenter : s'entraîner face à l'IA"
+  - "créer une checklist pour ne plus rien oublier"
+  - "traduire et adapter un message, pas seulement le traduire"
   - "protéger ses données personnelles quand on utilise une IA"
+  - "trouver un cadeau original avec l'IA"
+  - "gérer son budget du mois avec un tableau généré par l'IA"
+  - "écrire un message d'anniversaire ou de remerciement personnel"
+  - "comprendre un sujet complexe comme si on avait 10 ans"
+  - "préparer une réunion de parents ou un rendez-vous important"
 
 instagram:
-  version_api: "v27.0"         # version de l'API Instagram (à mettre à jour si Meta la retire)
+  version_api: "v27.0"         # version de l'API Meta (à mettre à jour si Meta la retire)
