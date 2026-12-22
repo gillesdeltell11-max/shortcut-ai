@@ -1,0 +1,83 @@
+{
+  "angles_envisages": [
+    "Votre voyage prêt en 10 minutes, sans 15 onglets ouverts",
+    "Le prompt qui évite les pièges à touristes",
+    "Arrêtez de demander « un itinéraire » à l'IA (le prompt banal donne un plan banal)",
+    "Ce que votre IA peut faire pour vos vacances et que personne n'utilise (valise, phrases utiles, plan B)",
+    "Faites relire votre itinéraire par l'IA avant de partir : trajets trop longs, journées surchargées"
+  ],
+  "angle_retenu": "L'angle 3, car il fait reconnaître une erreur que tout le monde commet et le contraste avant/après prouve l'astuce en un coup d'œil.",
+  "titre_court": "Arrêtez de demander un itinéraire",
+  "slides": [
+    {
+      "type": "titre",
+      "kicker": "IA & Voyage",
+      "titre": "Arrêtez de demander *« un itinéraire »* à l'IA",
+      "sous_titre": "Cinq infos de plus, et votre plan de voyage devient enfin le vôtre."
+    },
+    {
+      "type": "comparaison",
+      "kicker": "Avant / Après",
+      "titre": "Le même voyage, *deux* prompts",
+      "avant": "Fais-moi un itinéraire de 4 jours à Lisbonne.",
+      "avant_effet": "Les mêmes visites que tout le monde, sans logique.",
+      "apres": "Itinéraire de 4 jours à Lisbonne pour un couple, budget moyen, sans voiture. On aime marcher et bien manger, pas les musées. Maximum 2 activités par jour, rythme calme. Donne un plan par demi-journée.",
+      "apres_effet": "Un plan réaliste, adapté à vos goûts et à votre rythme."
+    },
+    {
+      "type": "chat",
+      "kicker": "Astuce méconnue",
+      "titre": "Faites *relire* votre plan",
+      "prompt": "Relis mon itinéraire : repère les trajets trop longs, les journées trop chargées et les lieux qui peuvent être fermés certains jours. Propose un plan B en cas de pluie. Voici mon programme : [collez-le ici]",
+      "resultat_intro": "L'IA peut vous répondre, par exemple :",
+      "resultat": [
+        "Jour 2 : 5 visites, c'est trop. Gardez-en 3.",
+        "Vérifiez les jours de fermeture de ce musée.",
+        "Plan B pluie : un café-librairie ou un marché couvert."
+      ]
+    },
+    {
+      "type": "liste",
+      "kicker": "À retenir",
+      "titre": "3 réflexes avant de *partir*",
+      "sous_titre": "Jamais de passeport ni de numéro de réservation dans le chat.",
+      "points": [
+        {
+          "titre": "Donnez 5 infos clés",
+          "detail": "Durée, budget, rythme, goûts, et qui voyage."
+        },
+        {
+          "titre": "Faites relire, puis vérifiez",
+          "detail": "Horaires et tarifs changent : confirmez sur les sites officiels."
+        },
+        {
+          "titre": "Demandez aussi la valise",
+          "detail": "Une liste adaptée à la durée et aux activités."
+        }
+      ]
+    }
+  ],
+  "legende": "Votre dernier « itinéraire IA » ressemblait à une brochure ? Ce n'est pas l'outil, c'est la question. ✈️\n\nUn prompt vague donne un plan que tout le monde a déjà vu. Ajoutez la durée, le budget, le rythme, vos goûts et qui voyage : le résultat change complètement.\n\nBonus : collez votre programme et demandez à l'IA de le relire. Elle repère les journées trop chargées et propose un plan B.\n\nPensez toujours à vérifier horaires et tarifs sur les sites officiels. Ne partagez jamais votre passeport ni vos numéros de réservation.\n\n📌 Enregistrez ce post pour votre prochain voyage.\n\nQuelle est la destination que vous préparez en ce moment ?",
+  "hashtags": [
+    "#intelligenceartificielle",
+    "#ia",
+    "#voyage",
+    "#chatgpt",
+    "#astuces",
+    "#productivité",
+    "#vacances",
+    "#shortcutia"
+  ],
+  "source_lien": "",
+  "source_nom": "",
+  "date": "2026-12-22-08h04",
+  "legende_finale": "Votre dernier « itinéraire IA » ressemblait à une brochure ? Ce n'est pas l'outil, c'est la question. ✈️\n\nUn prompt vague donne un plan que tout le monde a déjà vu. Ajoutez la durée, le budget, le rythme, vos goûts et qui voyage : le résultat change complètement.\n\nBonus : collez votre programme et demandez à l'IA de le relire. Elle repère les journées trop chargées et propose un plan B.\n\nPensez toujours à vérifier horaires et tarifs sur les sites officiels. Ne partagez jamais votre passeport ni vos numéros de réservation.\n\n📌 Enregistrez ce post pour votre prochain voyage.\n\nQuelle est la destination que vous préparez en ce moment ?\n\nContenu préparé avec l'aide de l'IA et relu avant publication.\n\n#intelligenceartificielle #ia #voyage #chatgpt #astuces #productivité #vacances #shortcutia",
+  "publie": null,
+  "images": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg"
+  ],
+  "reel": null
+}
