@@ -67,5 +67,12 @@ themes_secours:
   - "comprendre un sujet complexe comme si on avait 10 ans"
   - "préparer une réunion de parents ou un rendez-vous important"
 
+reel:
+  actif: true                  # true = fabriquer la vidéo du Reel (lien dans la demande de validation)
+  publier: false               # false = vous publiez la vidéo vous-même avec une musique tendance ; true = publication automatique (sans musique)
+  secondes_par_diapo: 3.5
+  dans_le_fil: false           # true = le Reel apparaît aussi dans la grille du profil (doublon du carrousel)
+  musique: ""                  # facultatif : chemin d'un MP3 libre de droits déposé dans le dépôt, ex. "data/musique.mp3"
+
 instagram:
   version_api: "v27.0"         # version de l'API Meta (à mettre à jour si Meta la retire)
