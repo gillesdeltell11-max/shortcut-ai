@@ -1,0 +1,75 @@
+{
+  "angles_envisages": "[\"« Résume cette réunion » : la pire demande à l'IA (comparaison sur un cas que tout salarié connaît)\", \"Même question, deux résultats : l'écart entre un prompt banal et un prompt construit\", \"Faites réviser vos enfants avec l'IA sans leur donner les réponses\", \"La phrase d'une ligne qui change toutes les réponses de l'IA : donner un rôle\", \"Votre semaine en vrac, rangée en 2 minutes par l'IA\"]\n<parameter name=\"angle_retenu\">« Résume cette réunion » : le cas est universel, le lecteur s'y reconnaît tout de suite, et l'écart avant/après se voit en un coup d'œil (décisions, actions, responsables).",
+  "titre_court": "Résumer une réunion : avant/après",
+  "slides": [
+    {
+      "type": "titre",
+      "titre": "« Résume cette réunion » : la *pire* demande à l'IA",
+      "sous_titre": "Même réunion, même IA : voyez ce que change un prompt bien construit."
+    },
+    {
+      "type": "comparaison",
+      "kicker": "Avant / Après",
+      "titre": "Même *réunion*, deux résultats",
+      "avant": "Résume cette réunion.",
+      "avant_effet": "Un pavé vague, sans responsable ni date.",
+      "apres": "Tu es assistant de direction. Voici mes notes de réunion. Donne-moi : 1) les décisions prises, 2) les actions avec responsable et date, 3) les points restés flous. Maximum 10 lignes, en puces.",
+      "apres_effet": "Décisions, actions et zones floues, prêts à partager."
+    },
+    {
+      "type": "chat",
+      "kicker": "Étape suivante",
+      "titre": "Puis, le *compte rendu*",
+      "prompt": "Transforme ces actions en email de suivi pour l'équipe. Ton cordial, 5 lignes maximum, une action par puce, avec responsable et échéance. Ajoute la date de la prochaine réunion si elle est citée.",
+      "resultat_intro": "L'IA vous renvoie par exemple :",
+      "resultat": [
+        "Objet : Réunion du jour, décisions et actions",
+        "Bonjour à tous, voici l'essentiel.",
+        "• Action 1 : responsable, échéance",
+        "• Action 2 : responsable, échéance"
+      ]
+    },
+    {
+      "type": "liste",
+      "kicker": "À retenir",
+      "titre": "Votre *routine* en 3 gestes",
+      "points": [
+        {
+          "titre": "Donnez-lui un rôle",
+          "detail": "Il cadre le ton et le niveau de réponse."
+        },
+        {
+          "titre": "Imposez le format voulu",
+          "detail": "Puces, nombre de lignes, responsable et date."
+        },
+        {
+          "titre": "Anonymisez, relisez, puis envoyez",
+          "detail": "L'IA peut se tromper ; retirez les données sensibles."
+        }
+      ]
+    }
+  ],
+  "legende": "Vous écrivez « résume » et l'IA vous rend un pavé inutilisable ? Le problème vient rarement de l'IA.\n\nDans ce post, la même réunion donne deux résultats très différents. La seule variable : la qualité de la demande.\n\nLe secret tient en 3 ingrédients : un rôle, un format précis, et ce que vous voulez retrouver (décisions, actions, points flous).\n\nAvant de coller vos notes, retirez les noms et les informations confidentielles. Et relisez toujours le résultat avant de l'envoyer.\n\nEnregistrez ce post pour le retrouver à votre prochaine réunion.\n\nQuelle réunion de la semaine auriez-vous envie de faire résumer ainsi ?",
+  "hashtags": [
+    "#IA",
+    "#intelligenceartificielle",
+    "#prompt",
+    "#productivité",
+    "#astuces",
+    "#travail",
+    "#réunion",
+    "#shortcutia"
+  ],
+  "source_lien": "",
+  "source_nom": "",
+  "date": "2026-12-23",
+  "legende_finale": "Vous écrivez « résume » et l'IA vous rend un pavé inutilisable ? Le problème vient rarement de l'IA.\n\nDans ce post, la même réunion donne deux résultats très différents. La seule variable : la qualité de la demande.\n\nLe secret tient en 3 ingrédients : un rôle, un format précis, et ce que vous voulez retrouver (décisions, actions, points flous).\n\nAvant de coller vos notes, retirez les noms et les informations confidentielles. Et relisez toujours le résultat avant de l'envoyer.\n\nEnregistrez ce post pour le retrouver à votre prochaine réunion.\n\nQuelle réunion de la semaine auriez-vous envie de faire résumer ainsi ?\n\nContenu préparé avec l'aide de l'IA et relu avant publication.\n\n#IA #intelligenceartificielle #prompt #productivité #astuces #travail #réunion #shortcutia",
+  "publie": null,
+  "images": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg"
+  ],
+  "reel": null
+}
