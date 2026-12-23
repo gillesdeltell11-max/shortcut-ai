@@ -1,0 +1,81 @@
+{
+  "angles_envisages": [
+    "Arrêtez de planifier vos voyages avec *40 onglets* ouverts",
+    "L'erreur que presque tout le monde fait en demandant un itinéraire à l'IA",
+    "Le prompt qui transforme un week-end en programme *sur mesure*",
+    "Faites *relire* votre voyage par l'IA avant de partir",
+    "Ce que votre IA peut faire pour vos vacances et que personne n'utilise"
+  ],
+  "angle_retenu": "Le premier : l'image des 40 onglets fait que tout le monde se reconnaît, et la promesse (un programme sur mesure en un prompt) est tenue par la comparaison avant/après qui suit.",
+  "titre_court": "Préparer un voyage avec l'IA",
+  "slides": [
+    {
+      "type": "titre",
+      "titre": "Arrêtez de planifier vos voyages avec *40 onglets*",
+      "sous_titre": "Un seul prompt bien construit suffit pour un programme sur mesure. Glissez."
+    },
+    {
+      "type": "comparaison",
+      "kicker": "Avant / Après",
+      "titre": "Le *contexte* change tout",
+      "avant": "Fais-moi un itinéraire de 3 jours à Lisbonne.",
+      "avant_effet": "Une liste générique, les mêmes lieux que partout.",
+      "apres": "Je pars 3 jours à Lisbonne en couple, fin mai, budget moyen. On aime marcher et bien manger, pas les musées. Propose un programme par demi-journée, trajets courts, avec une option si pluie.",
+      "apres_effet": "Un programme réaliste, adapté à vos goûts et à la météo."
+    },
+    {
+      "type": "chat",
+      "kicker": "Astuce méconnue",
+      "titre": "Faites *relire* votre programme",
+      "prompt": "Voici mon programme : [collez-le ici]. Vérifie s'il est réaliste : temps de trajet, journées trop chargées, pauses repas oubliées. Signale chaque problème et propose un ajustement.",
+      "resultat_intro": "L'IA joue les relecteurs :",
+      "resultat": [
+        "Jour 2 : cinq visites le matin, c'est trop.",
+        "Aucune pause déjeuner prévue entre deux sites.",
+        "Proposition : déplacer une visite au jour 3."
+      ]
+    },
+    {
+      "type": "liste",
+      "kicker": "À retenir",
+      "titre": "3 réflexes avant de partir",
+      "points": [
+        {
+          "titre": "Donnez votre contexte",
+          "detail": "Durée, budget, goûts, rythme : tout change le résultat."
+        },
+        {
+          "titre": "Vérifiez horaires et tarifs",
+          "detail": "L'IA peut se tromper : confirmez sur le site officiel."
+        },
+        {
+          "titre": "Gardez vos données privées",
+          "detail": "Ni passeport, ni numéro de réservation dans le prompt."
+        }
+      ]
+    }
+  ],
+  "legende": "Votre prochain voyage mérite mieux qu'une dizaine d'onglets et trois blogs contradictoires. ✈️\n\nLe secret n'est pas l'outil, c'est ce que vous lui racontez : durée, budget, goûts, rythme. Plus votre demande est précise, plus le programme vous ressemble.\n\nEt une fois le programme obtenu, demandez à l'IA de le relire : elle repère les journées trop chargées et les trajets oubliés.\n\nUn dernier réflexe : vérifiez toujours horaires et tarifs sur les sites officiels, et ne partagez jamais de données personnelles.\n\n📌 Enregistrez ce post pour votre prochaine escapade.\n\nQuelle est la dernière destination que vous avez préparée, et combien de temps ça vous a pris ?",
+  "hashtags": [
+    "#intelligenceartificielle",
+    "#ia",
+    "#voyage",
+    "#organisation",
+    "#astuces",
+    "#prompt",
+    "#productivite",
+    "#vacances"
+  ],
+  "source_lien": "",
+  "source_nom": "",
+  "date": "2026-12-23",
+  "legende_finale": "Votre prochain voyage mérite mieux qu'une dizaine d'onglets et trois blogs contradictoires. ✈️\n\nLe secret n'est pas l'outil, c'est ce que vous lui racontez : durée, budget, goûts, rythme. Plus votre demande est précise, plus le programme vous ressemble.\n\nEt une fois le programme obtenu, demandez à l'IA de le relire : elle repère les journées trop chargées et les trajets oubliés.\n\nUn dernier réflexe : vérifiez toujours horaires et tarifs sur les sites officiels, et ne partagez jamais de données personnelles.\n\n📌 Enregistrez ce post pour votre prochaine escapade.\n\nQuelle est la dernière destination que vous avez préparée, et combien de temps ça vous a pris ?\n\nContenu préparé avec l'aide de l'IA et relu avant publication.\n\n#intelligenceartificielle #ia #voyage #organisation #astuces #prompt #productivite #vacances",
+  "publie": null,
+  "images": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg"
+  ],
+  "reel": null
+}
