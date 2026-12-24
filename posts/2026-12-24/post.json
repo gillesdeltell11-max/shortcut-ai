@@ -1,0 +1,102 @@
+{
+  "angles_envisages": [
+    "Photographiez votre frigo, l'IA trouve *le dîner* (bénéfice concret + image surprenante)",
+    "Votre IA sait *lire* les photos : vous le saviez ? (curiosité générale, assez vague)",
+    "Ce courrier incompréhensible ? Une *photo* suffit (administratif, mais touche aux données personnelles)",
+    "Arrêtez de taper : *montrez* à votre IA (inversion d'habitude, moins précis)",
+    "Ce que votre IA voit dans votre *frigo* (teasing, mais promesse floue)"
+  ],
+  "angle_retenu": "Le frigo en photo : un geste simple, visuel, utile dès ce soir, qui fait découvrir la fonction photo sans risque de données sensibles.",
+  "titre_court": "Photo du frigo, idée de dîner",
+  "slides": [
+    {
+      "type": "titre",
+      "kicker": "Fonction cachée",
+      "titre": "Photographiez votre frigo, l'IA trouve *le dîner*",
+      "sous_titre": "La fonction photo de votre assistant IA, que presque personne n'utilise."
+    },
+    {
+      "type": "chat",
+      "kicker": "Le prompt",
+      "titre": "Ajoutez la photo, puis *collez* ça",
+      "prompt": "Voici une photo de mon frigo et de mes placards. Propose-moi 3 dîners pour 4 personnes, prêts en 30 minutes, avec uniquement ce que tu vois. Dis-moi aussi ce qu'il me manque, s'il manque quelque chose.",
+      "resultat_intro": "Exemple de réponse possible :",
+      "resultat": [
+        "1. Une omelette garnie avec les légumes visibles",
+        "2. Des pâtes avec les restes du frigo",
+        "3. Un gratin simple, il manque peut-être du fromage"
+      ]
+    },
+    {
+      "type": "liste",
+      "kicker": "Autres usages",
+      "titre": "Cette fonction sert *aussi* à…",
+      "points": [
+        {
+          "titre": "Lire une étiquette",
+          "detail": "Photographiez la liste d'ingrédients et demandez une explication simple."
+        },
+        {
+          "titre": "Comprendre un exercice",
+          "detail": "Une photo du devoir, et l'IA l'explique étape par étape."
+        },
+        {
+          "titre": "Mettre au propre des notes",
+          "detail": "Photographiez votre écriture à la main, demandez un texte clair."
+        }
+      ]
+    },
+    {
+      "type": "comparaison",
+      "kicker": "Avant / après",
+      "titre": "Le détail qui change *tout*",
+      "avant": "Que cuisiner ce soir ?",
+      "avant_effet": "Des recettes génériques, avec des ingrédients que vous n'avez pas.",
+      "apres": "Voici la photo de mon frigo. Je n'ai pas de four. Propose 3 recettes rapides avec ce que tu vois, sans courses, classées de la plus simple à la plus longue.",
+      "apres_effet": "Des idées réalistes, adaptées à votre cuisine."
+    },
+    {
+      "type": "liste",
+      "kicker": "À retenir",
+      "titre": "3 réflexes pour *réussir*",
+      "points": [
+        {
+          "titre": "Prenez une photo nette",
+          "detail": "Bonne lumière, portes ouvertes, étiquettes bien visibles."
+        },
+        {
+          "titre": "Donnez vos contraintes",
+          "detail": "Temps, nombre de personnes, régime, matériel disponible."
+        },
+        {
+          "titre": "Vérifiez avant de cuisiner",
+          "detail": "L'IA peut se tromper sur un aliment ou une date."
+        }
+      ]
+    }
+  ],
+  "legende": "Et si la solution au « on mange quoi ce soir ? » tenait dans une simple photo ?\n\nLa plupart des assistants IA grand public savent lire une image. Vous prenez votre frigo en photo, vous précisez le temps dont vous disposez et le nombre de convives, et l'IA propose des recettes avec ce que vous avez déjà.\n\nPlus vous donnez de contraintes (pas de four, régime particulier, 30 minutes), plus les idées sont réalistes.\n\nUn conseil : vérifiez toujours les aliments et les dates vous-même. Évitez aussi de photographier des documents avec des informations personnelles ou confidentielles.\n\nEnregistrez ce post pour le retrouver au moment de cuisiner.\n\nQuelle autre photo aimeriez-vous faire analyser par une IA ?",
+  "hashtags": [
+    "#intelligenceartificielle",
+    "#IA",
+    "#astuceIA",
+    "#prompt",
+    "#cuisine",
+    "#organisation",
+    "#gaindetemps",
+    "#shortcutia"
+  ],
+  "source_lien": "",
+  "source_nom": "",
+  "date": "2026-12-24",
+  "legende_finale": "Et si la solution au « on mange quoi ce soir ? » tenait dans une simple photo ?\n\nLa plupart des assistants IA grand public savent lire une image. Vous prenez votre frigo en photo, vous précisez le temps dont vous disposez et le nombre de convives, et l'IA propose des recettes avec ce que vous avez déjà.\n\nPlus vous donnez de contraintes (pas de four, régime particulier, 30 minutes), plus les idées sont réalistes.\n\nUn conseil : vérifiez toujours les aliments et les dates vous-même. Évitez aussi de photographier des documents avec des informations personnelles ou confidentielles.\n\nEnregistrez ce post pour le retrouver au moment de cuisiner.\n\nQuelle autre photo aimeriez-vous faire analyser par une IA ?\n\nContenu préparé avec l'aide de l'IA et relu avant publication.\n\n#intelligenceartificielle #IA #astuceIA #prompt #cuisine #organisation #gaindetemps #shortcutia",
+  "publie": null,
+  "images": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg",
+    "slide-5.jpg"
+  ],
+  "reel": null
+}
