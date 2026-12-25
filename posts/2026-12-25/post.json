@@ -1,0 +1,83 @@
+{
+  "angles_envisages": [
+    "Votre site web prêt en *3 étapes*, sans coder (promesse précise + soulagement)",
+    "Ce site a été créé *sans une ligne de code* (curiosité + preuve)",
+    "Arrêtez de payer *un développeur* pour un simple site vitrine (provocation, mais risque d'exagération)",
+    "Le prompt qui écrit *tout votre site* à votre place (focus sur le prompt à copier)",
+    "Pourquoi votre site n'avance *jamais* (identification : page blanche)"
+  ],
+  "angle_retenu": "Le premier : une promesse chiffrée, concrète et honnête (3 étapes réelles, sans coder) que le carrousel peut tenir, là où « 3 clics » à la lettre serait exagéré.",
+  "titre_court": "Votre site web en 3 étapes",
+  "slides": [
+    {
+      "type": "titre",
+      "kicker": "Site web",
+      "titre": "Votre site web prêt en *3 étapes*, sans coder",
+      "sous_titre": "L'IA écrit les textes, un outil gratuit fait le reste. Glissez."
+    },
+    {
+      "type": "chat",
+      "kicker": "Étape 1",
+      "titre": "Le prompt qui écrit votre *site*",
+      "prompt": "Je suis [votre métier] à [ville]. Propose-moi la structure d'un site de 4 pages, puis rédige l'accueil : un titre accrocheur, 3 atouts et un bouton d'action. Ton chaleureux, phrases courtes.",
+      "resultat_intro": "Vous obtenez, en quelques secondes :",
+      "resultat": [
+        "Les 4 pages : Accueil, Services, À propos, Contact",
+        "Un titre d'accueil accrocheur",
+        "3 atouts clairs, rédigés pour vos clients",
+        "Un texte de bouton : « Demandez un devis »"
+      ]
+    },
+    {
+      "type": "comparaison",
+      "kicker": "Avant / Après",
+      "titre": "Le détail qui change *tout*",
+      "avant": "Fais-moi un site web.",
+      "avant_effet": "Réponse vague, générique, inutilisable telle quelle.",
+      "apres": "Je suis photographe de mariage à Lyon. Rédige l'accueil de mon site : titre accrocheur, 3 atouts, bouton de contact. Ton chaleureux, 60 mots maximum.",
+      "apres_effet": "Textes précis, prêts à coller dans votre site."
+    },
+    {
+      "type": "liste",
+      "kicker": "À faire maintenant",
+      "titre": "Les *3 étapes* en résumé",
+      "points": [
+        {
+          "titre": "Demandez structure et textes",
+          "detail": "Copiez le prompt, remplacez les crochets."
+        },
+        {
+          "titre": "Collez dans un créateur gratuit",
+          "detail": "Google Sites ou Wix : modèle déjà prêt."
+        },
+        {
+          "titre": "Relisez, ajoutez photos, publiez",
+          "detail": "Vérifiez chaque info : l'IA peut se tromper."
+        }
+      ]
+    }
+  ],
+  "legende": "Un site internet, ce n'est plus réservé aux développeurs.\n\nLe plus dur, c'est la page blanche : quelles pages, quels textes, quel ton ? C'est exactement là que l'IA vous fait gagner des heures.\n\n1️⃣ Demandez à l'IA la structure et les textes.\n2️⃣ Collez-les dans un créateur de site gratuit.\n3️⃣ Relisez, ajoutez vos photos, publiez.\n\n⚠️ Ne mettez ni adresse personnelle, ni données confidentielles dans votre prompt, et relisez toujours avant de publier.\n\n📌 Enregistrez ce post pour le retrouver le jour où vous vous lancez.\n\nEt vous, c'est pour quel projet que vous voudriez un site : activité, association ou passion ?",
+  "hashtags": [
+    "#intelligenceartificielle",
+    "#ia",
+    "#siteweb",
+    "#creersonsite",
+    "#chatgpt",
+    "#entrepreneur",
+    "#astuces",
+    "#productivite"
+  ],
+  "source_lien": "",
+  "source_nom": "",
+  "date": "2026-12-25",
+  "legende_finale": "Un site internet, ce n'est plus réservé aux développeurs.\n\nLe plus dur, c'est la page blanche : quelles pages, quels textes, quel ton ? C'est exactement là que l'IA vous fait gagner des heures.\n\n1️⃣ Demandez à l'IA la structure et les textes.\n2️⃣ Collez-les dans un créateur de site gratuit.\n3️⃣ Relisez, ajoutez vos photos, publiez.\n\n⚠️ Ne mettez ni adresse personnelle, ni données confidentielles dans votre prompt, et relisez toujours avant de publier.\n\n📌 Enregistrez ce post pour le retrouver le jour où vous vous lancez.\n\nEt vous, c'est pour quel projet que vous voudriez un site : activité, association ou passion ?\n\nContenu préparé avec l'aide de l'IA et relu avant publication.\n\n#intelligenceartificielle #ia #siteweb #creersonsite #chatgpt #entrepreneur #astuces #productivite",
+  "publie": null,
+  "images": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg"
+  ],
+  "reel": null
+}
