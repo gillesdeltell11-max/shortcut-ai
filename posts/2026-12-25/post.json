@@ -1,0 +1,81 @@
+{
+  "angles_envisages": [
+    "Cette phrase change *toutes* les réponses de votre IA (promesse d'un geste unique, curiosité)",
+    "Votre IA devine au lieu de *vous écouter* (identification : réponses génériques)",
+    "Pourquoi l'IA vous répond à côté ? *Vous* ne lui dites pas tout (le lecteur se remet en cause)",
+    "Le test : même demande, *deux* prompts, deux résultats (avant/après dès l'accroche)",
+    "Et si c'était *l'IA* qui vous interrogeait ? (inversion des rôles, surprise)"
+  ],
+  "angle_retenu": "« Cette phrase change toutes les réponses de votre IA » : une promesse simple, un geste unique et immédiat, que le carrousel tient en donnant la phrase exacte.",
+  "titre_court": "L'IA qui pose des questions",
+  "slides": [
+    {
+      "type": "titre",
+      "titre": "Cette phrase change *toutes* les réponses de votre IA",
+      "sous_titre": "Neuf fois sur dix, elle devine. Voici comment l'en empêcher."
+    },
+    {
+      "type": "chat",
+      "kicker": "Le prompt",
+      "titre": "Laissez-la *vous* interroger",
+      "prompt": "Je prépare mon entretien annuel avec mon manager. Avant de répondre, pose-moi 5 questions, une par une, pour comprendre ma situation. Attends mes réponses avant de proposer quoi que ce soit.",
+      "resultat_intro": "L'IA commence par :",
+      "resultat": [
+        "Quel est l'objectif principal de cet entretien ?",
+        "Quelles réussites voulez-vous mettre en avant ?",
+        "Y a-t-il un sujet qui vous inquiète ?"
+      ]
+    },
+    {
+      "type": "comparaison",
+      "kicker": "Avant / Après",
+      "titre": "Même demande, *autre* résultat",
+      "avant": "Aide-moi à préparer mon entretien annuel.",
+      "avant_effet": "Des conseils génériques, valables pour tout le monde.",
+      "apres": "Aide-moi à préparer mon entretien annuel. Pose-moi d'abord 5 questions, une par une. Ensuite, propose un plan en 3 points adapté à mes réponses.",
+      "apres_effet": "Un plan sur mesure, basé sur votre vraie situation."
+    },
+    {
+      "type": "liste",
+      "kicker": "À retenir",
+      "titre": "À faire dès *aujourd'hui*",
+      "points": [
+        {
+          "titre": "Ajoutez « pose-moi des questions »",
+          "detail": "Une phrase suffit, dans n'importe quelle demande."
+        },
+        {
+          "titre": "Répondez court, une question à la fois",
+          "detail": "Quelques mots suffisent, l'IA affine ensuite."
+        },
+        {
+          "titre": "Gardez vos données sensibles pour vous",
+          "detail": "Pas de noms, chiffres internes ou infos confidentielles."
+        }
+      ]
+    }
+  ],
+  "legende": "Votre IA vous répond à côté ? Elle manque peut-être juste d'informations.\n\nPar défaut, elle devine le contexte et vous livre une réponse valable pour tout le monde.\n\nLa parade : lui demander de vous poser des questions avant de répondre. Une phrase à ajouter, et le résultat devient bien plus adapté à votre situation.\n\nEssayez avec un entretien, un email délicat ou un planning de semaine. Pensez à éviter les données personnelles ou confidentielles.\n\nEnregistrez ce post pour copier le prompt au bon moment.\n\nEt vous, quelle demande allez-vous tester en premier ?",
+  "hashtags": [
+    "#intelligenceartificielle",
+    "#ia",
+    "#chatgpt",
+    "#prompt",
+    "#astuceia",
+    "#productivite",
+    "#shortcutia",
+    "#apprendrelia"
+  ],
+  "source_lien": "",
+  "source_nom": "",
+  "date": "2026-12-25",
+  "legende_finale": "Votre IA vous répond à côté ? Elle manque peut-être juste d'informations.\n\nPar défaut, elle devine le contexte et vous livre une réponse valable pour tout le monde.\n\nLa parade : lui demander de vous poser des questions avant de répondre. Une phrase à ajouter, et le résultat devient bien plus adapté à votre situation.\n\nEssayez avec un entretien, un email délicat ou un planning de semaine. Pensez à éviter les données personnelles ou confidentielles.\n\nEnregistrez ce post pour copier le prompt au bon moment.\n\nEt vous, quelle demande allez-vous tester en premier ?\n\nContenu préparé avec l'aide de l'IA et relu avant publication.\n\n#intelligenceartificielle #ia #chatgpt #prompt #astuceia #productivite #shortcutia #apprendrelia",
+  "publie": null,
+  "images": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg"
+  ],
+  "reel": null
+}
