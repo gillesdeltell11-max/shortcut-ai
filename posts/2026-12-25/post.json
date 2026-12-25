@@ -72,7 +72,10 @@
   "source_nom": "",
   "date": "2026-12-25",
   "legende_finale": "Un site internet, ce n'est plus réservé aux développeurs.\n\nLe plus dur, c'est la page blanche : quelles pages, quels textes, quel ton ? C'est exactement là que l'IA vous fait gagner des heures.\n\n1️⃣ Demandez à l'IA la structure et les textes.\n2️⃣ Collez-les dans un créateur de site gratuit.\n3️⃣ Relisez, ajoutez vos photos, publiez.\n\n⚠️ Ne mettez ni adresse personnelle, ni données confidentielles dans votre prompt, et relisez toujours avant de publier.\n\n📌 Enregistrez ce post pour le retrouver le jour où vous vous lancez.\n\nEt vous, c'est pour quel projet que vous voudriez un site : activité, association ou passion ?\n\nContenu préparé avec l'aide de l'IA et relu avant publication.\n\n#intelligenceartificielle #ia #siteweb #creersonsite #chatgpt #entrepreneur #astuces #productivite",
-  "publie": null,
+  "publie": {
+    "id": "18085376633729249",
+    "le": "2026-12-25T08:02:09.614584+00:00"
+  },
   "images": [
     "slide-1.jpg",
     "slide-2.jpg",
