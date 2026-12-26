@@ -1,0 +1,81 @@
+{
+  "angles_envisages": [
+    "Passez votre entretien *avant* le vrai entretien (l'IA joue le recruteur)",
+    "Vous improvisez vos entretiens ? *Cette erreur* coûte cher",
+    "Le prompt qui transforme l'IA en *recruteur exigeant*",
+    "Négocier sans trembler : s'entraîner face à l'IA avant la vraie discussion",
+    "Ce que l'IA peut faire pour vous *avant* une réunion de parents"
+  ],
+  "angle_retenu": "Passer l'entretien avant l'entretien : promesse claire, universelle (tout le monde a un jour un entretien), avec un prompt copiable et un contraste avant/après visible.",
+  "titre_court": "Entretien : l'IA joue le recruteur",
+  "slides": [
+    {
+      "type": "titre",
+      "titre": "Passez votre entretien *avant* le vrai entretien",
+      "sous_titre": "L'IA peut jouer le recruteur et corriger vos réponses, gratuitement."
+    },
+    {
+      "type": "comparaison",
+      "kicker": "Avant / Après",
+      "titre": "Le *rôle* change tout",
+      "avant": "Donne-moi des questions d'entretien.",
+      "avant_effet": "Une liste générique, lue en 30 secondes, jamais pratiquée.",
+      "apres": "Tu es recruteur dans une PME. Poste : assistante commerciale. Interroge-moi une question à la fois, sois exigeant, puis corrige ma réponse et propose une version plus claire.",
+      "apres_effet": "Un vrai échange, avec corrections sur vos propres réponses."
+    },
+    {
+      "type": "chat",
+      "kicker": "Prompt à copier",
+      "titre": "Votre recruteur *fictif*",
+      "prompt": "Tu es recruteur pour un poste de [métier] dans [type d'entreprise]. Pose-moi une question à la fois, attends ma réponse, puis donne-moi une note sur 10 et une amélioration précise. Commence par « Parlez-moi de vous ».",
+      "resultat_intro": "L'IA répond par exemple :",
+      "resultat": [
+        "Bonjour, merci d'être venu. Parlez-vous de vous en une minute.",
+        "Après votre réponse : « 6/10. Trop long au début. Commencez par votre métier actuel. »",
+        "Question suivante : pourquoi ce poste vous intéresse-t-il ?"
+      ]
+    },
+    {
+      "type": "liste",
+      "kicker": "À retenir",
+      "titre": "3 réflexes pour *s'entraîner*",
+      "points": [
+        {
+          "titre": "Collez l'annonce du poste",
+          "detail": "Les questions seront calées sur ce qui est vraiment demandé."
+        },
+        {
+          "titre": "Répondez à voix haute",
+          "detail": "Dites vos réponses, puis demandez une version plus courte."
+        },
+        {
+          "titre": "Gardez vos données pour vous",
+          "detail": "Pas de nom, d'adresse ni d'infos confidentielles dans le chat."
+        }
+      ]
+    }
+  ],
+  "legende": "Et si vous passiez l'entretien une fois pour de faux, avant la vraie fois ?\n\nLe secret tient en une idée : donner un rôle à l'IA. Au lieu de lui demander une liste de questions, vous lui demandez de jouer le recruteur, d'interroger une question à la fois et de corriger vos réponses.\n\nCopiez le prompt de la diapo 3, remplacez [métier] et [type d'entreprise], et lancez-vous.\n\nPetit rappel : ne collez ni vos coordonnées ni de documents confidentiels dans l'outil.\n\n📌 Enregistrez ce post pour votre prochain entretien.\n\nQuelle question d'entretien vous met le plus mal à l'aise ?",
+  "hashtags": [
+    "#intelligenceartificielle",
+    "#ia",
+    "#entretiendembauche",
+    "#recherchedemploi",
+    "#prompt",
+    "#astuceia",
+    "#productivite",
+    "#shortcutia"
+  ],
+  "source_lien": "",
+  "source_nom": "Thème intemporel",
+  "date": "2026-12-26",
+  "legende_finale": "Et si vous passiez l'entretien une fois pour de faux, avant la vraie fois ?\n\nLe secret tient en une idée : donner un rôle à l'IA. Au lieu de lui demander une liste de questions, vous lui demandez de jouer le recruteur, d'interroger une question à la fois et de corriger vos réponses.\n\nCopiez le prompt de la diapo 3, remplacez [métier] et [type d'entreprise], et lancez-vous.\n\nPetit rappel : ne collez ni vos coordonnées ni de documents confidentiels dans l'outil.\n\n📌 Enregistrez ce post pour votre prochain entretien.\n\nQuelle question d'entretien vous met le plus mal à l'aise ?\n\nContenu préparé avec l'aide de l'IA et relu avant publication.\n\n#intelligenceartificielle #ia #entretiendembauche #recherchedemploi #prompt #astuceia #productivite #shortcutia",
+  "publie": null,
+  "images": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg"
+  ],
+  "reel": null
+}
