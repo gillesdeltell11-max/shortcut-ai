@@ -70,7 +70,10 @@
   "source_nom": "Thème intemporel",
   "date": "2026-12-26",
   "legende_finale": "Et si vous passiez l'entretien une fois pour de faux, avant la vraie fois ?\n\nLe secret tient en une idée : donner un rôle à l'IA. Au lieu de lui demander une liste de questions, vous lui demandez de jouer le recruteur, d'interroger une question à la fois et de corriger vos réponses.\n\nCopiez le prompt de la diapo 3, remplacez [métier] et [type d'entreprise], et lancez-vous.\n\nPetit rappel : ne collez ni vos coordonnées ni de documents confidentiels dans l'outil.\n\n📌 Enregistrez ce post pour votre prochain entretien.\n\nQuelle question d'entretien vous met le plus mal à l'aise ?\n\nContenu préparé avec l'aide de l'IA et relu avant publication.\n\n#intelligenceartificielle #ia #entretiendembauche #recherchedemploi #prompt #astuceia #productivite #shortcutia",
-  "publie": null,
+  "publie": {
+    "id": "17877712251641966",
+    "le": "2026-12-26T06:51:32.447826+00:00"
+  },
   "images": [
     "slide-1.jpg",
     "slide-2.jpg",
