@@ -219,17 +219,29 @@ def rediger(articles):
 
 
 def appeler_ia(demande):
+    """Demande le carrousel à l'IA ; insiste une fois si elle n'a pas utilisé l'outil."""
     client = anthropic.Anthropic()
-    rep = client.messages.create(
-        model=CFG["ia"]["modele"],
-        max_tokens=CFG["ia"]["max_tokens"],
-        system=REGLES.format(nom=CFG["compte"]["nom"]),
-        tools=[OUTIL],
-        tool_choice={"type": "auto"},
-        messages=[{"role": "user", "content": demande}],
-    )
-    bloc = next(b for b in rep.content if b.type == "tool_use")
-    return bloc.input
+    messages = [{"role": "user", "content": demande}]
+    for essai in range(3):
+        rep = client.messages.create(
+            model=CFG["ia"]["modele"],
+            max_tokens=CFG["ia"]["max_tokens"],
+            system=REGLES.format(nom=CFG["compte"]["nom"]),
+            tools=[OUTIL],
+            tool_choice={"type": "auto"},
+            messages=messages,
+        )
+        for bloc in rep.content:
+            if bloc.type == "tool_use":
+                return bloc.input
+        print(f"Essai {essai + 1} : pas de carrousel (arrêt : {rep.stop_reason}), nouvelle tentative.")
+        texte = "".join(b.text for b in rep.content if b.type == "text").strip()
+        if texte:
+            messages.append({"role": "assistant", "content": texte})
+            messages.append({"role": "user", "content":
+                             "Merci. Appelle maintenant directement l'outil « carrousel » avec le sujet retenu, "
+                             "sans autre texte."})
+    raise RuntimeError("L'IA n'a pas produit de carrousel après 3 essais.")
 
 
 def legende_finale(post):
