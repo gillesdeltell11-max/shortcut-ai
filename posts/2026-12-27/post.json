@@ -111,7 +111,10 @@
   "source_nom": "",
   "date": "2026-12-27",
   "legende_finale": "Dire non à son chef, ça stresse presque tout le monde. 😅\nRésultat : un message poli et ferme, prêt à envoyer, sans y passer une heure.\nIl suffit de donner à l'IA le contexte réel : votre charge, vos priorités, le ton voulu.\nDemandez-lui trois versions, de la plus douce à la plus ferme, puis choisissez celle qui vous ressemble.\nPensez à relire et à ne pas y mettre de données confidentielles.\n📌 Enregistrez ce post pour le jour où ça arrivera, ou envoyez-le à un collègue qui dit toujours oui.\nEt vous, c'est facile ou difficile de dire non au travail ?\n\nContenu préparé avec l'aide de l'IA et relu avant publication.\n\n#astuceIA #promptIA #travail #communication #viepro",
-  "publie": null,
+  "publie": {
+    "id": "18116780135524695",
+    "le": "2026-12-27T07:23:18.150325+00:00"
+  },
   "images": [
     "slide-1.jpg",
     "slide-2.jpg",
