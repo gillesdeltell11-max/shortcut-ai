@@ -1,0 +1,95 @@
+{
+  "angles_envisages": [
+    "10 minutes le dimanche, *1 heure* de gagnée (routine en 3 étapes)",
+    "Votre lundi matin est *foutu* avant d'avoir commencé (identification au stress du lundi)",
+    "Arrêtez de *planifier* votre semaine à la main (provocation sur le planning)",
+    "Le prompt à ne jamais écrire : « fais-moi un planning » (erreur courante, avant/après)",
+    "Ce que les gens organisés font *chaque vendredi* avec l'IA (curiosité sur un rituel)"
+  ],
+  "angle_retenu": "La première : un chiffre précis (10 minutes, 1 heure), un rituel simple à reproduire dès dimanche, et une promesse réaliste que la méthode en 3 étapes peut tenir.",
+  "titre_court": "Rituel 10 minutes, 1 heure gagnée",
+  "slides": [
+    {
+      "type": "titre",
+      "titre": "10 minutes le dimanche, *1 heure* de gagnée",
+      "sous_titre": "Une mini-routine en 3 étapes à refaire chaque semaine. Glissez."
+    },
+    {
+      "type": "chat",
+      "kicker": "Étape 1 · Vider",
+      "titre": "Videz votre *tête*",
+      "prompt": "Voici en vrac mes tâches, mails à traiter et rendez-vous de la semaine : [collez votre liste]. Classe-les en 4 groupes : urgent, important, à déléguer, à abandonner. Justifie chaque choix en une ligne.",
+      "resultat_intro": "Résultat : votre liste enfin triée",
+      "resultat": [
+        "Urgent : répondre au client avant mardi",
+        "Important : préparer la présentation de jeudi",
+        "À déléguer : réserver la salle de réunion",
+        "À abandonner : trier les anciens mails"
+      ]
+    },
+    {
+      "type": "comparaison",
+      "kicker": "Étape 2 · Planifier",
+      "titre": "Un planning qui *tient* vraiment",
+      "avant": "Fais-moi un planning de ma semaine.",
+      "avant_effet": "Un planning générique, irréaliste, que vous n'ouvrirez jamais.",
+      "apres": "Voici mes tâches triées, mes rendez-vous fixes et mes créneaux libres : [collez]. Place chaque tâche dans un créneau, garde 20 % de marge et regroupe les emails sur deux moments par jour.",
+      "apres_effet": "Un planning réaliste, avec de la marge et des mails regroupés."
+    },
+    {
+      "type": "chat",
+      "kicker": "Étape 3 · Automatiser",
+      "titre": "Fini les comptes rendus *interminables*",
+      "prompt": "Voici mes notes brutes de réunion : [collez]. Rédige un compte rendu en 3 parties : décisions prises, tâches avec responsable et date, points à clarifier. Maximum 10 lignes.",
+      "resultat_intro": "Résultat : un compte rendu prêt à envoyer",
+      "resultat": [
+        "Décisions : lancement validé pour mars",
+        "Tâches : Sonia envoie le devis vendredi",
+        "À clarifier : qui gère le budget ?"
+      ]
+    },
+    {
+      "type": "liste",
+      "kicker": "À retenir",
+      "titre": "Votre routine, *concrètement*",
+      "points": [
+        {
+          "titre": "Bloquez 10 minutes dimanche soir",
+          "detail": "Même créneau chaque semaine, sinon vous l'oublierez."
+        },
+        {
+          "titre": "Gardez vos prompts dans une note",
+          "detail": "Copier-coller prend 5 secondes, réécrire 5 minutes."
+        },
+        {
+          "titre": "Effacez les noms avant de coller",
+          "detail": "Pas de données confidentielles ni personnelles dans une IA."
+        }
+      ]
+    }
+  ],
+  "legende": "Votre semaine se joue souvent avant même le lundi matin. ⏱️\n\nVoici la mini-routine : 10 minutes le dimanche soir, en 3 étapes.\n1️⃣ Vider : collez votre liste en vrac et faites-la trier.\n2️⃣ Planifier : donnez vos rendez-vous et créneaux libres, avec de la marge.\n3️⃣ Automatiser : transformez vos notes de réunion en compte rendu clair.\n\nLe temps gagné dépend de vous, mais moins d'improvisation, c'est déjà moins de stress. Pensez à retirer noms et données sensibles avant de coller vos textes.\n\n📌 Enregistrez ce post pour le retrouver dimanche soir.\n\nEt vous, quelle tâche de la semaine aimeriez-vous ne plus jamais faire à la main ?",
+  "hashtags": [
+    "#intelligenceartificielle",
+    "#productivité",
+    "#organisation",
+    "#gaindetemps",
+    "#astuceIA",
+    "#prompt",
+    "#routine",
+    "#shortcutia"
+  ],
+  "source_lien": "",
+  "source_nom": "",
+  "date": "2026-12-27",
+  "legende_finale": "Votre semaine se joue souvent avant même le lundi matin. ⏱️\n\nVoici la mini-routine : 10 minutes le dimanche soir, en 3 étapes.\n1️⃣ Vider : collez votre liste en vrac et faites-la trier.\n2️⃣ Planifier : donnez vos rendez-vous et créneaux libres, avec de la marge.\n3️⃣ Automatiser : transformez vos notes de réunion en compte rendu clair.\n\nLe temps gagné dépend de vous, mais moins d'improvisation, c'est déjà moins de stress. Pensez à retirer noms et données sensibles avant de coller vos textes.\n\n📌 Enregistrez ce post pour le retrouver dimanche soir.\n\nEt vous, quelle tâche de la semaine aimeriez-vous ne plus jamais faire à la main ?\n\nContenu préparé avec l'aide de l'IA et relu avant publication.\n\n#intelligenceartificielle #productivité #organisation #gaindetemps #astuceIA #prompt #routine #shortcutia",
+  "publie": null,
+  "images": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg",
+    "slide-5.jpg"
+  ],
+  "reel": null
+}
