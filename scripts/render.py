@@ -86,6 +86,19 @@ def creer_reel(dossier: pathlib.Path, images, cfg):
     return "reel.mp4"
 
 
+def typo_fr(valeur):
+    """Espaces insécables de la typographie française : le « ? » ne part plus seul à la ligne."""
+    if isinstance(valeur, str):
+        valeur = re.sub(r"\s+([?!:;»%€])", "\u202f\\1", valeur)
+        valeur = re.sub(r"«\s+", "«\u202f", valeur)
+        return valeur
+    if isinstance(valeur, list):
+        return [typo_fr(v) for v in valeur]
+    if isinstance(valeur, dict):
+        return {k: typo_fr(v) for k, v in valeur.items()}
+    return valeur
+
+
 def render(dossier: pathlib.Path):
     cfg = yaml.safe_load((ROOT / "config.yaml").read_text(encoding="utf-8"))
     post = json.loads((dossier / "post.json").read_text(encoding="utf-8"))
@@ -94,7 +107,7 @@ def render(dossier: pathlib.Path):
     env.filters["accent"] = accent
     palette, variante = style_du_jour(post.get("date", ""))
     html = env.get_template("carrousel.html.j2").render(
-        slides=post["slides"], compte=cfg["compte"]["nom"], p=palette, v=variante)
+        slides=typo_fr(post["slides"]), compte=cfg["compte"]["nom"], p=palette, v=variante)
     page_html = dossier / "carrousel.html"
     page_html.write_text(html, encoding="utf-8")
 
