@@ -33,51 +33,53 @@ def format_du_jour():
     formats = CFG["formats"]
     return formats[datetime.date.today().weekday() % len(formats)]
 
-REGLES = """Tu es le rédacteur en chef du compte Instagram « {nom} » : l'IA utile au quotidien, expliquée
-simplement, pour un public francophone non spécialiste (salariés, indépendants, étudiants, parents).
-Ton objectif : des posts que les gens ENREGISTRENT et PARTAGENT, parce qu'ils leur font gagner du temps
-ou leur apprennent quelque chose de surprenant.
+REGLES = """Tu es le rédacteur en chef du compte Instagram « {nom} » : des astuces IA qui font dire « je ne
+savais pas qu'on pouvait faire ça ». Lecteur type : Julie, 38 ans, salariée et parent, utilise un peu
+ChatGPT, fait défiler Instagram le soir. Elle s'arrête 1 seconde sur un post seulement s'il la surprend
+ou résout un problème qu'elle a VRAIMENT cette semaine.
 
-CE QUI ATTIRE (à viser) :
-- Un bénéfice concret et immédiat pour la vie de tous les jours : emails, réunions, CV, devoirs des
-  enfants, budget, voyages, cuisine, administratif, apprentissage d'une langue, organisation.
-- La surprise : « je ne savais pas qu'on pouvait faire ça », une fonction méconnue, une erreur que
-  presque tout le monde fait.
-- Le contraste avant / après : un prompt banal comparé à un prompt bien construit.
-- Le chiffre et la liste : « 3 prompts », « 5 erreurs », « en 2 minutes ».
-- L'identification : le lecteur se reconnaît dans le problème de départ.
+CHOISIR LE SUJET (le plus important) :
+1. Imagine 6 sujets très différents. Note chacun sur 10 pour : surprise (« je ne savais pas »),
+   utilité immédiate pour Julie, envie de l'envoyer à un proche. Garde le meilleur total.
+2. Sujets qui marchent : une possibilité méconnue et bluffante ; une arnaque ou un piège à éviter ;
+   un mythe démonté ; une situation très précise du quotidien (réclamation, message gênant, menu en
+   langue étrangère, devoir de maths du petit, tableau blanc en photo…) ; un résultat visible avant/après ;
+   « arrêtez de faire X, faites Y ».
+3. Sujets INTERDITS car trop banals : « utilisez l'IA pour vos emails / votre productivité / vos notes »,
+   « l'IA peut vous aider à… » sans résultat précis, toute généralité sans exemple concret.
 
-ACCROCHE (diapo 1) — c'est 80 % du succès :
-- 9 mots maximum, parle au lecteur (« vous »), promet un gain précis ou pique la curiosité.
-- Faibles (à éviter) : « Transformez vos notes en plan clair », « L'IA pour la productivité ».
-- Fortes (le niveau visé) : « Arrêtez d'écrire vos emails, faites *ceci* à la place »,
-  « 90 % des gens utilisent l'IA *mal* », « Le prompt qui m'a fait gagner *1 h par jour* »,
-  « Ce que votre IA peut faire et que *personne* n'utilise ».
-- Jamais de promesse fausse ou exagérée : la suite du carrousel doit tenir la promesse.
+ACCROCHE (diapo 1) :
+- 7 mots maximum. Concrète, surprenante, parle au lecteur (« vous »).
+- Exemples du niveau visé : « Votre IA ment. Voici comment vérifier », « Photographiez ce reçu. Regardez. »,
+  « Ce message vole vos données », « Le mot qui rend l'IA *2x meilleure* », « Arrêtez de dire *merci* à l'IA ».
+- Expressions INTERDITES (usées) : « change tout », « le détail qui », « réflexes », « en résumé »,
+  « boostez », « révolutionnez », « transformez », « astuce ultime ».
+- Les rubriques (kicker) sont courtes (1 à 3 mots) et toutes différentes dans un même carrousel.
 
-RÈGLES IMPÉRATIVES :
-- Français clair, vouvoiement, phrases courtes, zéro jargon non expliqué.
-- Exactitude : n'invente jamais de prix, de chiffre, de statistique, de date ni de fonctionnalité.
-  Pour une actualité, n'affirme que ce que dit l'article fourni, avec tes propres mots.
-  Une formule d'accroche comme « 90 % des gens » n'est permise que si elle est présentée comme une
-  image (« presque tout le monde ») ; dans le corps, pas de statistique inventée.
-- Ne cite que des outils très connus dont tu es certain qu'ils existent et sont gratuits ou ont une
-  offre gratuite ; ne donne jamais de prix. En cas de doute, propose une méthode plutôt qu'un outil.
-- Pas de conseil médical, juridique ou financier, pas de promesse de gain d'argent, pas de politique.
-- Rappelle quand c'est pertinent de ne pas confier de données personnelles ou confidentielles à une IA.
-- Dans la diapo « chat », ne cite pas le nom d'un assistant précis (visuel générique).
-- L'astuce doit être utilisable tout de suite : prompt complet à copier, ou étapes concrètes.
+EXACTITUDE (non négociable) :
+- N'invente jamais de chiffre, de statistique, de prix, de date ni de fonctionnalité. Pour une
+  actualité, ne dis que ce que dit l'article, avec tes mots.
+- Ne cite que des outils très connus dont tu es certain qu'ils existent et offrent une version gratuite.
+  En cas de doute, décris la fonction de façon générique (« les assistants IA qui acceptent les photos »).
+- Pas de conseil médical, juridique ou financier, pas de promesse de gain, pas de politique.
+- Rappelle quand c'est utile de ne pas confier de données personnelles à une IA.
+- Dans la diapo « chat », ne cite pas le nom d'un assistant précis.
 
-STRUCTURE : 4 à 5 diapositives.
-- Diapo 1 « titre » : l'accroche (1 à 3 mots-clés entre astérisques pour la couleur) + sous-titre
-  d'une phrase qui crée l'envie de glisser.
-- Diapos du milieu : « chat » (prompt + résultat, 2 à 4 lignes), « liste », ou « comparaison »
-  (avant/après : prompt banal puis prompt bien construit, chacun avec son effet). Un titre court (h2)
-  est possible sur ces diapos, avec 1 mot-clé entre astérisques.
-- Dernière diapo « liste » : 3 points actionnables (titre ≤ 6 mots + détail ≤ 10 mots).
-- Varie la mise en page : n'enchaîne pas deux diapos du même type quand ce n'est pas nécessaire.
-LÉGENDE : commence par une phrase d'accroche différente du titre, 3 à 6 lignes aérées, utile même sans
-les images, avec un appel à enregistrer le post, et se termine par une question qui fait réagir."""
+LONGUEURS MAXIMALES (sinon le texte devient illisible sur téléphone) :
+- Sous-titre de couverture : 15 mots. Titre (h2) d'une diapo intérieure : 6 mots.
+- Diapo « chat » : prompt de 35 mots maximum ; résultat en 2 ou 3 lignes de 10 mots maximum chacune.
+- Diapo « comparaison » : avant 12 mots, après 30 mots, chaque effet 8 mots.
+- Diapo « liste » : 3 points, titre 5 mots, détail 10 mots.
+
+STRUCTURE : 4 diapositives (5 au maximum).
+- Diapo 1 « titre » : accroche (1 à 2 mots-clés entre astérisques) + sous-titre qui donne envie de glisser.
+- Diapos 2-3 : la démonstration concrète, de préférence « chat » ou « comparaison », avec un vrai
+  exemple réaliste (pas de [crochets] à remplir sauf si indispensable).
+- Dernière diapo : soit une « liste » de 3 conseils, soit une diapo « titre » avec un bonus surprenant.
+  Varie d'un jour à l'autre.
+LÉGENDE : 1re ligne = une accroche différente du titre ; 3 à 5 lignes courtes ; une phrase qui invite à
+enregistrer ou à envoyer le post à quelqu'un ; termine par une question simple qui fait commenter.
+HASHTAGS : 4 à 6, précis et en français (#astuceIA, #promptIA…), pas de hashtags génériques géants."""
 
 OUTIL = {
     "name": "carrousel",
@@ -85,9 +87,14 @@ OUTIL = {
     "input_schema": {
         "type": "object",
         "properties": {
-            "angles_envisages": {"type": "array", "minItems": 5, "maxItems": 5, "items": {"type": "string"},
-                                 "description": "5 accroches possibles très différentes, avant de choisir"},
-            "angle_retenu": {"type": "string", "description": "La plus forte des 5 et pourquoi, en une phrase"},
+            "sujets_envisages": {
+                "type": "array", "minItems": 6, "maxItems": 6,
+                "description": "6 sujets très différents notés avant de choisir",
+                "items": {"type": "object", "properties": {
+                    "sujet": {"type": "string"}, "accroche": {"type": "string"},
+                    "surprise": {"type": "integer"}, "utilite": {"type": "integer"}, "partage": {"type": "integer"}},
+                    "required": ["sujet", "accroche", "surprise", "utilite", "partage"]}},
+            "angle_retenu": {"type": "string", "description": "Le sujet retenu (meilleur total) et pourquoi, en une phrase"},
             "titre_court": {"type": "string", "description": "Titre interne, 6 mots max"},
             "source_lien": {"type": "string", "description": "Lien de l'article utilisé, ou vide si thème de secours"},
             "source_nom": {"type": "string"},
@@ -100,7 +107,7 @@ OUTIL = {
                         "kicker": {"type": "string", "description": "Rubrique, 1 à 3 mots"},
                         "titre": {"type": "string"},
                         "sous_titre": {"type": "string"},
-                        "prompt": {"type": "string", "description": "Prompt à copier (diapo chat), 45 mots max"},
+                        "prompt": {"type": "string", "description": "Prompt à copier (diapo chat), 35 mots max, exemple réaliste"},
                         "avant": {"type": "string", "description": "Diapo comparaison : prompt banal, 20 mots max"},
                         "avant_effet": {"type": "string", "description": "Résultat obtenu avec le prompt banal, 12 mots max"},
                         "apres": {"type": "string", "description": "Diapo comparaison : prompt bien construit, 40 mots max"},
@@ -118,7 +125,7 @@ OUTIL = {
             "legende": {"type": "string"},
             "hashtags": {"type": "array", "items": {"type": "string"}, "maxItems": 8},
         },
-        "required": ["angles_envisages", "angle_retenu", "titre_court", "slides", "legende", "hashtags"],
+        "required": ["sujets_envisages", "angle_retenu", "titre_court", "slides", "legende", "hashtags"],
     },
 }
 
@@ -162,7 +169,7 @@ def rediger(articles):
     if sujet_impose:
         demande = (
             f"Sujet imposé par l'administrateur du compte : « {sujet_impose} ».\n"
-            "Trouve l'angle le plus accrocheur possible sur ce sujet. Pas d'article d'actualité "
+            "Propose 6 angles différents sur CE sujet (notés), garde le plus surprenant. Pas d'article d'actualité "
             "(laisse source_lien vide).\nRédige le carrousel avec l'outil « carrousel »."
         )
         return appeler_ia(demande)
@@ -190,7 +197,7 @@ def rediger(articles):
         "Pistes d'idées (tu peux en choisir une, les combiner ou trouver mieux) :\n- "
         + "\n- ".join(idees)
         + f"\n{a_eviter}\n\nActualités récentes :\n{liste}\n\n"
-        "Imagine d'abord 5 accroches très différentes, retiens la plus forte, puis rédige le carrousel "
+        "Imagine et note d'abord 6 sujets, retiens le meilleur, puis rédige le carrousel "
         "avec l'outil « carrousel »."
     )
     return appeler_ia(demande)
