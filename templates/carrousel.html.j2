@@ -17,13 +17,14 @@ body{font-family:Inter,"DejaVu Sans",sans-serif;background:#222}
 .points i{width:16px;height:16px;border-radius:50%;background:currentColor;opacity:.25}
 .points i.on{opacity:1;width:44px;border-radius:10px}
 .corps{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;position:relative;z-index:2}
+.corps>*,.win,.chat>*,.items>*,.cmp>*{flex-shrink:0}
 .kicker{display:inline-block;align-self:flex-start;font-weight:800;font-size:28px;letter-spacing:3px;text-transform:uppercase;padding:12px 24px;border-radius:12px;margin-bottom:34px}
 .fonce .kicker{background:#fff;color:var(--a)}
 .clair .kicker{background:var(--acc);color:#fff}
 h1{font-size:122px;line-height:1.0;font-weight:900;letter-spacing:-4px}
 h1 em,h2 em{font-style:normal;background:var(--mk);color:var(--ink);padding:0 14px;border-radius:14px;box-decoration-break:clone;-webkit-box-decoration-break:clone;display:inline;line-height:1.18}
 .sub{font-size:44px;line-height:1.3;margin-top:44px;font-weight:600;opacity:.92;max-width:880px}
-h2{font-size:72px;line-height:1.1;font-weight:900;letter-spacing:-1.5px;margin-bottom:40px}
+h2{font-size:68px;line-height:1.08;font-weight:900;letter-spacing:-1.5px;margin-bottom:36px}
 .clair h2 em{background:var(--mk2)}
 /* chat */
 .win{background:#fff;border-radius:34px;box-shadow:0 20px 60px rgba(20,18,26,.14);overflow:hidden}
@@ -34,7 +35,8 @@ h2{font-size:72px;line-height:1.1;font-weight:900;letter-spacing:-1.5px;margin-b
 .me{align-self:flex-end;background:linear-gradient(135deg,var(--a),var(--b));color:#fff;border-radius:30px 30px 8px 30px;padding:34px 38px;font-size:40px;line-height:1.4;font-weight:600;max-width:860px}
 .copie{align-self:flex-end;font-size:22px;font-weight:800;color:var(--acc);letter-spacing:2px;text-transform:uppercase;margin-top:-14px}
 .bot{align-self:flex-start;background:#f6f2ea;border-radius:30px 30px 30px 8px;padding:30px 36px;font-size:36px;line-height:1.45;max-width:880px}
-.bot li{margin-left:32px;margin-top:6px}
+.bot li{margin-left:32px;margin-top:8px}
+.res{display:block;font-size:.72em;font-weight:900;letter-spacing:2px;text-transform:uppercase;color:var(--acc);margin-bottom:6px}
 /* liste */
 .items{display:flex;flex-direction:column;gap:34px}
 .item{display:flex;gap:36px;align-items:center;background:#fff;border-radius:32px;padding:40px 40px;box-shadow:0 10px 34px rgba(20,18,26,.08)}
@@ -54,7 +56,7 @@ h2{font-size:72px;line-height:1.1;font-weight:900;letter-spacing:-1.5px;margin-b
 .v1 h1{font-size:132px}
 .v1 .sub{margin-left:auto;margin-right:auto}
 .v2.fonce{background:#121016}
-.v2.fonce::after{border-color:var(--b);opacity:.35}
+.v2.fonce::after{border-color:var(--b);opacity:.18}
 .v2 h1 em{background:linear-gradient(120deg,var(--a),var(--b));color:#fff}
 .v2 .kicker{background:var(--mk);color:var(--ink)}
 /* bas */
@@ -88,7 +90,7 @@ h2{font-size:72px;line-height:1.1;font-weight:900;letter-spacing:-1.5px;margin-b
         <div class="me">{{ s.prompt }}</div>
         <div class="copie">À copier ↑</div>
         <div class="bot">
-          {% if s.resultat_intro %}<b>{{ s.resultat_intro }}</b>{% endif %}
+          <span class="res">{{ s.resultat_intro or "Ce que vous obtenez" }}</span>
           <ul>{% for l in s.resultat or [] %}<li>{{ l }}</li>{% endfor %}</ul>
         </div>
       </div>
@@ -126,7 +128,7 @@ h2{font-size:72px;line-height:1.1;font-weight:900;letter-spacing:-1.5px;margin-b
 {% endfor %}
 <script>
 document.querySelectorAll('.corps').forEach(c => {
-  const els = c.querySelectorAll('h1,h2,.sub,.me,.bot,.item p,.item small,.box,.box .eff,.num');
+  const els = c.querySelectorAll('h1,h2,.sub,.me,.bot,.item p,.item small,.box,.box .eff,.num,.kicker');
   let k = 1, guard = 0;
   while (c.scrollHeight > c.clientHeight + 1 && guard++ < 50) {
     k *= 0.95;
