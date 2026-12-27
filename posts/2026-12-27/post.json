@@ -1,0 +1,122 @@
+{
+  "sujets_envisages": [
+    {
+      "sujet": "Refuser une tâche en plus à son chef sans froisser, avec un message prêt à envoyer",
+      "accroche": "Refusez une tâche en plus *sans froisser*",
+      "gain": "Un message poli et ferme prêt à envoyer, sans passer des heures à chercher ses mots",
+      "benefice": 9,
+      "surprise": 7,
+      "partage": 9
+    },
+    {
+      "sujet": "Adapter son CV à une offre précise en repérant les mots-clés de l'annonce",
+      "accroche": "Votre CV adapté à *chaque annonce*",
+      "gain": "Un CV ajusté à l'offre visée, sans tout réécrire",
+      "benefice": 9,
+      "surprise": 6,
+      "partage": 8
+    },
+    {
+      "sujet": "Transformer ses notes brouillonnes de réunion en compte rendu avec liste d'actions",
+      "accroche": "Votre compte rendu de réunion en *2 minutes*",
+      "gain": "Un compte rendu clair à envoyer à l'équipe",
+      "benefice": 8,
+      "surprise": 6,
+      "partage": 7
+    },
+    {
+      "sujet": "Pratiquer l'anglais en jouant une scène d'hôtel avant un voyage",
+      "accroche": "Parlez anglais à l'hôtel *sans stress*",
+      "gain": "S'entraîner à l'oral à la maison avant le départ",
+      "benefice": 8,
+      "surprise": 7,
+      "partage": 7
+    },
+    {
+      "sujet": "Préparer une prise de parole de 2 minutes en réunion d'équipe",
+      "accroche": "Votre prise de parole en *2 minutes*",
+      "gain": "Un plan court et clair pour présenter un point sans bafouiller",
+      "benefice": 8,
+      "surprise": 5,
+      "partage": 6
+    },
+    {
+      "sujet": "Rédiger un message de relance poli pour une facture ou un retour client resté sans réponse",
+      "accroche": "Relancer sans *paraître agressif*",
+      "gain": "Un message de relance cordial et efficace",
+      "benefice": 8,
+      "surprise": 5,
+      "partage": 7
+    }
+  ],
+  "angle_retenu": "Refuser une tâche en plus à son chef sans froisser (total le plus élevé, bénéfice compté double) : le lecteur repart avec un message poli et ferme prêt à envoyer.",
+  "titre_court": "Dire non à son chef poliment",
+  "slides": [
+    {
+      "type": "titre",
+      "kicker": "Au travail",
+      "titre": "Refusez une tâche en plus *sans froisser*",
+      "sous_titre": "Un message poli et ferme, prêt à envoyer en quelques secondes."
+    },
+    {
+      "type": "chat",
+      "kicker": "Message délicat",
+      "titre": "Le prompt à copier",
+      "prompt": "Mon chef me demande de reprendre un dossier de plus, alors que je suis déjà à fond sur deux projets. Écris un message poli et ferme qui propose une alternative.",
+      "resultat_intro": "L'IA répond :",
+      "resultat": [
+        "Bonjour Marc, merci de votre confiance.",
+        "Avec mes deux projets en cours, je ne peux pas.",
+        "Je peux le prendre le mois prochain, ou prioriser ensemble ?"
+      ]
+    },
+    {
+      "type": "comparaison",
+      "kicker": "Avant / après",
+      "titre": "Le contexte fait la différence",
+      "avant": "Écris un message pour refuser une tâche à mon chef.",
+      "avant_effet": "Sec, froid, risque de braquer votre chef",
+      "apres": "Écris ce message à mon chef, ton cordial. Je suis surchargée : 2 projets prioritaires. Propose-moi trois formulations, de la plus douce à la plus ferme.",
+      "apres_effet": "Trois versions, vous choisissez le bon ton"
+    },
+    {
+      "type": "liste",
+      "kicker": "Bien l'envoyer",
+      "titre": "3 conseils avant d'envoyer",
+      "points": [
+        {
+          "titre": "Donnez le contexte réel",
+          "detail": "Charge de travail, délais, relation avec la personne."
+        },
+        {
+          "titre": "Demandez une alternative",
+          "detail": "Un non qui propose une option passe mieux."
+        },
+        {
+          "titre": "Relisez avant d'envoyer",
+          "detail": "Ajustez le ton, retirez noms et infos confidentielles."
+        }
+      ]
+    }
+  ],
+  "legende": "Dire non à son chef, ça stresse presque tout le monde. 😅\nRésultat : un message poli et ferme, prêt à envoyer, sans y passer une heure.\nIl suffit de donner à l'IA le contexte réel : votre charge, vos priorités, le ton voulu.\nDemandez-lui trois versions, de la plus douce à la plus ferme, puis choisissez celle qui vous ressemble.\nPensez à relire et à ne pas y mettre de données confidentielles.\n📌 Enregistrez ce post pour le jour où ça arrivera, ou envoyez-le à un collègue qui dit toujours oui.\nEt vous, c'est facile ou difficile de dire non au travail ?",
+  "hashtags": [
+    "#astuceIA",
+    "#promptIA",
+    "#travail",
+    "#communication",
+    "#viepro"
+  ],
+  "source_lien": "",
+  "source_nom": "",
+  "date": "2026-12-27",
+  "legende_finale": "Dire non à son chef, ça stresse presque tout le monde. 😅\nRésultat : un message poli et ferme, prêt à envoyer, sans y passer une heure.\nIl suffit de donner à l'IA le contexte réel : votre charge, vos priorités, le ton voulu.\nDemandez-lui trois versions, de la plus douce à la plus ferme, puis choisissez celle qui vous ressemble.\nPensez à relire et à ne pas y mettre de données confidentielles.\n📌 Enregistrez ce post pour le jour où ça arrivera, ou envoyez-le à un collègue qui dit toujours oui.\nEt vous, c'est facile ou difficile de dire non au travail ?\n\nContenu préparé avec l'aide de l'IA et relu avant publication.\n\n#astuceIA #promptIA #travail #communication #viepro",
+  "publie": null,
+  "images": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg"
+  ],
+  "reel": null
+}
