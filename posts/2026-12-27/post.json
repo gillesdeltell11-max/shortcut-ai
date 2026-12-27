@@ -1,0 +1,116 @@
+{
+  "sujets_envisages": [
+    {
+      "sujet": "Mythe : l'IA ne se trompe jamais (elle invente avec aplomb)",
+      "accroche": "L'IA ne se trompe *jamais* ?",
+      "surprise": 7,
+      "utilite": 9,
+      "partage": 8
+    },
+    {
+      "sujet": "Mythe : plus le prompt est long, meilleur est le résultat",
+      "accroche": "Votre prompt est trop long",
+      "surprise": 7,
+      "utilite": 8,
+      "partage": 6
+    },
+    {
+      "sujet": "Mythe : il faut dire merci et être poli à l'IA",
+      "accroche": "Arrêtez de dire merci à l'IA ?",
+      "surprise": 6,
+      "utilite": 4,
+      "partage": 7
+    },
+    {
+      "sujet": "Mythe : l'IA se souvient de tout d'une conversation à l'autre",
+      "accroche": "Elle a déjà tout oublié",
+      "surprise": 8,
+      "utilite": 6,
+      "partage": 6
+    },
+    {
+      "sujet": "Expliquer un courrier administratif en mots simples",
+      "accroche": "Photographiez ce courrier. Regardez.",
+      "surprise": 5,
+      "utilite": 8,
+      "partage": 6
+    },
+    {
+      "sujet": "Reconnaître une image générée par IA",
+      "accroche": "Cette photo est fausse. Et vous ?",
+      "surprise": 7,
+      "utilite": 6,
+      "partage": 8
+    }
+  ],
+  "angle_retenu": "Mythe « l'IA ne se trompe jamais » : fait certain, utile tout de suite, et deux phrases à copier pour la tester.",
+  "titre_court": "Mythe : l'IA ne se trompe jamais",
+  "slides": [
+    {
+      "type": "titre",
+      "kicker": "Mythe ou réalité",
+      "titre": "L'IA ne se trompe *jamais* ?",
+      "sous_titre": "Faux. Elle peut inventer avec aplomb. Voici comment la tester."
+    },
+    {
+      "type": "comparaison",
+      "kicker": "Avant / Après",
+      "titre": "Le piège du ton sûr",
+      "avant": "Donne-moi des livres sur le sommeil des bébés.",
+      "avant_effet": "Liste assurée, titres peut-être inventés",
+      "apres": "Donne-moi 3 livres sur le sommeil des bébés. Si tu n'es pas certaine qu'ils existent, dis-le. Indique ton niveau de confiance.",
+      "apres_effet": "Elle signale ses doutes, vous vérifiez"
+    },
+    {
+      "type": "chat",
+      "kicker": "Test",
+      "titre": "Faites-la se relire",
+      "prompt": "Relis ta réponse précédente. Quelles affirmations pourraient être fausses ou impossibles à vérifier ? Classe-les de la plus incertaine à la plus sûre.",
+      "resultat_intro": "Ce que vous obtenez :",
+      "resultat": [
+        "Une liste des points fragiles",
+        "Les passages à vérifier en premier",
+        "Moins de confiance aveugle"
+      ]
+    },
+    {
+      "type": "liste",
+      "kicker": "À retenir",
+      "titre": "Les 3 règles anti-erreur",
+      "points": [
+        {
+          "titre": "Vérifiez chiffres et dates",
+          "detail": "Une donnée précise mérite toujours une seconde source fiable."
+        },
+        {
+          "titre": "Demandez son niveau de certitude",
+          "detail": "Autorisez-la à dire « je ne sais pas »."
+        },
+        {
+          "titre": "Santé, droit, argent : un pro",
+          "detail": "L'IA n'est pas un avis professionnel. Aucune donnée perso."
+        }
+      ]
+    }
+  ],
+  "legende": "Une IA qui répond avec assurance n'a pas forcément raison.\nElle peut inventer un livre, une date, une source, sans hésiter.\nLa parade : lui demander son niveau de certitude, puis lui faire relire sa réponse.\nEt pour tout ce qui touche à la santé, au droit ou à l'argent, on demande à un professionnel.\nEnregistrez ce post ou envoyez-le à quelqu'un qui croit tout ce que dit l'IA.\nVous a-t-elle déjà répondu un truc totalement faux ?",
+  "hashtags": [
+    "#astuceIA",
+    "#promptIA",
+    "#intelligenceartificielle",
+    "#chatgpt",
+    "#mytheoureealite"
+  ],
+  "source_lien": "",
+  "source_nom": "",
+  "date": "2026-12-27",
+  "legende_finale": "Une IA qui répond avec assurance n'a pas forcément raison.\nElle peut inventer un livre, une date, une source, sans hésiter.\nLa parade : lui demander son niveau de certitude, puis lui faire relire sa réponse.\nEt pour tout ce qui touche à la santé, au droit ou à l'argent, on demande à un professionnel.\nEnregistrez ce post ou envoyez-le à quelqu'un qui croit tout ce que dit l'IA.\nVous a-t-elle déjà répondu un truc totalement faux ?\n\nContenu préparé avec l'aide de l'IA et relu avant publication.\n\n#astuceIA #promptIA #intelligenceartificielle #chatgpt #mytheoureealite",
+  "publie": null,
+  "images": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg"
+  ],
+  "reel": null
+}
