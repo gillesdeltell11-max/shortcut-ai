@@ -38,7 +38,7 @@ def style_du_jour(date_txt):
 def accent(texte):
     """*mot* -> mot mis en couleur orange."""
     t = str(escape(texte or ""))
-    return Markup(re.sub(r"\*(.+?)\*", r"<em>\1</em>", t))
+    return Markup(re.sub(r"\*(.+?)\*(\u202f?[.,!?…:;]?)", r"<em>\1\2</em>", t))
 
 
 def creer_reel(dossier: pathlib.Path, images, cfg):
