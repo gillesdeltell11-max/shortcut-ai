@@ -1,0 +1,122 @@
+{
+  "sujets_envisages": [
+    {
+      "sujet": "Adapter son CV à une offre d'emploi précise",
+      "accroche": "Votre CV adapté à l'offre en 5 minutes",
+      "gain": "Un CV qui reprend les mots de l'annonce, sans rien inventer",
+      "benefice": 9,
+      "surprise": 6,
+      "partage": 8
+    },
+    {
+      "sujet": "Dire non à une demande de dernière minute de son chef",
+      "accroche": "Dire non à votre chef, sans conflit",
+      "gain": "Un message poli et ferme prêt à envoyer en 2 minutes",
+      "benefice": 9,
+      "surprise": 7,
+      "partage": 9
+    },
+    {
+      "sujet": "Préparer sa prise de parole en réunion en 3 phrases",
+      "accroche": "Parler en réunion sans vous perdre",
+      "gain": "Trois phrases claires pour défendre son idée devant l'équipe",
+      "benefice": 8,
+      "surprise": 6,
+      "partage": 7
+    },
+    {
+      "sujet": "S'entraîner à un appel professionnel en anglais",
+      "accroche": "Votre appel en anglais, répété avant",
+      "gain": "Une répétition à voix haute avec les phrases clés à connaître",
+      "benefice": 8,
+      "surprise": 7,
+      "partage": 7
+    },
+    {
+      "sujet": "Demander une augmentation : préparer ses arguments",
+      "accroche": "Les arguments pour demander votre augmentation",
+      "gain": "Une liste de réalisations classées pour appuyer sa demande",
+      "benefice": 9,
+      "surprise": 6,
+      "partage": 8
+    },
+    {
+      "sujet": "Transformer ses notes de réunion en compte rendu",
+      "accroche": "Votre compte rendu en 2 minutes",
+      "gain": "Des notes en vrac deviennent un mail clair avec les tâches de chacun",
+      "benefice": 8,
+      "surprise": 5,
+      "partage": 7
+    }
+  ],
+  "angle_retenu": "Dire non à une demande de dernière minute de son chef : un message poli, ferme, avec une alternative, prêt à envoyer en 2 minutes (bénéfice 9, surprise 7, partage 9).",
+  "titre_court": "Dire non à son chef",
+  "slides": [
+    {
+      "type": "titre",
+      "kicker": "Travail",
+      "titre": "Dire non à votre chef, *sans conflit*",
+      "sous_titre": "Un message poli et ferme, prêt à envoyer en 2 minutes."
+    },
+    {
+      "type": "chat",
+      "kicker": "Le prompt",
+      "titre": "Collez votre vraie situation",
+      "prompt": "Mon chef me demande un dossier pour vendredi, mais j'ai déjà trois urgences. Écris un message poli et ferme qui refuse, propose lundi matin, en 4 lignes maximum.",
+      "resultat_intro": "L'IA répond :",
+      "resultat": [
+        "Bonjour Marc, merci de votre confiance sur ce dossier.",
+        "Avec mes trois urgences, vendredi n'est pas tenable.",
+        "Je peux le rendre lundi matin. Cela vous convient ?"
+      ]
+    },
+    {
+      "type": "comparaison",
+      "kicker": "Avant / Après",
+      "titre": "Le détail qui compte",
+      "avant": "Écris un message pour refuser une tâche à mon chef.",
+      "avant_effet": "Message long, gêné, plein d'excuses",
+      "apres": "Écris un refus à mon chef : ton cordial, une raison factuelle, une alternative datée, pas d'excuses, 4 lignes maximum.",
+      "apres_effet": "Court, clair, avec une solution proposée"
+    },
+    {
+      "type": "liste",
+      "kicker": "Pour finir",
+      "titre": "3 conseils pour l'envoyer",
+      "points": [
+        {
+          "titre": "Donnez le contexte réel",
+          "detail": "Charge de travail, délai, ton habituel avec votre chef."
+        },
+        {
+          "titre": "Demandez deux versions",
+          "detail": "Une très directe, une plus chaleureuse : choisissez la vôtre."
+        },
+        {
+          "titre": "Relisez avant d'envoyer",
+          "detail": "Retirez noms et chiffres confidentiels : ne partagez rien de sensible."
+        }
+      ]
+    }
+  ],
+  "legende": "Vous avez déjà reculé devant un « oui » que vous ne pouviez pas tenir ? 😅\nRésultat : un message poli, ferme et prêt à envoyer en 2 minutes.\nLe secret : donner à l'IA votre vraie situation, le ton voulu et une solution de rechange.\nPlus d'excuses interminables : une raison, une proposition, c'est tout.\nPensez à retirer les noms et infos confidentielles avant de coller votre texte.\nEnregistrez ce post pour le jour où ça tombera sur vous, ou envoyez-le à un collègue qui dit toujours oui.\nEt vous, quelle demande avez-vous le plus de mal à refuser ?",
+  "hashtags": [
+    "#astuceIA",
+    "#promptIA",
+    "#viepro",
+    "#communication",
+    "#travail"
+  ],
+  "source_lien": "",
+  "source_nom": "",
+  "date": "2026-12-27",
+  "legende_finale": "Vous avez déjà reculé devant un « oui » que vous ne pouviez pas tenir ? 😅\nRésultat : un message poli, ferme et prêt à envoyer en 2 minutes.\nLe secret : donner à l'IA votre vraie situation, le ton voulu et une solution de rechange.\nPlus d'excuses interminables : une raison, une proposition, c'est tout.\nPensez à retirer les noms et infos confidentielles avant de coller votre texte.\nEnregistrez ce post pour le jour où ça tombera sur vous, ou envoyez-le à un collègue qui dit toujours oui.\nEt vous, quelle demande avez-vous le plus de mal à refuser ?\n\nContenu préparé avec l'aide de l'IA et relu avant publication.\n\n#astuceIA #promptIA #viepro #communication #travail",
+  "publie": null,
+  "images": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg"
+  ],
+  "reel": null
+}
