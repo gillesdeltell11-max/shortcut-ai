@@ -10,7 +10,7 @@ ia:
   max_tokens: 4000
 
 veille:
-  heures: 72                   # ne garder que les articles des 72 dernières heures
+  heures: 96                   # ne garder que les articles des 72 dernières heures
   # Flux RSS officiels : ils servent à TROUVER des sujets d'actualité (le vendredi surtout).
   # L'IA résume avec ses propres mots et cite la source, elle ne recopie jamais.
   # Un flux qui ne répond pas est simplement ignoré.
@@ -24,48 +24,48 @@ veille:
 # Un format différent chaque jour (lundi = 1er de la liste … dimanche = 7e).
 # Vous pouvez modifier les textes librement ; "actu: true" = le format peut s'appuyer sur l'actualité.
 formats:
-  - nom: "Le prompt de la semaine"
-    consigne: "Un seul prompt très puissant pour une situation que tout le monde vit, présenté comme un secret à copier. Diapo chat obligatoire avec le prompt complet."
-  - nom: "Les erreurs que tout le monde fait"
-    consigne: "3 à 5 erreurs courantes quand on utilise une IA (et comment les corriger). Ton bienveillant, le lecteur doit se reconnaître."
+  - nom: "Le prompt bluffant"
+    consigne: "Un prompt précis pour une situation réelle et fréquente, dont le résultat surprend. Diapo chat avec un exemple réaliste et le résultat obtenu."
+  - nom: "Arrêtez de faire ça"
+    consigne: "Une habitude courante avec l'IA qui donne de mauvais résultats, et ce qu'il faut faire à la place. Utiliser une diapo comparaison."
   - nom: "Avant / Après"
-    consigne: "Comparer un prompt banal et un prompt bien construit pour la même demande, et montrer la différence de résultat. Utiliser la diapo de type « comparaison »."
-  - nom: "La fonction cachée"
-    consigne: "Une possibilité méconnue d'un assistant IA grand public (analyser une photo, dicter, résumer un PDF, traduire un menu…) qui surprend. Décrire la fonction de façon générique si tu n'es pas certain de son nom exact."
-  - nom: "L'actu IA expliquée simplement"
-    consigne: "Une nouveauté IA grand public expliquée en 30 secondes : ce que c'est, ce que ça change pour le lecteur, comment l'essayer."
+    consigne: "La même demande, un prompt banal puis un prompt bien construit, avec la différence de résultat bien visible. Utiliser la diapo de type « comparaison »."
+  - nom: "Vous ne saviez pas que l'IA pouvait…"
+    consigne: "Une possibilité méconnue et bluffante d'un assistant IA grand public (lire une photo, un document, une voix, un tableau…). Décrire la fonction de façon générique si tu n'es pas certain de son nom exact."
+  - nom: "Arnaques et pièges"
+    consigne: "Un piège ou une arnaque liés à l'IA (voix clonée, faux messages, fausses images, données confiées à une IA…) et comment s'en protéger concrètement. Ton calme, jamais alarmiste. Si une actualité récente s'y prête, t'en servir."
     actu: true
-  - nom: "L'IA dans la vie perso"
-    consigne: "Un usage du quotidien hors travail : cuisine avec ce qu'il reste au frigo, organiser un voyage, aider les enfants à réviser sans faire à leur place, préparer un entretien, gérer un budget…"
-  - nom: "Gagner 1 heure par semaine"
-    consigne: "Une routine ou une mini-méthode en 3 étapes pour gagner du temps chaque semaine (emails, réunions, notes, planning). Concret et réaliste."
+  - nom: "Le coup de pouce du week-end"
+    consigne: "Un usage perso très concret : repas de la semaine avec ce qu'il reste, devoirs des enfants sans faire à leur place, voyage, message délicat, cadeau, bricolage expliqué…"
+  - nom: "Mythe ou réalité"
+    consigne: "Une idée reçue sur l'IA (elle se souvient de tout, elle ne se trompe jamais, il faut être poli, plus c'est long mieux c'est…) : vraie ou fausse, et ce que ça change pour bien l'utiliser. Ne rien affirmer d'incertain."
 
 # Réservoir d'idées dans lequel l'IA pioche (vous pouvez en ajouter)
 themes_secours:
-  - "répondre à un email délicat sans s'énerver"
-  - "préparer un entretien d'embauche avec l'IA comme recruteur fictif"
-  - "transformer une photo du frigo en idée de recette"
-  - "faire réviser un enfant avec des questions, sans lui donner les réponses"
-  - "résumer une longue réunion en décisions et actions"
-  - "écrire un CV ou une lettre de motivation sans que ça sonne robot"
-  - "planifier un voyage en 10 minutes avec un budget"
-  - "apprendre une langue en conversant avec l'IA"
-  - "vérifier une information donnée par une IA (elle peut se tromper)"
+  - "photographier un ticket de caisse ou un tableau blanc et en faire un tableau propre"
+  - "traduire un menu ou un panneau en voyage avec la photo"
+  - "écrire une réclamation polie et efficace à un service client"
+  - "répondre à un message passif-agressif sans s'énerver"
+  - "faire expliquer un exercice de maths à son enfant étape par étape, sans donner la réponse"
+  - "transformer un cours en quiz pour réviser"
+  - "faire critiquer son CV par un recruteur exigeant"
+  - "les menus de la semaine et la liste de courses en 1 prompt"
+  - "demander à l'IA de vous contredire avant une décision"
   - "demander à l'IA de poser des questions avant de répondre"
-  - "donner un rôle à l'IA pour de meilleures réponses"
-  - "faire critiquer son propre texte par l'IA"
-  - "expliquer un document administratif compliqué simplement"
-  - "organiser sa semaine à partir d'une liste en vrac"
-  - "préparer une présentation en 15 minutes"
-  - "négocier ou argumenter : s'entraîner face à l'IA"
-  - "créer une checklist pour ne plus rien oublier"
-  - "traduire et adapter un message, pas seulement le traduire"
-  - "protéger ses données personnelles quand on utilise une IA"
-  - "trouver un cadeau original avec l'IA"
-  - "gérer son budget du mois avec un tableau généré par l'IA"
-  - "écrire un message d'anniversaire ou de remerciement personnel"
-  - "comprendre un sujet complexe comme si on avait 10 ans"
-  - "préparer une réunion de parents ou un rendez-vous important"
+  - "vérifier une réponse de l'IA : lui demander ses sources et ses doutes"
+  - "repérer un faux message ou un faux site généré par IA"
+  - "la voix clonée d'un proche : le mot de passe familial"
+  - "ce qu'il ne faut jamais coller dans un chat IA"
+  - "reconnaître une image générée par IA"
+  - "faire résumer un long document en 5 points et les questions à poser"
+  - "expliquer un courrier administratif compliqué en mots simples"
+  - "préparer une conversation difficile en s'entraînant face à l'IA"
+  - "trouver un cadeau original à partir de 3 infos sur la personne"
+  - "transformer une liste de tâches en vrac en planning réaliste"
+  - "apprendre une langue en jouant une scène (restaurant, hôtel…) avec l'IA"
+  - "faire expliquer un sujet complexe comme à un enfant de 10 ans"
+  - "écrire un message d'anniversaire vraiment personnel"
+  - "le mot ou la consigne qui améliore presque toutes les réponses"
 
 reel:
   actif: true                  # true = fabriquer la vidéo du Reel (lien dans la demande de validation)
