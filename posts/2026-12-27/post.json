@@ -1,0 +1,122 @@
+{
+  "sujets_envisages": [
+    {
+      "sujet": "Mythe : « L'IA se souvient de tout »",
+      "accroche": "Votre IA oublie. Voici comment la rattraper",
+      "gain": "Ne plus perdre ses consignes dans une longue conversation, grâce à un résumé à coller dans un nouveau chat",
+      "benefice": 9,
+      "surprise": 8,
+      "partage": 8
+    },
+    {
+      "sujet": "Mythe : « Plus le prompt est long, mieux c'est »",
+      "accroche": "Arrêtez les longs prompts : précisez plutôt",
+      "gain": "Écrire des demandes courtes mais précises qui donnent de meilleures réponses",
+      "benefice": 8,
+      "surprise": 7,
+      "partage": 7
+    },
+    {
+      "sujet": "Mythe : « Si l'IA est sûre d'elle, c'est vrai »",
+      "accroche": "Son ton sûr ne prouve rien",
+      "gain": "Demander les sources et vérifier avant d'utiliser une réponse",
+      "benefice": 9,
+      "surprise": 6,
+      "partage": 8
+    },
+    {
+      "sujet": "Mythe : « Même question, même réponse »",
+      "accroche": "Posez deux fois la même question",
+      "gain": "Redemander pour comparer plusieurs versions et choisir la meilleure",
+      "benefice": 8,
+      "surprise": 8,
+      "partage": 6
+    },
+    {
+      "sujet": "Mythe : « Il faut être poli avec l'IA »",
+      "accroche": "Faut-il dire merci à l'IA ?",
+      "gain": "Comprendre ce qui compte vraiment dans une demande",
+      "benefice": 6,
+      "surprise": 7,
+      "partage": 7
+    },
+    {
+      "sujet": "Mythe : « L'IA ne comprend que le texte »",
+      "accroche": "Photographiez au lieu de recopier",
+      "gain": "Gagner du temps en envoyant une photo plutôt que de retaper un document",
+      "benefice": 8,
+      "surprise": 8,
+      "partage": 8
+    }
+  ],
+  "angle_retenu": "Mythe « L'IA se souvient de tout » : faux en général, et le gain est de savoir rattraper le coup avec un résumé à coller dans une nouvelle conversation (ne plus perdre ses consignes).",
+  "titre_court": "L'IA oublie : le résumé qui rattrape",
+  "slides": [
+    {
+      "type": "titre",
+      "kicker": "Mythe ou réalité",
+      "titre": "Votre IA *oublie*. Voici comment la rattraper",
+      "sous_titre": "« Elle se souvient de tout » ? Faux. Glissez pour la parade."
+    },
+    {
+      "type": "comparaison",
+      "kicker": "Le mythe",
+      "titre": "Elle repart souvent de zéro",
+      "avant": "Reprends le menu de ce matin, sans poisson.",
+      "avant_effet": "Elle repart de zéro, sans votre menu",
+      "apres": "Voici le menu validé : pâtes lundi, curry mardi, soupe mercredi. Budget 60 €, sans poisson. Propose jeudi et vendredi.",
+      "apres_effet": "Elle continue exactement où vous en étiez"
+    },
+    {
+      "type": "chat",
+      "kicker": "La parade",
+      "titre": "Le résumé à emporter",
+      "prompt": "Résume en 8 lignes ce que nous avons décidé : contraintes, choix faits, points restants. Je vais le coller dans une nouvelle conversation.",
+      "resultat_intro": "L'IA répond par exemple :",
+      "resultat": [
+        "Menu : 5 dîners, sans poisson, budget 60 €.",
+        "Validé : pâtes lundi, curry mardi, soupe mercredi.",
+        "Reste : jeudi et vendredi, plats rapides."
+      ]
+    },
+    {
+      "type": "liste",
+      "kicker": "À retenir",
+      "titre": "3 réglages à retenir",
+      "points": [
+        {
+          "titre": "Un sujet, une conversation",
+          "detail": "Nouveau sujet ? Ouvrez une nouvelle conversation."
+        },
+        {
+          "titre": "Vérifiez la fonction mémoire",
+          "detail": "Certains assistants en ont une : voyez les paramètres."
+        },
+        {
+          "titre": "Rien de confidentiel",
+          "detail": "Ne collez ni mot de passe, ni données bancaires."
+        }
+      ]
+    }
+  ],
+  "legende": "« Je lui avais pourtant dit… » Ça vous est déjà arrivé avec une IA ?\n\nRésultat : vous gardez vos consignes, même après une longue discussion.\n\nDans une très longue conversation, l'IA peut passer à côté de ce que vous avez dit au début.\nDans une nouvelle conversation, elle repart en général de zéro, sauf si une fonction mémoire existe et est activée.\nLa parade : lui demander un résumé, puis le coller dans un nouveau chat.\nEt on évite d'y mettre des données personnelles ou sensibles.\n\nEnregistrez ce post, ou envoyez-le à quelqu'un qui discute des heures avec son IA.\n\nQuelle consigne votre IA oublie le plus souvent ?",
+  "hashtags": [
+    "#astuceIA",
+    "#promptIA",
+    "#intelligenceArtificielle",
+    "#mytheIA",
+    "#IAaucotidien"
+  ],
+  "source_lien": "",
+  "source_nom": "",
+  "date": "2026-12-27",
+  "legende_finale": "« Je lui avais pourtant dit… » Ça vous est déjà arrivé avec une IA ?\n\nRésultat : vous gardez vos consignes, même après une longue discussion.\n\nDans une très longue conversation, l'IA peut passer à côté de ce que vous avez dit au début.\nDans une nouvelle conversation, elle repart en général de zéro, sauf si une fonction mémoire existe et est activée.\nLa parade : lui demander un résumé, puis le coller dans un nouveau chat.\nEt on évite d'y mettre des données personnelles ou sensibles.\n\nEnregistrez ce post, ou envoyez-le à quelqu'un qui discute des heures avec son IA.\n\nQuelle consigne votre IA oublie le plus souvent ?\n\nContenu préparé avec l'aide de l'IA et relu avant publication.\n\n#astuceIA #promptIA #intelligenceArtificielle #mytheIA #IAaucotidien",
+  "publie": null,
+  "images": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg"
+  ],
+  "reel": null
+}
