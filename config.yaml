@@ -42,30 +42,35 @@ formats:
 
 # Réservoir d'idées dans lequel l'IA pioche (vous pouvez en ajouter)
 themes_secours:
-  - "photographier un ticket de caisse ou un tableau blanc et en faire un tableau propre"
-  - "traduire un menu ou un panneau en voyage avec la photo"
-  - "écrire une réclamation polie et efficace à un service client"
-  - "répondre à un message passif-agressif sans s'énerver"
-  - "faire expliquer un exercice de maths à son enfant étape par étape, sans donner la réponse"
-  - "transformer un cours en quiz pour réviser"
-  - "faire critiquer son CV par un recruteur exigeant"
-  - "les menus de la semaine et la liste de courses en 1 prompt"
-  - "demander à l'IA de vous contredire avant une décision"
-  - "demander à l'IA de poser des questions avant de répondre"
-  - "vérifier une réponse de l'IA : lui demander ses sources et ses doutes"
-  - "repérer un faux message ou un faux site généré par IA"
-  - "la voix clonée d'un proche : le mot de passe familial"
+  # Gagner du temps
+  - "les menus de la semaine et la liste de courses à partir d'une photo du frigo"
+  - "transformer une photo de ticket ou de tableau blanc en tableau propre"
+  - "résumer un long document ou un contrat en 5 points et les questions à poser"
+  - "planifier une semaine chargée à partir d'une liste en vrac"
+  - "préparer un voyage complet (itinéraire, budget, check-list) en un prompt"
+  # Économiser ou récupérer de l'argent
+  - "écrire la réclamation qui obtient un remboursement (colis perdu, retard, produit défectueux)"
+  - "préparer une négociation (loyer, devis d'artisan, abonnement) en s'entraînant face à l'IA"
+  - "comparer deux offres ou deux devis ligne par ligne avec l'IA"
+  - "faire le point sur ses abonnements et dépenses récurrentes à partir d'une liste"
+  # Éviter un souci
+  - "repérer un faux SMS ou un faux mail écrit par IA"
+  - "la voix clonée d'un proche qui demande de l'argent : le mot de passe familial"
   - "ce qu'il ne faut jamais coller dans un chat IA"
-  - "reconnaître une image générée par IA"
-  - "faire résumer un long document en 5 points et les questions à poser"
-  - "expliquer un courrier administratif compliqué en mots simples"
-  - "préparer une conversation difficile en s'entraînant face à l'IA"
+  - "vérifier une réponse de l'IA avant de s'y fier"
+  - "reconnaître une photo ou une vidéo générée par IA"
+  # Apprendre et progresser
+  - "faire expliquer un exercice à son enfant étape par étape sans donner la réponse"
+  - "transformer un cours en quiz pour réviser"
+  - "apprendre une langue en jouant une scène réelle (restaurant, hôtel, médecin) avec l'IA"
+  - "faire critiquer son CV ou sa lettre par un recruteur exigeant"
+  - "comprendre un courrier administratif compliqué en mots simples"
+  # Faciliter un moment difficile
+  - "répondre à un message passif-agressif sans s'énerver"
+  - "préparer un entretien d'embauche avec l'IA en recruteur"
+  - "écrire un message délicat (refus, excuse, condoléances) avec les bons mots"
+  - "préparer une conversation difficile avec un proche ou un collègue"
   - "trouver un cadeau original à partir de 3 infos sur la personne"
-  - "transformer une liste de tâches en vrac en planning réaliste"
-  - "apprendre une langue en jouant une scène (restaurant, hôtel…) avec l'IA"
-  - "faire expliquer un sujet complexe comme à un enfant de 10 ans"
-  - "écrire un message d'anniversaire vraiment personnel"
-  - "le mot ou la consigne qui améliore presque toutes les réponses"
 
 reel:
   actif: true                  # true = fabriquer la vidéo du Reel (lien dans la demande de validation)
