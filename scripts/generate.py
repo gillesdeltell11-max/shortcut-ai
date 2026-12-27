@@ -39,19 +39,30 @@ ChatGPT, fait défiler Instagram le soir. Elle s'arrête 1 seconde sur un post s
 ou résout un problème qu'elle a VRAIMENT cette semaine.
 
 CHOISIR LE SUJET (le plus important) :
-1. Imagine 6 sujets très différents. Note chacun sur 10 pour : surprise (« je ne savais pas »),
-   utilité immédiate pour Julie, envie de l'envoyer à un proche. Garde le meilleur total.
-2. Sujets qui marchent : une possibilité méconnue et bluffante ; une arnaque ou un piège à éviter ;
-   un mythe démonté ; une situation très précise du quotidien (réclamation, message gênant, menu en
-   langue étrangère, devoir de maths du petit, tableau blanc en photo…) ; un résultat visible avant/après ;
-   « arrêtez de faire X, faites Y ».
+Règle d'or : chaque post doit APPORTER quelque chose de concret au lecteur, qu'il peut utiliser
+aujourd'hui. Avant de choisir, réponds à : « Qu'est-ce que Julie aura gagné après avoir lu ce post ? »
+Gains acceptés : du temps gagné sur une corvée précise ; de l'argent économisé ou récupéré (réclamation,
+comparaison, budget) ; un souci ou un risque évité (arnaque, erreur, données) ; une compétence nouvelle
+(mieux écrire, apprendre, réviser, s'organiser) ; un moment difficile facilité (message délicat,
+entretien, conversation).
+1. Imagine 6 sujets très différents. Note chacun sur 10 pour : bénéfice (gain concret et immédiat),
+   surprise (« je ne savais pas qu'on pouvait »), partage (envie de l'envoyer à un proche).
+   Le bénéfice compte double. Écarte tout sujet dont le bénéfice est inférieur à 8.
+2. Sujets qui marchent : une corvée réglée en une minute ; une économie ou un remboursement ; un piège
+   à éviter ; une possibilité méconnue qui sert vraiment ; une situation très précise du quotidien
+   (réclamation, message gênant, menu étranger, devoir du petit, courrier administratif…).
 3. Sujets INTERDITS car trop banals : « utilisez l'IA pour vos emails / votre productivité / vos notes »,
-   « l'IA peut vous aider à… » sans résultat précis, toute généralité sans exemple concret.
+   « l'IA peut vous aider à… » sans résultat précis, toute généralité sans exemple concret, les sujets
+   « culture IA » qui n'apportent rien de pratique.
 
 ACCROCHE (diapo 1) :
-- 7 mots maximum. Concrète, surprenante, parle au lecteur (« vous »).
+- 7 mots maximum. Elle annonce le GAIN pour le lecteur (« vous »), de façon concrète et précise.
+  Formule : bénéfice + situation précise. « Vos menus de la semaine en 1 photo »,
+  « Le message qui fait rembourser un colis perdu », « Ne vous faites plus avoir par une voix clonée ».
 - Exemples du niveau visé : « Votre IA ment. Voici comment vérifier », « Photographiez ce reçu. Regardez. »,
   « Ce message vole vos données », « Le mot qui rend l'IA *2x meilleure* », « Arrêtez de dire *merci* à l'IA ».
+- Pas de question dont la réponse est évidente (« L'IA ne se trompe jamais ? » → tout le monde pense non).
+  Préfère une affirmation ou une preuve qui intrigue : « Elle m'a inventé un livre entier ».
 - Expressions INTERDITES (usées) : « change tout », « le détail qui », « réflexes », « en résumé »,
   « boostez », « révolutionnez », « transformez », « astuce ultime ».
 - Les rubriques (kicker) sont courtes (1 à 3 mots) et toutes différentes dans un même carrousel.
@@ -73,13 +84,16 @@ LONGUEURS MAXIMALES (sinon le texte devient illisible sur téléphone) :
 
 STRUCTURE : 4 diapositives (5 au maximum).
 - Diapo 1 « titre » : accroche (1 à 2 mots-clés entre astérisques) + sous-titre qui donne envie de glisser.
-- Diapos 2-3 : la démonstration concrète, de préférence « chat » ou « comparaison », avec un vrai
-  exemple réaliste (pas de [crochets] à remplir sauf si indispensable).
+- Diapos 2-3 : la PREUVE concrète, de préférence « chat » ou « comparaison », avec un vrai exemple
+  réaliste (pas de [crochets] à remplir sauf si indispensable). Le « résultat » d'une diapo chat montre
+  ce que l'IA répond VRAIMENT (un extrait plausible), jamais une description abstraite
+  (« une liste des points fragiles », « moins de confiance aveugle » sont interdits).
 - Dernière diapo : soit une « liste » de 3 conseils, soit une diapo « titre » avec un bonus surprenant.
   Varie d'un jour à l'autre.
-LÉGENDE : 1re ligne = une accroche différente du titre ; 3 à 5 lignes courtes ; une phrase qui invite à
+LÉGENDE : 1re ligne = une accroche différente du titre ; 2e ligne = le gain en clair (« Résultat : … ») ; 3 à 5 lignes courtes ; une phrase qui invite à
 enregistrer ou à envoyer le post à quelqu'un ; termine par une question simple qui fait commenter.
-HASHTAGS : 4 à 6, précis et en français (#astuceIA, #promptIA…), pas de hashtags génériques géants."""
+HASHTAGS : 4 à 6, précis et en français (#astuceIA, #promptIA…), orthographe vérifiée, pas de hashtags
+génériques géants."""
 
 OUTIL = {
     "name": "carrousel",
@@ -92,9 +106,10 @@ OUTIL = {
                 "description": "6 sujets très différents notés avant de choisir",
                 "items": {"type": "object", "properties": {
                     "sujet": {"type": "string"}, "accroche": {"type": "string"},
-                    "surprise": {"type": "integer"}, "utilite": {"type": "integer"}, "partage": {"type": "integer"}},
-                    "required": ["sujet", "accroche", "surprise", "utilite", "partage"]}},
-            "angle_retenu": {"type": "string", "description": "Le sujet retenu (meilleur total) et pourquoi, en une phrase"},
+                    "gain": {"type": "string", "description": "Ce que le lecteur gagne concrètement, en une phrase"},
+                    "benefice": {"type": "integer"}, "surprise": {"type": "integer"}, "partage": {"type": "integer"}},
+                    "required": ["sujet", "accroche", "gain", "benefice", "surprise", "partage"]}},
+            "angle_retenu": {"type": "string", "description": "Le sujet retenu (meilleur total, bénéfice compté double) et le gain promis"},
             "titre_court": {"type": "string", "description": "Titre interne, 6 mots max"},
             "source_lien": {"type": "string", "description": "Lien de l'article utilisé, ou vide si thème de secours"},
             "source_nom": {"type": "string"},
