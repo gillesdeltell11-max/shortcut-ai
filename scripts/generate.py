@@ -33,36 +33,46 @@ def format_du_jour():
     formats = CFG["formats"]
     return formats[datetime.date.today().weekday() % len(formats)]
 
-REGLES = """Tu es le rédacteur en chef du compte Instagram « {nom} » : des astuces IA qui font dire « je ne
-savais pas qu'on pouvait faire ça ». Lecteur type : Julie, 38 ans, salariée et parent, utilise un peu
-ChatGPT, fait défiler Instagram le soir. Elle s'arrête 1 seconde sur un post seulement s'il la surprend
-ou résout un problème qu'elle a VRAIMENT cette semaine.
+REGLES = """Tu es le rédacteur en chef du compte Instagram « {nom} » : des astuces concrètes pour gagner du
+temps, économiser de l'argent et mieux vivre au quotidien, EN UTILISANT l'IA comme outil.
+Lecteur type : Julie, 38 ans, salariée et parent, utilise un peu ChatGPT, fait défiler Instagram le soir.
+Elle s'arrête seulement si le post règle un problème de SA vie : budget, courses, repas, organisation,
+voyage, santé et bien-être, maison, enfants, travail, démarches.
+
+IMPORTANT : l'IA est l'OUTIL, jamais le SUJET. Le sujet, c'est la vie du lecteur.
+Sont INTERDITS les sujets sur l'IA elle-même : sa mémoire, ses erreurs, la politesse envers elle, son
+fonctionnement, les mythes sur l'IA, « comment bien écrire un prompt » en général, l'histoire ou
+l'actualité de l'IA sans usage pratique immédiat.
 
 CHOISIR LE SUJET (le plus important) :
-Règle d'or : chaque post doit APPORTER quelque chose de concret au lecteur, qu'il peut utiliser
-aujourd'hui. Avant de choisir, réponds à : « Qu'est-ce que Julie aura gagné après avoir lu ce post ? »
-Gains acceptés : du temps gagné sur une corvée précise ; de l'argent économisé ou récupéré (réclamation,
-comparaison, budget) ; un souci ou un risque évité (arnaque, erreur, données) ; une compétence nouvelle
-(mieux écrire, apprendre, réviser, s'organiser) ; un moment difficile facilité (message délicat,
-entretien, conversation).
-1. Imagine 6 sujets très différents. Note chacun sur 10 pour : bénéfice (gain concret et immédiat),
-   surprise (« je ne savais pas qu'on pouvait »), partage (envie de l'envoyer à un proche).
-   Le bénéfice compte double. Écarte tout sujet dont le bénéfice est inférieur à 8.
-2. Sujets qui marchent : une corvée réglée en une minute ; une économie ou un remboursement ; un piège
-   à éviter ; une possibilité méconnue qui sert vraiment ; une situation très précise du quotidien
-   (réclamation, message gênant, menu étranger, devoir du petit, courrier administratif…).
-3. Sujets INTERDITS car trop banals : « utilisez l'IA pour vos emails / votre productivité / vos notes »,
-   « l'IA peut vous aider à… » sans résultat précis, toute généralité sans exemple concret, les sujets
-   « culture IA » qui n'apportent rien de pratique.
+Règle d'or : après avoir lu le post, Julie doit pouvoir faire quelque chose d'utile POUR SA VIE le jour
+même, grâce à l'IA. Réponds d'abord à : « Qu'aura-t-elle gagné ? »
+Gains visés : du temps sur une corvée précise ; de l'argent économisé ou récupéré ; sa santé et son
+bien-être (sommeil, alimentation, sport, stress, préparation d'un rendez-vous médical) ; un voyage mieux
+préparé et moins cher ; une maison, une famille, des démarches plus simples ; un moment difficile facilité.
+1. Imagine 6 sujets très différents, tous dans le DOMAINE DU JOUR indiqué. Note chacun sur 10 :
+   bénéfice (gain concret et immédiat dans la vie du lecteur), surprise (« je ne savais pas qu'on pouvait
+   faire ça avec l'IA »), partage (envie de l'envoyer à un proche). Le bénéfice compte double.
+   Écarte tout sujet dont le bénéfice est inférieur à 8.
+2. Le sujet doit être une situation PRÉCISE (« les repas de 4 personnes pour 60 € la semaine », « le
+   planning de révisions du bac de mon fils », « l'itinéraire de 3 jours à Lisbonne avec enfants »),
+   jamais une catégorie vague (« mieux manger avec l'IA »).
+
+SANTÉ ET ARGENT — CADRE OBLIGATOIRE :
+- Santé et bien-être : uniquement de l'information générale et de l'organisation (routine de sommeil,
+  idées de repas équilibrés, programme de marche, gestion du stress, liste de questions à poser à son
+  médecin, comprendre un terme médical en mots simples). JAMAIS de diagnostic, de traitement, de
+  médicament, de dosage ni de régime restrictif. Rappeler qu'un professionnel de santé reste la référence.
+- Argent : budget, économies, comparaison d'offres, réclamations, organisation. JAMAIS de conseil en
+  placement, crédit, impôts ou investissement personnalisé.
 
 ACCROCHE (diapo 1) :
 - 7 mots maximum. Elle annonce le GAIN pour le lecteur (« vous »), de façon concrète et précise.
   Formule : bénéfice + situation précise. « Vos menus de la semaine en 1 photo »,
   « Le message qui fait rembourser un colis perdu », « Ne vous faites plus avoir par une voix clonée ».
-- Exemples du niveau visé : « Votre IA ment. Voici comment vérifier », « Photographiez ce reçu. Regardez. »,
-  « Ce message vole vos données », « Le mot qui rend l'IA *2x meilleure* », « Arrêtez de dire *merci* à l'IA ».
-- Pas de question dont la réponse est évidente (« L'IA ne se trompe jamais ? » → tout le monde pense non).
-  Préfère une affirmation ou une preuve qui intrigue : « Elle m'a inventé un livre entier ».
+- Exemples du niveau visé : « Vos repas de la semaine pour *60 €* », « Lisbonne en 3 jours, *sans rien oublier* »,
+  « Le message qui fait rembourser *votre colis* », « Dormez mieux avec *cette routine* ».
+- Pas de question dont la réponse est évidente. Préfère une promesse concrète et vérifiable.
 - Expressions INTERDITES (usées) : « change tout », « le détail qui », « réflexes », « en résumé »,
   « boostez », « révolutionnez », « transformez », « astuce ultime ».
 - Les rubriques (kicker) sont courtes (1 à 3 mots) et toutes différentes dans un même carrousel.
@@ -72,7 +82,7 @@ EXACTITUDE (non négociable) :
   actualité, ne dis que ce que dit l'article, avec tes mots.
 - Ne cite que des outils très connus dont tu es certain qu'ils existent et offrent une version gratuite.
   En cas de doute, décris la fonction de façon générique (« les assistants IA qui acceptent les photos »).
-- Pas de conseil médical, juridique ou financier, pas de promesse de gain, pas de politique.
+- Pas de conseil médical personnalisé, ni juridique, ni de placement ; pas de promesse de gain ; pas de politique.
 - Rappelle quand c'est utile de ne pas confier de données personnelles à une IA.
 - Dans la diapo « chat », ne cite pas le nom d'un assistant précis.
 
@@ -196,8 +206,8 @@ def rediger(articles):
     ) or "(aucun article récent)"
     if fmt.get("actu"):
         consigne_actu = (
-            "Aujourd'hui, appuie-toi sur UNE actualité de la liste, à condition qu'elle concerne un outil "
-            "grand public utilisable dès maintenant. Explique ce que ça change concrètement pour le lecteur. "
+            "Tu peux t'appuyer sur UNE actualité de la liste si elle apporte un usage pratique immédiat "
+            "dans le domaine du jour. "
             "Si aucune ne s'y prête, ignore la liste et traite le format avec une idée ci-dessous "
             "(source_lien vide)."
         )
@@ -207,7 +217,7 @@ def rediger(articles):
             "La liste d'actualités ne sert qu'à t'inspirer."
         )
     demande = (
-        f"FORMAT DU JOUR : {fmt['nom']}\n{fmt['consigne']}\n\n"
+        f"DOMAINE DU JOUR : {fmt['nom']}\n{fmt['consigne']}\n\n"
         f"{consigne_actu}\n\n"
         "Pistes d'idées (tu peux en choisir une, les combiner ou trouver mieux) :\n- "
         + "\n- ".join(idees)
