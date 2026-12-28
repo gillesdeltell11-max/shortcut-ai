@@ -1,0 +1,122 @@
+{
+  "sujets_envisages": [
+    {
+      "sujet": "Comparer deux devis d'artisan (salle de bain) poste par poste avant de signer",
+      "accroche": "Deux devis comparés ligne par ligne",
+      "gain": "Repérer ce qui manque dans un devis et poser les bonnes questions avant de signer",
+      "benefice": 9,
+      "surprise": 8,
+      "partage": 8
+    },
+    {
+      "sujet": "Négocier le prix de sa box internet avec un message prêt à envoyer",
+      "accroche": "Le message qui fait baisser votre box",
+      "gain": "Un script clair pour demander un geste commercial à son opérateur",
+      "benefice": 9,
+      "surprise": 7,
+      "partage": 9
+    },
+    {
+      "sujet": "Résilier un abonnement de salle de sport avec une lettre en règle",
+      "accroche": "Résiliez votre salle de sport en 1 lettre",
+      "gain": "Une lettre de résiliation propre, prête à envoyer",
+      "benefice": 8,
+      "surprise": 6,
+      "partage": 8
+    },
+    {
+      "sujet": "Réclamer le remboursement d'un colis jamais livré",
+      "accroche": "Le message qui fait rembourser votre colis",
+      "gain": "Un courrier de réclamation précis, poli et ferme",
+      "benefice": 9,
+      "surprise": 6,
+      "partage": 8
+    },
+    {
+      "sujet": "Transformer un relevé de compte (anonymisé) en budget du mois",
+      "accroche": "Votre budget du mois depuis votre relevé",
+      "gain": "Voir où part l'argent et fixer des plafonds par catégorie",
+      "benefice": 8,
+      "surprise": 6,
+      "partage": 7
+    },
+    {
+      "sujet": "Menus de 4 personnes pour 60 € la semaine avec liste de courses",
+      "accroche": "Vos repas de la semaine pour 60 €",
+      "gain": "Un menu et une liste de courses calés sur un budget",
+      "benefice": 8,
+      "surprise": 5,
+      "partage": 8
+    }
+  ],
+  "angle_retenu": "Comparer deux devis d'artisan poste par poste avant de signer (total 34, bénéfice x2) : repérer ce qui manque et savoir quoi demander.",
+  "titre_court": "Comparer deux devis avec l'IA",
+  "slides": [
+    {
+      "type": "titre",
+      "kicker": "Devis",
+      "titre": "Deux devis comparés *ligne par ligne*",
+      "sous_titre": "Collez-les dans l'IA : elle repère ce qui manque avant que vous signiez."
+    },
+    {
+      "type": "chat",
+      "kicker": "Le prompt",
+      "titre": "Collez vos deux devis",
+      "prompt": "Compare ces deux devis de salle de bain poste par poste. Signale ce qui manque dans l'un, les lignes floues, et les questions à poser. Devis A : … Devis B : …",
+      "resultat_intro": "Extrait de réponse :",
+      "resultat": [
+        "Carrelage : A l'inclut (fourniture et pose), B seulement la pose.",
+        "Gravats : prévus chez A, absents du devis B.",
+        "Demandez à B si le carrelage est fourni."
+      ]
+    },
+    {
+      "type": "comparaison",
+      "kicker": "Avant / Après",
+      "titre": "Le total ne dit pas tout",
+      "avant": "Lequel de ces deux devis est le moins cher ?",
+      "avant_effet": "Vous ne comparez que le total",
+      "apres": "Fais un tableau poste par poste, repère les prestations absentes d'un devis et écris 5 questions à poser aux artisans.",
+      "apres_effet": "Un vrai comparatif et des questions prêtes"
+    },
+    {
+      "type": "liste",
+      "kicker": "Précautions",
+      "titre": "3 réflexes avant de signer",
+      "points": [
+        {
+          "titre": "Masquez vos données perso",
+          "detail": "Retirez nom, adresse et téléphone avant de coller le devis."
+        },
+        {
+          "titre": "Vérifiez avec l'artisan",
+          "detail": "L'IA peut se tromper : confirmez chaque point par écrit."
+        },
+        {
+          "titre": "Comparez à qualité égale",
+          "detail": "Le moins cher n'est pas toujours le plus complet."
+        }
+      ]
+    }
+  ],
+  "legende": "Deux devis, deux totaux… mais est-ce la même chose qui est facturée ?\nRésultat : vous voyez en quelques minutes ce qui manque dans chaque devis et ce qu'il faut demander à l'artisan.\nCollez les deux devis dans un assistant IA (sans nom ni adresse).\nDemandez un tableau poste par poste.\nNotez les lignes floues et posez les questions avant de signer.\nL'IA aide à comparer, la décision et la vérification restent les vôtres.\nEnregistrez ce post ou envoyez-le à quelqu'un qui a des travaux prévus.\nEt vous, vous avez déjà signé un devis avec un doute ?",
+  "hashtags": [
+    "#astuceIA",
+    "#devis",
+    "#travauxmaison",
+    "#budgetfamilial",
+    "#promptIA"
+  ],
+  "source_lien": "",
+  "source_nom": "",
+  "date": "2026-12-28",
+  "legende_finale": "Deux devis, deux totaux… mais est-ce la même chose qui est facturée ?\nRésultat : vous voyez en quelques minutes ce qui manque dans chaque devis et ce qu'il faut demander à l'artisan.\nCollez les deux devis dans un assistant IA (sans nom ni adresse).\nDemandez un tableau poste par poste.\nNotez les lignes floues et posez les questions avant de signer.\nL'IA aide à comparer, la décision et la vérification restent les vôtres.\nEnregistrez ce post ou envoyez-le à quelqu'un qui a des travaux prévus.\nEt vous, vous avez déjà signé un devis avec un doute ?\n\nContenu préparé avec l'aide de l'IA et relu avant publication.\n\n#astuceIA #devis #travauxmaison #budgetfamilial #promptIA",
+  "publie": null,
+  "images": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg"
+  ],
+  "reel": null
+}
