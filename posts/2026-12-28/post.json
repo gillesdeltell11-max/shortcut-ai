@@ -111,7 +111,10 @@
   "source_nom": "",
   "date": "2026-12-28",
   "legende_finale": "Deux devis, deux totaux… mais est-ce la même chose qui est facturée ?\nRésultat : vous voyez en quelques minutes ce qui manque dans chaque devis et ce qu'il faut demander à l'artisan.\nCollez les deux devis dans un assistant IA (sans nom ni adresse).\nDemandez un tableau poste par poste.\nNotez les lignes floues et posez les questions avant de signer.\nL'IA aide à comparer, la décision et la vérification restent les vôtres.\nEnregistrez ce post ou envoyez-le à quelqu'un qui a des travaux prévus.\nEt vous, vous avez déjà signé un devis avec un doute ?\n\nContenu préparé avec l'aide de l'IA et relu avant publication.\n\n#astuceIA #devis #travauxmaison #budgetfamilial #promptIA",
-  "publie": null,
+  "publie": {
+    "id": "18038319146919883",
+    "le": "2026-12-28T07:33:57.391095+00:00"
+  },
   "images": [
     "slide-1.jpg",
     "slide-2.jpg",
