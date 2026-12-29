@@ -1,0 +1,123 @@
+{
+  "sujets_envisages": [
+    {
+      "sujet": "Retour de vacances : trier une boîte mail pleine par ordre d'urgence",
+      "accroche": "Vos mails de retour de congés triés par urgence",
+      "gain": "Savoir quoi traiter en premier sans tout relire",
+      "benefice": 9,
+      "surprise": 6,
+      "partage": 8
+    },
+    {
+      "sujet": "Répondre calmement à un mail agacé d'un collègue ou d'un client",
+      "accroche": "Le mail agacé auquel répondre sans vous braquer",
+      "gain": "Une réponse polie et ferme rédigée en quelques secondes",
+      "benefice": 8,
+      "surprise": 6,
+      "partage": 8
+    },
+    {
+      "sujet": "Transformer un fil de 30 mails en 3 lignes avec ce qu'on attend de vous",
+      "accroche": "Un fil de mails en 3 lignes",
+      "gain": "Comprendre qui doit faire quoi et pour quand, sans lire tout le fil",
+      "benefice": 9,
+      "surprise": 8,
+      "partage": 8
+    },
+    {
+      "sujet": "Rédiger un mail de réclamation pour un colis perdu ou un remboursement",
+      "accroche": "Le mail qui fait rembourser votre colis",
+      "gain": "Un message clair, factuel, prêt à envoyer au service client",
+      "benefice": 9,
+      "surprise": 5,
+      "partage": 8
+    },
+    {
+      "sujet": "Créer 3 modèles de réponses pour les mails qui reviennent sans cesse",
+      "accroche": "Vos mails répétitifs répondus en un clic",
+      "gain": "Des modèles prêts à copier pour les demandes récurrentes",
+      "benefice": 8,
+      "surprise": 5,
+      "partage": 6
+    },
+    {
+      "sujet": "Écrire un mail à l'école, au propriétaire ou à la mairie en mots justes",
+      "accroche": "Le mail administratif sans prise de tête",
+      "gain": "Un courrier poli et complet pour une démarche courante",
+      "benefice": 8,
+      "surprise": 5,
+      "partage": 7
+    }
+  ],
+  "angle_retenu": "Résumer un long fil de mails en 3 lignes et faire ressortir ce qu'on attend de vous et pour quand (gain : comprendre et répondre sans tout relire)",
+  "titre_court": "Un fil de mails en 3 lignes",
+  "slides": [
+    {
+      "type": "titre",
+      "kicker": "Mails",
+      "titre": "Un fil de mails *en 3 lignes*",
+      "sous_titre": "Collez le fil : l'IA dit qui doit faire quoi, et pour quand."
+    },
+    {
+      "type": "chat",
+      "kicker": "Exemple",
+      "titre": "Collez, demandez, c'est fait",
+      "prompt": "Voici un fil de mails (sans noms ni coordonnées). Résume-le en 3 lignes, puis liste ce qu'on attend de moi, avec les dates limites. Ensuite, propose une réponse courte et polie.",
+      "resultat_intro": "L'IA répond :",
+      "resultat": [
+        "Résumé : le salon est reporté, le budget reste inchangé.",
+        "À faire : confirmer votre présence avant vendredi.",
+        "Piège : la question du devis est dans le dernier mail."
+      ]
+    },
+    {
+      "type": "comparaison",
+      "kicker": "Avant / après",
+      "titre": "La question qui fait la différence",
+      "avant": "Résume ce mail.",
+      "avant_effet": "Résumé vague, sans tâche ni date",
+      "apres": "Résume ce fil en 3 lignes. Indique ce qu'on attend de moi, qui doit agir, et pour quand. Signale ce qui reste flou.",
+      "apres_effet": "Tâches, responsables et échéances en un coup d'œil"
+    },
+    {
+      "type": "liste",
+      "kicker": "Précautions",
+      "titre": "3 précautions avant de coller",
+      "points": [
+        {
+          "titre": "Retirez les données personnelles",
+          "detail": "Noms, adresses, numéros : remplacez-les avant de coller le texte."
+        },
+        {
+          "titre": "Vérifiez dates et noms",
+          "detail": "L'IA peut mal comprendre : relisez avant d'envoyer."
+        },
+        {
+          "titre": "Précisez le ton voulu",
+          "detail": "Cordial, ferme ou bref : dites-le dans votre demande."
+        }
+      ]
+    }
+  ],
+  "legende": "Ce mail de 40 lignes où la vraie question se cache tout en bas, ça vous parle ?\nRésultat : vous savez en quelques secondes ce qu'on attend de vous et pour quand.\nCollez le fil dans un assistant IA, après avoir retiré noms et coordonnées.\nDemandez un résumé en 3 lignes, la liste des tâches avec les dates, puis une réponse courte.\nRelisez toujours avant d'envoyer : l'IA peut se tromper sur un nom ou une date.\nEnregistrez ce post pour lundi matin, ou envoyez-le à un collègue qui croule sous les mails.\nQuel mail vous fait perdre le plus de temps ?",
+  "hashtags": [
+    "#astuceIA",
+    "#promptIA",
+    "#gagnerdutemps",
+    "#mails",
+    "#organisation",
+    "#productivité"
+  ],
+  "source_lien": "",
+  "source_nom": "",
+  "date": "2026-12-29",
+  "legende_finale": "Ce mail de 40 lignes où la vraie question se cache tout en bas, ça vous parle ?\nRésultat : vous savez en quelques secondes ce qu'on attend de vous et pour quand.\nCollez le fil dans un assistant IA, après avoir retiré noms et coordonnées.\nDemandez un résumé en 3 lignes, la liste des tâches avec les dates, puis une réponse courte.\nRelisez toujours avant d'envoyer : l'IA peut se tromper sur un nom ou une date.\nEnregistrez ce post pour lundi matin, ou envoyez-le à un collègue qui croule sous les mails.\nQuel mail vous fait perdre le plus de temps ?\n\nContenu préparé avec l'aide de l'IA et relu avant publication.\n\n#astuceIA #promptIA #gagnerdutemps #mails #organisation #productivité",
+  "publie": null,
+  "images": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg"
+  ],
+  "reel": null
+}
