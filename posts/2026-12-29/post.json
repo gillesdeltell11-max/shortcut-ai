@@ -1,0 +1,122 @@
+{
+  "sujets_envisages": [
+    {
+      "sujet": "Décoder un courrier administratif compliqué et préparer la réponse",
+      "accroche": "Un courrier officiel compris en 2 minutes",
+      "gain": "Comprendre ce qu'on vous demande, pour quand, et avoir un brouillon de réponse prêt.",
+      "benefice": 9,
+      "surprise": 6,
+      "partage": 8
+    },
+    {
+      "sujet": "Planning de ménage équitable pour une famille de 4 selon les horaires de chacun",
+      "accroche": "Un planning ménage que personne ne conteste",
+      "gain": "Fin des discussions sur qui fait quoi, planning prêt en 5 minutes.",
+      "benefice": 8,
+      "surprise": 7,
+      "partage": 9
+    },
+    {
+      "sujet": "Mail de réclamation pour un colis perdu",
+      "accroche": "Le message qui fait rembourser votre colis",
+      "gain": "Un mail ferme et poli prêt à envoyer au vendeur.",
+      "benefice": 8,
+      "surprise": 6,
+      "partage": 8
+    },
+    {
+      "sujet": "Rétro-planning de l'anniversaire d'un enfant (invitations, courses, gâteau)",
+      "accroche": "L'anniversaire de votre enfant, sans stress",
+      "gain": "Une liste datée de ce qu'il faut faire chaque jour avant la fête.",
+      "benefice": 8,
+      "surprise": 6,
+      "partage": 8
+    },
+    {
+      "sujet": "Compte-rendu de réunion propre à partir de notes en vrac",
+      "accroche": "Vos notes en vrac deviennent un compte-rendu",
+      "gain": "Gagner 20 minutes après chaque réunion.",
+      "benefice": 8,
+      "surprise": 6,
+      "partage": 7
+    },
+    {
+      "sujet": "Résumer une notice ou un contrat long en points clés",
+      "accroche": "Le contrat de 20 pages en 10 lignes",
+      "gain": "Repérer l'essentiel d'un long document avant de signer ou d'agir.",
+      "benefice": 8,
+      "surprise": 7,
+      "partage": 7
+    }
+  ],
+  "angle_retenu": "Décoder un courrier administratif compliqué (meilleur total : bénéfice 9 compté double) : comprendre ce qu'on demande, la date limite, et repartir avec un brouillon de réponse.",
+  "titre_court": "Courrier officiel décodé en 2 minutes",
+  "slides": [
+    {
+      "type": "titre",
+      "kicker": "Démarches",
+      "titre": "Un courrier officiel *compris en 2 minutes*",
+      "sous_titre": "Ce qu'on vous demande, pour quand, et la réponse déjà rédigée."
+    },
+    {
+      "type": "chat",
+      "kicker": "Décoder",
+      "titre": "Collez, demandez, comprenez",
+      "prompt": "Explique-moi ce courrier en mots simples : ce qu'on me demande, la date limite, ce que je risque. Voici le texte, sans nom ni numéro : [courrier collé]",
+      "resultat_intro": "L'IA répond :",
+      "resultat": [
+        "Ce courrier vous réclame un trop-perçu à rembourser.",
+        "À faire : répondre avant la date indiquée en haut.",
+        "Vous pouvez payer, ou contester par écrit."
+      ]
+    },
+    {
+      "type": "comparaison",
+      "kicker": "Le bon prompt",
+      "titre": "Ne demandez pas juste un résumé",
+      "avant": "Résume ce courrier.",
+      "avant_effet": "Un résumé vague, sans les actions à faire.",
+      "apres": "Explique ce courrier en mots simples, puis liste mes actions par date, et rédige une réponse polie de 5 lignes à valider.",
+      "apres_effet": "Actions datées et brouillon de réponse prêt."
+    },
+    {
+      "type": "liste",
+      "kicker": "Avant d'envoyer",
+      "titre": "À vérifier avant d'envoyer",
+      "points": [
+        {
+          "titre": "Masquez vos données",
+          "detail": "Retirez nom, adresse et numéros avant de coller."
+        },
+        {
+          "titre": "Relisez les dates",
+          "detail": "Vérifiez montants et délais sur le courrier original."
+        },
+        {
+          "titre": "Doute ? Appelez l'organisme",
+          "detail": "L'IA explique, seul l'organisme ou un pro tranche."
+        }
+      ]
+    }
+  ],
+  "legende": "Ce courrier qui traîne sur le bureau depuis trois semaines ? 📩\nRésultat : vous savez ce qu'on vous demande, pour quand, et vous avez un brouillon de réponse.\nCollez le texte (sans nom ni numéro) dans votre assistant IA.\nDemandez-lui d'expliquer en mots simples, de lister vos actions par date, puis de rédiger une réponse.\nRelisez toujours les montants et les dates sur l'original. En cas de doute, contactez l'organisme.\nEnregistrez ce post pour le prochain courrier, ou envoyez-le à quelqu'un qui les repousse toujours.\nQuel est le courrier qui vous donne le plus mal à la tête ?",
+  "hashtags": [
+    "#astuceIA",
+    "#promptIA",
+    "#démarches",
+    "#gagnerdutemps",
+    "#organisation"
+  ],
+  "source_lien": "",
+  "source_nom": "",
+  "date": "2026-12-29",
+  "legende_finale": "Ce courrier qui traîne sur le bureau depuis trois semaines ? 📩\nRésultat : vous savez ce qu'on vous demande, pour quand, et vous avez un brouillon de réponse.\nCollez le texte (sans nom ni numéro) dans votre assistant IA.\nDemandez-lui d'expliquer en mots simples, de lister vos actions par date, puis de rédiger une réponse.\nRelisez toujours les montants et les dates sur l'original. En cas de doute, contactez l'organisme.\nEnregistrez ce post pour le prochain courrier, ou envoyez-le à quelqu'un qui les repousse toujours.\nQuel est le courrier qui vous donne le plus mal à la tête ?\n\nContenu préparé avec l'aide de l'IA et relu avant publication.\n\n#astuceIA #promptIA #démarches #gagnerdutemps #organisation",
+  "publie": null,
+  "images": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg"
+  ],
+  "reel": null
+}
