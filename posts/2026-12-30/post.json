@@ -112,7 +112,10 @@
   "source_nom": "",
   "date": "2026-12-30",
   "legende_finale": "Ce canapé dont personne ne se sert, il a peut-être un acheteur. 🛋️\nRésultat : une annonce complète, rédigée en 2 minutes, au lieu d'une heure à chercher vos mots.\nDécrivez l'objet : âge, état, taille, lieu de retrait.\nDemandez à l'IA le titre, la description et les photos à prendre.\nVérifiez le prix en regardant des annonces similaires déjà vendues.\nNe mettez jamais votre adresse ni vos coordonnées dans le texte envoyé à l'IA.\nEnregistrez ce post pour votre prochain tri, ou envoyez-le à quelqu'un qui déménage.\nQuel est le premier objet que vous allez mettre en vente ?\n\nContenu préparé avec l'aide de l'IA et relu avant publication.\n\n#astuceIA #promptIA #seconde­main #vendreenligne #budgetmaison #videdressing",
-  "publie": null,
+  "publie": {
+    "id": "18116021975223555",
+    "le": "2026-12-30T07:45:38.948596+00:00"
+  },
   "images": [
     "slide-1.jpg",
     "slide-2.jpg",
