@@ -1,0 +1,122 @@
+{
+  "sujets_envisages": [
+    {
+      "sujet": "Préparer son rendez-vous médical : notes organisées et questions prêtes",
+      "accroche": "Votre rendez-vous médical, sans rien oublier",
+      "gain": "Arriver chez le médecin avec une fiche claire de ses symptômes observés et de ses questions",
+      "benefice": 10,
+      "surprise": 7,
+      "partage": 8
+    },
+    {
+      "sujet": "Comprendre un terme de son compte rendu en mots simples",
+      "accroche": "Le jargon médical enfin traduit",
+      "gain": "Saisir un mot médical et savoir quelles questions poser au médecin",
+      "benefice": 9,
+      "surprise": 8,
+      "partage": 8
+    },
+    {
+      "sujet": "Routine du soir pour un enfant qui s'endort tard",
+      "accroche": "Une routine du soir qui tient dans la vraie vie",
+      "gain": "Un planning de coucher réaliste adapté à l'âge et aux horaires de la famille",
+      "benefice": 8,
+      "surprise": 6,
+      "partage": 8
+    },
+    {
+      "sujet": "Programme de marche progressif pour reprendre le sport",
+      "accroche": "Reprendre la marche sans vous décourager",
+      "gain": "Un plan de marche sur 4 semaines adapté à son emploi du temps",
+      "benefice": 8,
+      "surprise": 5,
+      "partage": 7
+    },
+    {
+      "sujet": "Menus équilibrés de la semaine pour un enfant difficile",
+      "accroche": "Des menus équilibrés que les enfants mangent",
+      "gain": "Une semaine d'idées de repas variés à partir de ce que l'enfant accepte déjà",
+      "benefice": 8,
+      "surprise": 6,
+      "partage": 8
+    },
+    {
+      "sujet": "Vider sa tête le soir : liste des soucis pour mieux s'endormir",
+      "accroche": "Videz votre tête avant de dormir",
+      "gain": "Transformer les pensées du soir en liste du lendemain pour s'apaiser",
+      "benefice": 8,
+      "surprise": 7,
+      "partage": 7
+    }
+  ],
+  "angle_retenu": "Préparer son rendez-vous médical (notes organisées + questions prêtes) et comprendre un mot du jargon médical : arriver au cabinet sans rien oublier, sans diagnostic de l'IA (bénéfice 10, total 35).",
+  "titre_court": "Rendez-vous médical sans oubli",
+  "slides": [
+    {
+      "type": "titre",
+      "kicker": "Santé",
+      "titre": "Votre rendez-vous médical, *sans rien oublier*",
+      "sous_titre": "Vos questions prêtes avant d'entrer dans le cabinet, en un seul message"
+    },
+    {
+      "type": "chat",
+      "kicker": "Le message",
+      "titre": "Votre fiche en un message",
+      "prompt": "Je vois mon médecin mardi, 15 minutes. Depuis 3 semaines je suis fatiguée, je dors mal. Aide-moi à organiser mes notes et à préparer mes questions. Aucun diagnostic.",
+      "resultat_intro": "L'IA répond :",
+      "resultat": [
+        "À dire : début, fréquence, ce qui aggrave ou soulage.",
+        "À demander : quels examens sont utiles, et pourquoi ?",
+        "À demander : quand dois-je revenir si ça persiste ?"
+      ]
+    },
+    {
+      "type": "comparaison",
+      "kicker": "Jargon médical",
+      "titre": "Un mot médical, enfin clair",
+      "avant": "C'est quoi la ferritine ?",
+      "avant_effet": "Définition de dictionnaire, jargon, rien de pratique",
+      "apres": "Explique « ferritine » en mots simples, comme à un ami. Sans interpréter mon résultat. Donne 3 questions à poser à mon médecin pour le comprendre.",
+      "apres_effet": "Mot expliqué, plus 3 questions pour le médecin"
+    },
+    {
+      "type": "liste",
+      "kicker": "Prudence",
+      "titre": "À savoir avant d'y aller",
+      "points": [
+        {
+          "titre": "Notez avant, pas dans le couloir",
+          "detail": "Dates, fréquence, ce qui soulage : écrivez-le dès aujourd'hui."
+        },
+        {
+          "titre": "Gardez vos données pour vous",
+          "detail": "Pas de nom, ni date de naissance, ni résultat identifiable."
+        },
+        {
+          "titre": "Le médecin garde le dernier mot",
+          "detail": "L'IA organise vos questions, elle ne pose aucun diagnostic."
+        }
+      ]
+    }
+  ],
+  "legende": "Dans le cabinet, on oublie toujours LA question.\nRésultat : une fiche claire avec vos observations et vos questions, prête avant le rendez-vous.\nLe principe : vous notez ce que vous avez remarqué, l'IA le range et propose des questions à poser.\nElle n'est pas là pour deviner ce que vous avez : seul un professionnel de santé peut le faire.\nÉvitez d'y mettre votre nom ou vos documents médicaux.\nEnregistrez ce post pour votre prochain rendez-vous, ou envoyez-le à quelqu'un qui oublie tout une fois assis chez le médecin.\nEt vous, quelle question oubliez-vous le plus souvent ?",
+  "hashtags": [
+    "#astuceIA",
+    "#promptIA",
+    "#santé",
+    "#rendezvousmédical",
+    "#bienêtre"
+  ],
+  "source_lien": "",
+  "source_nom": "",
+  "date": "2026-12-30",
+  "legende_finale": "Dans le cabinet, on oublie toujours LA question.\nRésultat : une fiche claire avec vos observations et vos questions, prête avant le rendez-vous.\nLe principe : vous notez ce que vous avez remarqué, l'IA le range et propose des questions à poser.\nElle n'est pas là pour deviner ce que vous avez : seul un professionnel de santé peut le faire.\nÉvitez d'y mettre votre nom ou vos documents médicaux.\nEnregistrez ce post pour votre prochain rendez-vous, ou envoyez-le à quelqu'un qui oublie tout une fois assis chez le médecin.\nEt vous, quelle question oubliez-vous le plus souvent ?\n\nContenu préparé avec l'aide de l'IA et relu avant publication.\n\n#astuceIA #promptIA #santé #rendezvousmédical #bienêtre",
+  "publie": null,
+  "images": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg"
+  ],
+  "reel": null
+}
