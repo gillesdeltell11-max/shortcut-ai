@@ -1,0 +1,123 @@
+{
+  "sujets_envisages": [
+    {
+      "sujet": "Revendre un objet qui dort chez soi : l'IA rédige l'annonce à partir de la description et des photos",
+      "accroche": "Vendez ce qui dort dans *vos placards*",
+      "gain": "Une annonce complète et claire en 2 minutes, pour vendre plus facilement un objet inutilisé",
+      "benefice": 9,
+      "surprise": 8,
+      "partage": 8
+    },
+    {
+      "sujet": "Faire rembourser un colis perdu ou une commande non reçue avec un message de réclamation bien construit",
+      "accroche": "Le message qui fait rembourser *votre colis*",
+      "gain": "Un courrier de réclamation prêt à envoyer pour récupérer son argent",
+      "benefice": 9,
+      "surprise": 6,
+      "partage": 8
+    },
+    {
+      "sujet": "Vendre les vêtements d'enfants devenus trop petits, en lots, avec des annonces rédigées à partir d'une liste",
+      "accroche": "Les vêtements trop petits, *vendus en lots*",
+      "gain": "Des lots cohérents et des annonces rapides pour récupérer un peu d'argent",
+      "benefice": 8,
+      "surprise": 7,
+      "partage": 8
+    },
+    {
+      "sujet": "Négocier le tarif de son abonnement internet ou mobile avec un message préparé par l'IA",
+      "accroche": "Baissez *votre box* en 5 minutes",
+      "gain": "Un argumentaire et un message prêts pour demander un meilleur tarif à son opérateur",
+      "benefice": 8,
+      "surprise": 6,
+      "partage": 8
+    },
+    {
+      "sujet": "Organiser un vide-grenier : liste des objets, étiquettes et prix à comparer, en une soirée",
+      "accroche": "Votre vide-grenier *prêt en une soirée*",
+      "gain": "Un plan clair pour trier, étiqueter et fixer des prix de départ",
+      "benefice": 8,
+      "surprise": 6,
+      "partage": 6
+    },
+    {
+      "sujet": "Proposer un petit service local (cours, garde, bricolage) avec une annonce et une grille de tarifs rédigées avec l'IA",
+      "accroche": "Une annonce pour *arrondir vos fins de mois*",
+      "gain": "Une annonce soignée pour proposer un service payant près de chez soi",
+      "benefice": 8,
+      "surprise": 7,
+      "partage": 7
+    }
+  ],
+  "angle_retenu": "Revendre ce qui dort dans ses placards : l'IA rédige l'annonce prête à publier (note 34 : bénéfice 9 ×2, surprise 8, partage 8). Gain promis : une annonce complète en 2 minutes.",
+  "titre_court": "Annonce de vente en 2 minutes",
+  "slides": [
+    {
+      "type": "titre",
+      "kicker": "Vente",
+      "titre": "Vendez ce qui dort dans *vos placards*",
+      "sous_titre": "Décrivez l'objet, l'IA rédige l'annonce. Voici le message à copier."
+    },
+    {
+      "type": "chat",
+      "kicker": "Le message",
+      "titre": "Une description, une annonce",
+      "prompt": "Ma poussette, achetée il y a 3 ans, bon état, quelques rayures. Rédige une annonce claire pour un site de seconde main : titre, description, et liste des photos à prendre.",
+      "resultat_intro": "L'IA répond :",
+      "resultat": [
+        "Titre : Poussette trois roues, bon état, très propre",
+        "Vieille de 3 ans, légères rayures montrées en photo.",
+        "Photos à prendre : pliée, dépliée, rayures, numéro de série."
+      ]
+    },
+    {
+      "type": "comparaison",
+      "kicker": "Avant / Après",
+      "titre": "Plus c'est précis, mieux c'est",
+      "avant": "Rédige une annonce pour mon canapé.",
+      "avant_effet": "Texte vague, acheteurs pleins de questions",
+      "apres": "Rédige une annonce pour mon canapé 3 places gris, 4 ans, sans animaux, 180 cm, à venir chercher à Lyon. Ajoute les questions que les acheteurs poseront.",
+      "apres_effet": "Annonce précise, réponses déjà données"
+    },
+    {
+      "type": "liste",
+      "kicker": "Précautions",
+      "titre": "Avant de publier",
+      "points": [
+        {
+          "titre": "Vérifiez le prix vous-même",
+          "detail": "L'IA ne connaît pas le marché : comparez les annonces vendues."
+        },
+        {
+          "titre": "Floutez vos données perso",
+          "detail": "Adresse, visage, plaque : rien de personnel dans photos ou texte."
+        },
+        {
+          "titre": "Relisez chaque détail",
+          "detail": "Corrigez tout détail faux : état, dimensions, année d'achat."
+        }
+      ]
+    }
+  ],
+  "legende": "Ce canapé dont personne ne se sert, il a peut-être un acheteur. 🛋️\nRésultat : une annonce complète, rédigée en 2 minutes, au lieu d'une heure à chercher vos mots.\nDécrivez l'objet : âge, état, taille, lieu de retrait.\nDemandez à l'IA le titre, la description et les photos à prendre.\nVérifiez le prix en regardant des annonces similaires déjà vendues.\nNe mettez jamais votre adresse ni vos coordonnées dans le texte envoyé à l'IA.\nEnregistrez ce post pour votre prochain tri, ou envoyez-le à quelqu'un qui déménage.\nQuel est le premier objet que vous allez mettre en vente ?",
+  "hashtags": [
+    "#astuceIA",
+    "#promptIA",
+    "#seconde­main",
+    "#vendreenligne",
+    "#budgetmaison",
+    "#videdressing"
+  ],
+  "source_lien": "",
+  "source_nom": "",
+  "date": "2026-12-30",
+  "legende_finale": "Ce canapé dont personne ne se sert, il a peut-être un acheteur. 🛋️\nRésultat : une annonce complète, rédigée en 2 minutes, au lieu d'une heure à chercher vos mots.\nDécrivez l'objet : âge, état, taille, lieu de retrait.\nDemandez à l'IA le titre, la description et les photos à prendre.\nVérifiez le prix en regardant des annonces similaires déjà vendues.\nNe mettez jamais votre adresse ni vos coordonnées dans le texte envoyé à l'IA.\nEnregistrez ce post pour votre prochain tri, ou envoyez-le à quelqu'un qui déménage.\nQuel est le premier objet que vous allez mettre en vente ?\n\nContenu préparé avec l'aide de l'IA et relu avant publication.\n\n#astuceIA #promptIA #seconde­main #vendreenligne #budgetmaison #videdressing",
+  "publie": null,
+  "images": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg"
+  ],
+  "reel": null
+}
