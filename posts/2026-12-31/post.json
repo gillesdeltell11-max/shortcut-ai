@@ -1,0 +1,122 @@
+{
+  "sujets_envisages": [
+    {
+      "sujet": "Valise de 4 personnes pour 1 semaine avec 3 jours de pluie, en bagages cabine",
+      "accroche": "Une valise sans rien oublier",
+      "gain": "Une liste de valise adaptée à la météo et au nombre de bagages",
+      "benefice": 9,
+      "surprise": 6,
+      "partage": 8
+    },
+    {
+      "sujet": "Photographier la carte d'un restaurant à l'étranger : traduction, plats typiques, signaux de piège à touristes",
+      "accroche": "Commandez à l'étranger sans vous faire piéger",
+      "gain": "Comprendre la carte, choisir un plat local au bon prix et éviter les pièges",
+      "benefice": 9,
+      "surprise": 8,
+      "partage": 8
+    },
+    {
+      "sujet": "Un dimanche de pluie avec des enfants de 6 et 9 ans : idées de sorties gratuites près de chez soi",
+      "accroche": "Dimanche de pluie : 5 sorties gratuites",
+      "gain": "Un programme de sortie en 2 minutes sans dépenser",
+      "benefice": 8,
+      "surprise": 6,
+      "partage": 9
+    },
+    {
+      "sujet": "Répartir un budget de 1 500 € pour 4 personnes sur 5 jours (transport, repas, activités)",
+      "accroche": "Votre budget vacances réparti en 2 minutes",
+      "gain": "Un budget par poste et une enveloppe journalière",
+      "benefice": 9,
+      "surprise": 6,
+      "partage": 7
+    },
+    {
+      "sujet": "Journée à Lisbonne avec enfants sans files d'attente ni marche de trop",
+      "accroche": "Lisbonne avec enfants, sans courir partout",
+      "gain": "Un planning heure par heure adapté aux enfants",
+      "benefice": 8,
+      "surprise": 5,
+      "partage": 7
+    },
+    {
+      "sujet": "Préparer le message de réclamation après un vol retardé ou un bagage perdu",
+      "accroche": "Le message qui fait réagir la compagnie",
+      "gain": "Un courrier clair et complet à envoyer à la compagnie",
+      "benefice": 8,
+      "surprise": 6,
+      "partage": 8
+    }
+  ],
+  "angle_retenu": "Photographier la carte d'un restaurant à l'étranger : l'IA traduit, repère les plats locaux au bon prix et les signaux de piège à touristes (gain : commander sereinement et sans se faire avoir)",
+  "titre_court": "La carte du resto, traduite en photo",
+  "slides": [
+    {
+      "type": "titre",
+      "kicker": "Voyage",
+      "titre": "Commandez à l'étranger, *sans vous faire piéger*",
+      "sous_titre": "Une photo de la carte, et l'IA traduit, trie et alerte."
+    },
+    {
+      "type": "chat",
+      "kicker": "Au restaurant",
+      "titre": "Une photo, tout est clair",
+      "prompt": "Voici la photo d'une carte de restaurant à Rome. Traduis en français, indique 3 plats typiques de la région à moins de 15 €, et repère ce qui ressemble à un piège à touristes.",
+      "resultat_intro": "L'IA répond :",
+      "resultat": [
+        "Cacio e pepe : pâtes, pecorino et poivre, 11 €.",
+        "Saltimbocca : escalope de veau, jambon cru et sauge, 14 €.",
+        "Piège possible : « menu touristique » en 5 langues, plats banals."
+      ]
+    },
+    {
+      "type": "comparaison",
+      "kicker": "Avant / après",
+      "titre": "Demandez mieux, obtenez plus",
+      "avant": "Traduis cette carte.",
+      "avant_effet": "Une traduction brute, sans aucun conseil.",
+      "apres": "Traduis cette carte, classe les plats par prix, dis-moi lesquels sont locaux, et donne-moi 2 questions simples à poser au serveur dans sa langue.",
+      "apres_effet": "Un choix éclairé et les mots pour demander."
+    },
+    {
+      "type": "liste",
+      "kicker": "Bon à savoir",
+      "titre": "3 précautions avant de commander",
+      "points": [
+        {
+          "titre": "Prenez une photo nette",
+          "detail": "Une photo droite et bien éclairée se lit bien mieux."
+        },
+        {
+          "titre": "Allergie ? Demandez au serveur",
+          "detail": "Demandez au serveur : l'IA peut mal lire un ingrédient."
+        },
+        {
+          "titre": "Préparez 5 phrases utiles",
+          "detail": "Demandez l'addition, sans glaçons, partager, en langue locale."
+        }
+      ]
+    }
+  ],
+  "legende": "Cette carte en italien, en grec ou en japonais, on ne la devine plus. 🍝\nRésultat : vous comprenez chaque plat, vous choisissez local et vous repérez les pièges à touristes.\nPrenez la carte en photo, envoyez-la à une IA qui accepte les images, et demandez traduction, prix et plats typiques.\nPour une allergie, posez toujours la question au serveur : l'IA peut se tromper.\nEnregistrez ce post pour vos prochaines vacances, ou envoyez-le à celui ou celle qui ne sait jamais quoi commander.\nQuel est le plat le plus mystérieux que vous ayez commandé en voyage ?",
+  "hashtags": [
+    "#astuceIA",
+    "#promptIA",
+    "#voyage",
+    "#vacances",
+    "#restaurant"
+  ],
+  "source_lien": "",
+  "source_nom": "",
+  "date": "2026-12-31",
+  "legende_finale": "Cette carte en italien, en grec ou en japonais, on ne la devine plus. 🍝\nRésultat : vous comprenez chaque plat, vous choisissez local et vous repérez les pièges à touristes.\nPrenez la carte en photo, envoyez-la à une IA qui accepte les images, et demandez traduction, prix et plats typiques.\nPour une allergie, posez toujours la question au serveur : l'IA peut se tromper.\nEnregistrez ce post pour vos prochaines vacances, ou envoyez-le à celui ou celle qui ne sait jamais quoi commander.\nQuel est le plat le plus mystérieux que vous ayez commandé en voyage ?\n\nContenu préparé avec l'aide de l'IA et relu avant publication.\n\n#astuceIA #promptIA #voyage #vacances #restaurant",
+  "publie": null,
+  "images": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg"
+  ],
+  "reel": null
+}
