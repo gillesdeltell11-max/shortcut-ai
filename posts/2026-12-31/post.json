@@ -111,7 +111,10 @@
   "source_nom": "",
   "date": "2026-12-31",
   "legende_finale": "Cette carte en italien, en grec ou en japonais, on ne la devine plus. 🍝\nRésultat : vous comprenez chaque plat, vous choisissez local et vous repérez les pièges à touristes.\nPrenez la carte en photo, envoyez-la à une IA qui accepte les images, et demandez traduction, prix et plats typiques.\nPour une allergie, posez toujours la question au serveur : l'IA peut se tromper.\nEnregistrez ce post pour vos prochaines vacances, ou envoyez-le à celui ou celle qui ne sait jamais quoi commander.\nQuel est le plat le plus mystérieux que vous ayez commandé en voyage ?\n\nContenu préparé avec l'aide de l'IA et relu avant publication.\n\n#astuceIA #promptIA #voyage #vacances #restaurant",
-  "publie": null,
+  "publie": {
+    "id": "17908070532379055",
+    "le": "2026-12-31T06:27:10.064867+00:00"
+  },
   "images": [
     "slide-1.jpg",
     "slide-2.jpg",
