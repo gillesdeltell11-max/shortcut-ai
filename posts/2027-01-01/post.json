@@ -111,7 +111,10 @@
   "source_nom": "Thème intemporel",
   "date": "2027-01-01",
   "legende_finale": "Le soir, « j'ai pas compris » finit souvent en « donne-moi la réponse ».\nRésultat : votre enfant comprend sa leçon et fait l'exercice lui-même.\nUn seul message à copier dans votre assistant IA.\nL'IA pose une question à la fois et donne un indice s'il bloque.\nChangez simplement le sujet : fractions, conjugaison, histoire…\nPas de nom ni d'école, et restez à côté de lui.\nEnregistrez ce post pour le prochain soir de devoirs, ou envoyez-le à un parent qui en a besoin.\nEt chez vous, quelle matière fait le plus souffrir le soir ?\n\nContenu préparé avec l'aide de l'IA et relu avant publication.\n\n#astuceIA #promptIA #devoirs #parentalité #viedefamille",
-  "publie": null,
+  "publie": {
+    "id": "17974593255239142",
+    "le": "2027-01-01T10:55:06.228532+00:00"
+  },
   "images": [
     "slide-1.jpg",
     "slide-2.jpg",
