@@ -1,0 +1,122 @@
+{
+  "sujets_envisages": [
+    {
+      "sujet": "Devoirs de fractions d'un CM2 : l'IA guide par questions sans donner la réponse",
+      "accroche": "Devoirs : aidez sans donner la réponse",
+      "gain": "Aider son enfant à comprendre sa leçon ce soir sans faire l'exercice à sa place",
+      "benefice": 9,
+      "surprise": 8,
+      "partage": 9
+    },
+    {
+      "sujet": "Tableau des tâches ménagères équitable pour une famille de 4, selon l'âge de chacun",
+      "accroche": "Le ménage réparti sans dispute",
+      "gain": "Un planning de tâches prêt à afficher dans la cuisine",
+      "benefice": 8,
+      "surprise": 7,
+      "partage": 9
+    },
+    {
+      "sujet": "Idées de cadeaux pour un anniversaire d'enfant de 8 ans avec 20 € de budget",
+      "accroche": "Un cadeau d'anniversaire à 20 € qui plaît",
+      "gain": "Une liste d'idées ciblées selon les goûts de l'enfant et le budget",
+      "benefice": 8,
+      "surprise": 6,
+      "partage": 7
+    },
+    {
+      "sujet": "Organiser un goûter d'anniversaire pour 10 enfants : planning, courses, jeux",
+      "accroche": "Un anniversaire organisé en 10 minutes",
+      "gain": "Un retroplanning et une liste de courses pour la fête",
+      "benefice": 8,
+      "surprise": 6,
+      "partage": 8
+    },
+    {
+      "sujet": "Comprendre un robinet qui goutte : les étapes avant d'appeler le plombier",
+      "accroche": "Robinet qui goutte : que vérifier d'abord",
+      "gain": "Savoir quoi vérifier et quoi demander pour éviter une intervention inutile",
+      "benefice": 7,
+      "surprise": 8,
+      "partage": 7
+    },
+    {
+      "sujet": "Un rangement de chambre d'enfant en 3 zones avec un planning de 15 minutes par jour",
+      "accroche": "La chambre rangée en 15 minutes",
+      "gain": "Un plan de rangement simple adapté à la pièce",
+      "benefice": 7,
+      "surprise": 6,
+      "partage": 7
+    }
+  ],
+  "angle_retenu": "Devoirs de l'enfant : l'IA pose des questions et donne des indices au lieu des réponses. Gain : aider son enfant ce soir sans faire l'exercice à sa place.",
+  "titre_court": "Devoirs sans donner la réponse",
+  "slides": [
+    {
+      "type": "titre",
+      "kicker": "Devoirs",
+      "titre": "Devoirs : *aidez sans donner la réponse*",
+      "sous_titre": "Un message à copier : l'IA guide votre enfant question par question."
+    },
+    {
+      "type": "chat",
+      "kicker": "Le message",
+      "titre": "Copiez ce message",
+      "prompt": "Mon fils de 10 ans doit apprendre à additionner des fractions. Ne donne jamais la réponse : pose-moi une question à la fois et aide-le avec un indice s'il bloque.",
+      "resultat_intro": "L'IA répond :",
+      "resultat": [
+        "Un gâteau est coupé en 4. Tu en manges 1.",
+        "Quelle part du gâteau as-tu mangée ? Écris-la en fraction.",
+        "Bloqué ? Je te donne un indice, pas la solution."
+      ]
+    },
+    {
+      "type": "comparaison",
+      "kicker": "Avant / Après",
+      "titre": "Même exercice, autre demande",
+      "avant": "Donne-moi la réponse à l'exercice 4 sur les fractions.",
+      "avant_effet": "Réponse brute, l'enfant recopie sans comprendre.",
+      "apres": "Voici l'exercice 4. Ne donne pas la solution. Demande à mon fils d'expliquer sa méthode, repère son erreur, puis donne un indice.",
+      "apres_effet": "Il retrouve son erreur et refait seul."
+    },
+    {
+      "type": "liste",
+      "kicker": "À garder en tête",
+      "titre": "3 règles à respecter",
+      "points": [
+        {
+          "titre": "Restez à côté de lui",
+          "detail": "L'IA guide, vous gardez la main sur les devoirs."
+        },
+        {
+          "titre": "Pas de nom, ni d'école",
+          "detail": "Ne donnez aucune donnée personnelle de votre enfant à l'IA."
+        },
+        {
+          "titre": "Vérifiez avec le cahier",
+          "detail": "Comparez avec la leçon : l'IA peut se tromper."
+        }
+      ]
+    }
+  ],
+  "legende": "Le soir, « j'ai pas compris » finit souvent en « donne-moi la réponse ».\nRésultat : votre enfant comprend sa leçon et fait l'exercice lui-même.\nUn seul message à copier dans votre assistant IA.\nL'IA pose une question à la fois et donne un indice s'il bloque.\nChangez simplement le sujet : fractions, conjugaison, histoire…\nPas de nom ni d'école, et restez à côté de lui.\nEnregistrez ce post pour le prochain soir de devoirs, ou envoyez-le à un parent qui en a besoin.\nEt chez vous, quelle matière fait le plus souffrir le soir ?",
+  "hashtags": [
+    "#astuceIA",
+    "#promptIA",
+    "#devoirs",
+    "#parentalité",
+    "#viedefamille"
+  ],
+  "source_lien": "",
+  "source_nom": "Thème intemporel",
+  "date": "2027-01-01",
+  "legende_finale": "Le soir, « j'ai pas compris » finit souvent en « donne-moi la réponse ».\nRésultat : votre enfant comprend sa leçon et fait l'exercice lui-même.\nUn seul message à copier dans votre assistant IA.\nL'IA pose une question à la fois et donne un indice s'il bloque.\nChangez simplement le sujet : fractions, conjugaison, histoire…\nPas de nom ni d'école, et restez à côté de lui.\nEnregistrez ce post pour le prochain soir de devoirs, ou envoyez-le à un parent qui en a besoin.\nEt chez vous, quelle matière fait le plus souffrir le soir ?\n\nContenu préparé avec l'aide de l'IA et relu avant publication.\n\n#astuceIA #promptIA #devoirs #parentalité #viedefamille",
+  "publie": null,
+  "images": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg"
+  ],
+  "reel": null
+}
