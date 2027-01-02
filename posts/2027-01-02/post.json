@@ -1,0 +1,123 @@
+{
+  "sujets_envisages": [
+    {
+      "sujet": "5 dîners pour 4 personnes avec 60 € et la liste de courses par rayon",
+      "accroche": "Vos dîners de la semaine pour *60 €*",
+      "gain": "Un menu de la semaine et une liste de courses prête, calés sur un budget précis",
+      "benefice": 9,
+      "surprise": 6,
+      "partage": 9
+    },
+    {
+      "sujet": "Batch cooking du dimanche : planning de 2 h pour 5 repas",
+      "accroche": "Cuisinez 5 repas en *2 heures*",
+      "gain": "Un déroulé minute par minute pour cuisiner une seule fois dans la semaine",
+      "benefice": 8,
+      "surprise": 7,
+      "partage": 7
+    },
+    {
+      "sujet": "Transformer un plat d'adultes en version enfants sans cuisiner deux repas",
+      "accroche": "Un seul plat pour *toute la famille*",
+      "gain": "Adapter une recette pour les petits sans refaire un second repas",
+      "benefice": 8,
+      "surprise": 6,
+      "partage": 8
+    },
+    {
+      "sujet": "Dîners en un seul plat pour éviter la montagne de vaisselle",
+      "accroche": "Dîner ce soir avec *une seule casserole*",
+      "gain": "Des recettes qui limitent la vaisselle après le repas",
+      "benefice": 8,
+      "surprise": 5,
+      "partage": 7
+    },
+    {
+      "sujet": "Convertir et réduire une recette pour 8 en recette pour 3 (tasses, grammes, cuisson)",
+      "accroche": "La recette pour 8, *refaite pour 3*",
+      "gain": "Adapter quantités et temps de cuisson sans calculs",
+      "benefice": 7,
+      "surprise": 7,
+      "partage": 6
+    },
+    {
+      "sujet": "Menu de fête unique avec les préférences de chaque invité (végétarien, sans porc)",
+      "accroche": "Un repas d'invités *sans casse-tête*",
+      "gain": "Un menu qui convient à tous les convives, sans multiplier les plats",
+      "benefice": 8,
+      "surprise": 6,
+      "partage": 8
+    }
+  ],
+  "angle_retenu": "5 dîners pour 4 personnes avec 60 € et une liste de courses par rayon : le lecteur repart avec un menu et une liste prêts (bénéfice 9, compté double).",
+  "titre_court": "Dîners de la semaine à 60 €",
+  "slides": [
+    {
+      "type": "titre",
+      "kicker": "Courses",
+      "titre": "Vos dîners de la semaine pour *60 €*",
+      "sous_titre": "5 dîners pour 4 personnes et la liste de courses rangée par rayon"
+    },
+    {
+      "type": "chat",
+      "kicker": "Le prompt",
+      "titre": "À copier-coller ce soir",
+      "prompt": "Fais 5 dîners pour 4 personnes (2 enfants), budget 60 € en tout, ingrédients qui se recoupent, 30 minutes max. Ajoute la liste de courses rangée par rayon.",
+      "resultat_intro": "L'IA répond par exemple :",
+      "resultat": [
+        "Lundi : gratin de pâtes, courgettes et jambon",
+        "Mardi : riz, œufs et poêlée de légumes",
+        "Rayon légumes : courgettes, carottes, oignons, ail"
+      ]
+    },
+    {
+      "type": "comparaison",
+      "kicker": "Avant / Après",
+      "titre": "Précisez, et le budget tient",
+      "avant": "Donne-moi des idées de repas pas chers pour la semaine.",
+      "avant_effet": "Idées vagues, ingrédients tous différents",
+      "apres": "5 dîners, 4 personnes, 60 € max. J'ai déjà riz, pâtes, huile, épices. Un seul poulet, réutilisé deux fois. Liste par rayon.",
+      "apres_effet": "Menus cohérents, moins de gaspillage, liste prête"
+    },
+    {
+      "type": "liste",
+      "kicker": "3 réglages",
+      "titre": "3 réglages pour tenir 60 €",
+      "points": [
+        {
+          "titre": "Listez vos placards d'abord",
+          "detail": "Riz, pâtes, conserves : l'IA ne rachète pas l'existant."
+        },
+        {
+          "titre": "Vérifiez les prix réels",
+          "detail": "Ses prix sont estimés : vérifiez sur votre drive."
+        },
+        {
+          "titre": "Redemandez si ça dépasse",
+          "detail": "Écrivez : « remplace la viande par des légumineuses »."
+        }
+      ]
+    }
+  ],
+  "legende": "Le dimanche soir, « on mange quoi cette semaine ? » et le ticket de caisse qui pique.\nRésultat : 5 dîners pour 4 personnes et une liste de courses rangée par rayon, calés sur votre budget.\nLe secret : donner à l'IA votre budget, le nombre de personnes et ce qu'il y a déjà dans vos placards.\nLes prix qu'elle annonce sont des estimations : comparez avec votre magasin ou votre drive.\nEnregistrez ce post pour dimanche, ou envoyez-le à quelqu'un qui fait les courses pour toute la famille.\nEt vous, quel budget courses visez-vous par semaine ?",
+  "hashtags": [
+    "#astuceIA",
+    "#promptIA",
+    "#menudelasemaine",
+    "#courses",
+    "#budgetfamille",
+    "#organisationrepas"
+  ],
+  "source_lien": "",
+  "source_nom": "",
+  "date": "2027-01-02",
+  "legende_finale": "Le dimanche soir, « on mange quoi cette semaine ? » et le ticket de caisse qui pique.\nRésultat : 5 dîners pour 4 personnes et une liste de courses rangée par rayon, calés sur votre budget.\nLe secret : donner à l'IA votre budget, le nombre de personnes et ce qu'il y a déjà dans vos placards.\nLes prix qu'elle annonce sont des estimations : comparez avec votre magasin ou votre drive.\nEnregistrez ce post pour dimanche, ou envoyez-le à quelqu'un qui fait les courses pour toute la famille.\nEt vous, quel budget courses visez-vous par semaine ?\n\nContenu préparé avec l'aide de l'IA et relu avant publication.\n\n#astuceIA #promptIA #menudelasemaine #courses #budgetfamille #organisationrepas",
+  "publie": null,
+  "images": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg"
+  ],
+  "reel": null
+}
